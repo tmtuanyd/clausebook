@@ -1,0 +1,74 @@
+[project]
+name = "clausebook"
+version = "0.1.0"
+description = "Contract questions answered with quotes the server has checked against the source PDF."
+authors = [{ name = "Tuan Tran" }]
+license = "MIT"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "anthropic>=2.24.0",
+    "asyncpg>=0.32.0",
+    "fastapi>=0.168.4",
+    "fastembed>=0.10.0",
+    "mcp>=2.4.0",
+    "pgvector>=0.5.1",
+    "pydantic-settings>=2.16.4",
+    "pypdfium2>=5.16.0",
+    "python-multipart>=0.0.37",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "structlog>=26.1.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+clausebook = "clausebook.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "asyncpg-stubs>=0.32.0",
+    # Local use only: lets a developer without an API key run the model through
+    # their own Claude Code login. Never installed in the production image.
+    "claude-agent-sdk>=0.2.202",
+    "httpx>=0.29.0",
+    "mypy>=2.5.0",
+    # A real PostgreSQL 18 with pgvector as a Python wheel, for development and tests.
+    "pixeltable-pgserver>=0.7.2",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "ASYNC", "ANN", "PT", "RET", "T20"]
+ignore = ["RUF001", "RUF002", "RUF003"] # typographic quotes are data here
+
+[tool.ruff.lint.per-file-ignores]
+"src/clausebook/cli.py" = ["T20"]
+"evals/**" = ["T20"]
+
+[tool.mypy]
+strict = true
+python_version = "3.13"
+packages = ["clausebook", "evals", "tests"]
+mypy_path = "src"
+explicit_package_bases = true
+
+[[tool.mypy.overrides]]
+module = ["pypdfium2.*", "pixeltable_pgserver.*", "pgvector.*", "fastembed.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+testpaths = ["tests"]
+pythonpath = ["."]

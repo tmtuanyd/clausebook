@@ -1,0 +1,21 @@
+node_modules/
+.next/
+.venv/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.pgdata/
+.models/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+playwright-report/
+# copied from data/ by web/scripts/sync-data.mjs
+web/public/contracts/
+web/src/generated/data/

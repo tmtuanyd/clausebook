@@ -1,0 +1,207 @@
+{
+  "source": "CUAD v1, The Atticus Project, CC BY 4.0",
+  "contracts": [
+    {
+      "id": "netgear-ingram-micro",
+      "title": "NETGEAR and Ingram Micro distributor agreement",
+      "kind": "Distribution",
+      "parties": [
+        "NETGEAR",
+        "Ingram Micro"
+      ],
+      "cuad_name": "NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT"
+    },
+    {
+      "id": "intuit-stamps-com",
+      "title": "Intuit and Stamps.com sponsorship agreement",
+      "kind": "Sponsorship",
+      "parties": [
+        "Intuit",
+        "Stamps.com"
+      ],
+      "cuad_name": "STAMPSCOMINC_06_24_1999-EX-10.18-SPONSORSHIP AGREEMENT"
+    },
+    {
+      "id": "bluefly-ibm",
+      "title": "Bluefly and IBM hosting agreement",
+      "kind": "Hosting",
+      "parties": [
+        "Bluefly",
+        "IBM"
+      ],
+      "cuad_name": "BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement"
+    },
+    {
+      "id": "premier-fonterra",
+      "title": "Premier Nutrition and Fonterra supply agreement",
+      "kind": "Supply",
+      "parties": [
+        "Premier Nutrition",
+        "Fonterra"
+      ],
+      "cuad_name": "BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT"
+    },
+    {
+      "id": "staar-distributor",
+      "title": "STAAR Surgical distributorship agreement",
+      "kind": "Distribution",
+      "parties": [
+        "STAAR",
+        "STAAR Surgical"
+      ],
+      "cuad_name": "StaarSurgicalCompany_20180801_10-Q_EX-10.37_11289449_EX-10.37_Distributor Agreement"
+    },
+    {
+      "id": "invasix-flextronics",
+      "title": "Invasix and Flextronics manufacturing agreement",
+      "kind": "Manufacturing",
+      "parties": [
+        "Invasix",
+        "Flextronics"
+      ],
+      "cuad_name": "InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement"
+    },
+    {
+      "id": "pc-financial-mobimagic",
+      "title": "PC Financial and Mobimagic service agreement",
+      "kind": "Services",
+      "parties": [
+        "PC Financial",
+        "Mobimagic"
+      ],
+      "cuad_name": "OPERALTD_04_30_2020-EX-4.14-SERVICE AGREEMENT"
+    },
+    {
+      "id": "wpt-zynga",
+      "title": "WPT and Zynga content license agreement",
+      "kind": "Licensing",
+      "parties": [
+        "WPT",
+        "Zynga"
+      ],
+      "cuad_name": "AlliedEsportsEntertainmentInc_20190815_8-K_EX-10.19_11788293_EX-10.19_Content License Agreement"
+    },
+    {
+      "id": "apollo-establishment-labs",
+      "title": "Apollo Endosurgery and Establishment Labs supply agreement",
+      "kind": "Manufacturing",
+      "parties": [
+        "Apollo",
+        "Establishment Labs"
+      ],
+      "cuad_name": "Apollo Endosurgery - Manufacturing and Supply Agreement"
+    },
+    {
+      "id": "xpresspa-calm",
+      "title": "XpresSpa and Calm marketing agreement",
+      "kind": "Marketing",
+      "parties": [
+        "XpresSpa",
+        "Calm"
+      ],
+      "cuad_name": "XpresspaGroupInc_20190401_10-K_EX-10.28_11599457_EX-10.28_Marketing Agreement"
+    },
+    {
+      "id": "clear-capital-radialspark",
+      "title": "Clear Capital and RadialSpark services agreement",
+      "kind": "Services",
+      "parties": [
+        "Clear Capital",
+        "RadialSpark"
+      ],
+      "cuad_name": "MERITLIFEINSURANCECO_06_19_2020-EX-10.(XIV)-MASTER SERVICES AGREEMENT"
+    },
+    {
+      "id": "cca-emerson",
+      "title": "CCA Industries and Emerson outsourcing agreement",
+      "kind": "Outsourcing",
+      "parties": [
+        "CCA",
+        "CCA Industries",
+        "Emerson",
+        "Emerson HealthCare"
+      ],
+      "cuad_name": "CCAINDUSTRIESINC_04_14_2014-EX-10.1-OUTSOURCING AGREEMENT"
+    },
+    {
+      "id": "penntex-mrd",
+      "title": "PennTex and MRD gas transportation agreement",
+      "kind": "Transportation",
+      "parties": [
+        "PennTex",
+        "MRD"
+      ],
+      "cuad_name": "PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement"
+    },
+    {
+      "id": "aura-zanotti",
+      "title": "Aura Systems and Zanotti strategic alliance",
+      "kind": "Strategic alliance",
+      "parties": [
+        "Aura",
+        "Zanotti"
+      ],
+      "cuad_name": "AURASYSTEMSINC_06_16_2010-EX-10.25-STRATEGIC ALLIANCE AGREEMENT"
+    },
+    {
+      "id": "smaaash-i-am-capital",
+      "title": "Smaaash and I-AM Capital franchise agreement",
+      "kind": "Franchise",
+      "parties": [
+        "Smaaash",
+        "I-AM Capital"
+      ],
+      "cuad_name": "SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement"
+    },
+    {
+      "id": "el-pollo-loco-developer",
+      "title": "El Pollo Loco franchise development agreement",
+      "kind": "Franchise",
+      "parties": [
+        "El Pollo Loco"
+      ],
+      "cuad_name": "ElPolloLocoHoldingsInc_20200306_10-K_EX-10.16_12041700_EX-10.16_Development Agreement"
+    },
+    {
+      "id": "medalist-gunston",
+      "title": "Medalist and Gunston consulting agreement",
+      "kind": "Consulting",
+      "parties": [
+        "Medalist",
+        "Gunston"
+      ],
+      "cuad_name": "MEDALISTDIVERSIFIEDREIT,INC_05_18_2020-EX-10.1-CONSULTING AGREEMENT"
+    },
+    {
+      "id": "kiromic-molipharma",
+      "title": "Kiromic and Molipharma joint venture",
+      "kind": "Joint venture",
+      "parties": [
+        "Kiromic",
+        "Molipharma"
+      ],
+      "cuad_name": "KIROMICBIOPHARMA,INC_04_08_2020-EX-10.28-JOINT VENTURE AGREEMENT"
+    },
+    {
+      "id": "nettaxi-spinrecords",
+      "title": "Nettaxi and SpinRecords co-branding agreement",
+      "kind": "Co-branding",
+      "parties": [
+        "Nettaxi",
+        "SpinRecords",
+        "SpinRecords.com"
+      ],
+      "cuad_name": "RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement"
+    },
+    {
+      "id": "cyberian-outpost-cnet",
+      "title": "Cyberian Outpost and CNET promotion agreement",
+      "kind": "Promotion",
+      "parties": [
+        "Cyberian Outpost",
+        "CNET"
+      ],
+      "cuad_name": "CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT"
+    }
+  ]
+}
