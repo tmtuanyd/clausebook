@@ -17,10 +17,12 @@ from clausebook.db import chunks, documents
 from clausebook.db.chunks import ChunkRow, Strategy
 from clausebook.domain.fusion import fuse
 from clausebook.domain.models import Passage
-from clausebook.domain.routing import named_documents
+from clausebook.domain.routing import named_documents, without_names
 from clausebook.embeddings import Embedder, Reranker
 
 _CANDIDATES_PER_DOCUMENT = 20
+_RERANKED = 80
+"""Most passages read by the reranker for one question, shared between the contracts."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -30,10 +32,10 @@ class SearchConfig:
     keywords: bool = True
     vectors: bool = True
     route_by_name: bool = True
-    rerank: bool = False
+    rerank: bool = True
 
 
-DEFAULT = SearchConfig("Clauses, hybrid search, contract routing")
+DEFAULT = SearchConfig("Clauses, contract routing, hybrid search, reranking")
 
 
 @dataclass(frozen=True, slots=True)
@@ -67,7 +69,9 @@ class RetrievalService:
         searched = [document.id for document in visible]
         if config.route_by_name:
             names = {d.id: [d.title, *d.parties] for d in visible}
-            searched = named_documents(question, names) or searched
+            if named := named_documents(question, names):
+                searched = named
+                question = without_names(question, [name for id_ in named for name in names[id_]])
         if not searched:
             return SearchResult([], [])
 
@@ -101,10 +105,7 @@ class RetrievalService:
         keyword_ranks = {row.id: rank for rank, row in enumerate(keyword_rows, start=1)}
         vector_ranks = {row.id: rank for rank, row in enumerate(vector_rows, start=1)}
         rows = {row.id: row for row in (*keyword_rows, *vector_rows)}
-        order = fuse([list(keyword_ranks), list(vector_ranks)])
-        if config.rerank:
-            order = await self._rerank(question, order, rows)
-        return [
+        ranked = [
             Passage(
                 chunk_id=row.id,
                 document_id=row.document_id,
@@ -117,18 +118,25 @@ class RetrievalService:
                 keyword_rank=keyword_ranks.get(row.id),
                 vector_rank=vector_ranks.get(row.id),
             )
-            for row in (rows[chunk_id] for chunk_id in order)
+            for row in (
+                rows[chunk_id] for chunk_id in fuse([list(keyword_ranks), list(vector_ranks)])
+            )
         ]
+        return await self._rerank(question, ranked) if config.rerank else ranked
 
-    async def _rerank(
-        self, question: str, order: list[str], rows: dict[str, ChunkRow]
-    ) -> list[str]:
+    async def _rerank(self, question: str, ranked: list[Passage]) -> list[Passage]:
+        """Read the question together with each of the best candidates and sort again."""
         if self._reranker is None:
             raise RuntimeError("this search configuration needs a reranker")
-        head, tail = order[:30], order[30:]
-        texts = [f"{rows[i].document_title}. {rows[i].heading}\n{rows[i].text}" for i in head]
-        scores = dict(zip(head, await self._reranker.score(question, texts), strict=True))
-        return sorted(head, key=lambda chunk_id: -scores[chunk_id]) + tail
+        documents_found = len({passage.document_id for passage in ranked})
+        head = _share(ranked, _RERANKED // max(documents_found, _RERANKED // 30))
+        texts = [f"{p.document_title}. {p.clause}\n{p.text}" for p in head]
+        scores = await self._reranker.score(question, texts)
+        by_score = sorted(zip(scores, head, strict=True), key=lambda pair: -pair[0])
+        chosen = {passage.chunk_id for passage in head}
+        return [passage for _, passage in by_score] + [
+            passage for passage in ranked if passage.chunk_id not in chosen
+        ]
 
 
 def _share_per_document(documents_searched: int) -> int:

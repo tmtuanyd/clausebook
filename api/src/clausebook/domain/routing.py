@@ -23,6 +23,21 @@ def named_documents(question: str, names: Mapping[str, Sequence[str]]) -> list[s
     ]
 
 
+def without_names(question: str, aliases: Sequence[str]) -> str:
+    """Replace the names of the contract with "the contract".
+
+    Once the search is limited to a contract, its name says nothing about which
+    clause is meant. Left in, it is the strongest keyword of the question and
+    pulls up the title page and the signatures.
+    """
+    for alias in sorted(aliases, key=len, reverse=True):
+        words = r"[\W_]+".join(re.escape(word) for word in _WORD.findall(alias.lower()))
+        if words:
+            pattern = rf"(?:\bthe\s+)?\b{words}(?:['’]s)?\b"
+            question = re.sub(pattern, "the contract", question, flags=re.IGNORECASE)
+    return re.sub(r"\b(the contract)(?:\s+(?:and\s+)?the contract)+\b", r"\1", question)
+
+
 def _words(text: str) -> list[str]:
     return _WORD.findall(re.sub(r"['’]s\b", "", text.lower()))
 
