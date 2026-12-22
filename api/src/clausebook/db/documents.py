@@ -92,7 +92,14 @@ async def delete_expired(pool: asyncpg.Pool) -> int:
 
 
 async def delete_own(pool: asyncpg.Pool, owner: str, document_id: str) -> bool:
-    status = await pool.execute(
-        "DELETE FROM documents WHERE owner = $1 AND id = $2", owner, document_id
-    )
+    """Delete an upload and the answers that quote it."""
+    async with pool.acquire() as connection, connection.transaction():
+        await connection.execute(
+            "DELETE FROM answers WHERE owner = $1 AND payload->'searched' ? $2",
+            owner,
+            document_id,
+        )
+        status = await connection.execute(
+            "DELETE FROM documents WHERE owner = $1 AND id = $2", owner, document_id
+        )
     return status == "DELETE 1"

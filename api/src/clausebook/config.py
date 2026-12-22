@@ -39,6 +39,10 @@ class Settings(BaseSettings):
     upload_lifetime_hours: int = 24
 
     secure_cookies: bool = False
+    hash_secret: SecretStr = Field(
+        default=SecretStr("local-development"),
+        description="Keyed hash for network addresses, so stored hashes cannot be reversed.",
+    )
     trusted_proxy_hops: int = Field(
         default=0,
         description="Proxies in front of the service that append to X-Forwarded-For.",

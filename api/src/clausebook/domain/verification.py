@@ -14,12 +14,14 @@ import re
 import unicodedata
 from collections.abc import Sequence
 from dataclasses import dataclass
+from decimal import Decimal
 
 MIN_QUOTE_LETTERS = 12
 """Shorter quotes ("the Agreement") appear everywhere and prove nothing."""
 
 _ELLIPSIS = re.compile(r"\s*(?:\[\s*)?(?:\.\s?\.\s?\.+|…)(?:\s*\])?\s*")
-_FIGURE = re.compile(r"\d+(?:[.,]\d+)*")
+_FIGURE = re.compile(r"(\d+(?:[.,]\d+)*)(?:\s*(thousand|million|billion)\b)?", re.IGNORECASE)
+_SCALES = {"thousand": 1_000, "million": 1_000_000, "billion": 1_000_000_000}
 
 
 @dataclass(frozen=True, slots=True)
@@ -127,11 +129,15 @@ def unsupported_figures(statement: str, quotes: Sequence[str]) -> list[str]:
     A quote being real does not prove that the statement follows from it. A wrong
     number is the most damaging case and the easiest to detect, so it is flagged.
     """
-    available = {_plain(figure) for quote in quotes for figure in _FIGURE.findall(quote)}
-    missing = [figure for figure in _FIGURE.findall(statement) if _plain(figure) not in available]
+    available = {value for quote in quotes for _, value in _figures(quote)}
+    missing = [figure for figure, value in _figures(statement) if value not in available]
     return list(dict.fromkeys(missing))
 
 
-def _plain(figure: str) -> str:
-    plain = figure.replace(",", "")
-    return plain.lstrip("0") or "0"
+def _figures(text: str) -> list[tuple[str, Decimal]]:
+    """Each number as written, with its value, so that $12 million equals $12,000,000."""
+    return [
+        (match[0], Decimal(match[1].replace(",", "")) * _SCALES.get((match[2] or "").lower(), 1))
+        for match in _FIGURE.finditer(text)
+        if match[1].count(".") <= 1  # "1.2.3" is a clause number, not a quantity.
+    ]

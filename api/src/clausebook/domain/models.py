@@ -48,6 +48,9 @@ class Statement(Model):
         default_factory=list,
         description="Numbers in the statement that its quoted passages do not contain.",
     )
+    removed_quotes: int = Field(
+        default=0, description="Quotes of this statement that were not found in the source."
+    )
 
 
 WithheldReason = Literal["no_quote", "quote_not_found", "quote_too_short"]
