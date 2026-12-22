@@ -18,4 +18,9 @@ test-results/
 playwright-report/
 # copied from data/ by web/scripts/sync-data.mjs
 web/public/contracts/
+web/public/pdfjs/
 web/src/generated/data/
+
+# written by the Next.js CLI on every run
+web/AGENTS.md
+web/CLAUDE.md

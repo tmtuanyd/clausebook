@@ -79,4 +79,6 @@ async def main() -> None:
                     await recording.record_review(review, settings.data_dir)
 
 
-asyncio.run(main())
+# The guard is needed: the process that reads PDFs imports this module again.
+if __name__ == "__main__":
+    asyncio.run(main())

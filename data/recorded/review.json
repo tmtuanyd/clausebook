@@ -1,0 +1,5996 @@
+[
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "California, excluding conflict-of-law rules",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "19. Entire agreement, governing law",
+    "page": 8,
+    "quote": "is governed by the laws of the State of California except that body of law dealing with conflicts of law",
+    "start": 38375,
+    "end": 38479,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.52101,
+        "y": 0.23907,
+        "width": 0.07916,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.24822,
+        "width": 0.54168,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.25736,
+        "width": 0.12286,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "term",
+  "state": "found",
+  "value": "One year from the Effective Date, March 1, 1996",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "15. Term of agreement and termination",
+    "page": 6,
+    "quote": "This Agreement will be in effect for one year from the Effective Date",
+    "start": 30217,
+    "end": 30286,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.13092,
+        "y": 0.70748,
+        "width": 0.46202,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.71686,
+        "width": 0.02874,
+        "height": 0.00653
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "EXHIBIT 10",
+    "page": 1,
+    "quote": "Effective Date: March 1, 1996",
+    "start": 320,
+    "end": 349,
+    "highlights": [
+     {
+      "page": 1,
+      "rects": [
+       {
+        "x": 0.39109,
+        "y": 0.19715,
+        "width": 0.20908,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatically, for successive one-year periods unless terminated; 90 days' written notice to terminate without cause",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "15. Term of agreement and termination",
+    "page": 6,
+    "quote": "will automatically renew for successive one (1) year periods unless terminated as provided below",
+    "start": 30291,
+    "end": 30387,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.08756,
+        "y": 0.71663,
+        "width": 0.48387,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.72577,
+        "width": 0.20941,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "15. Term of agreement and termination",
+    "page": 6,
+    "quote": "This Agreement may be canceled at any time without cause, by either party upon ninety (90) days written notice to the other party",
+    "start": 30411,
+    "end": 30540,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.18151,
+        "y": 0.74418,
+        "width": 0.41143,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.75333,
+        "width": 0.52,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, on 90 days' written notice",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "15. Term of agreement and termination",
+    "page": 6,
+    "quote": "This Agreement may be canceled at any time without cause, by either party upon ninety (90) days written notice to the other party",
+    "start": 30411,
+    "end": 30540,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.18151,
+        "y": 0.74418,
+        "width": 0.41143,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.75333,
+        "width": 0.52,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "Yes, for both parties, with exceptions; the calculation basis is redacted (\"[*] to NETGEAR pursuant to the Agreement\")",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "16. Limitation of liability / (c)",
+    "page": 7,
+    "quote": "IN NO EVENT WILL NETGEAR's OR BAY NETWORKS' TOTAL LIABILITY FOR ANY DAMAGES … EXCEED THE [*] TO NETGEAR PURSUANT TO THE AGREEMENT",
+    "start": 34370,
+    "end": 34574,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.29714,
+        "y": 0.44121,
+        "width": 0.23815,
+        "height": 0.00665
+       },
+       {
+        "x": 0.02252,
+        "y": 0.45048,
+        "width": 0.29597,
+        "height": 0.00653
+       },
+       {
+        "x": 0.30437,
+        "y": 0.45962,
+        "width": 0.2958,
+        "height": 0.00665
+       },
+       {
+        "x": 0.02252,
+        "y": 0.46888,
+        "width": 0.07193,
+        "height": 0.00653
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "16. Limitation of liability / (c)",
+    "page": 7,
+    "quote": "IN NO EVENT WELL DISTRIBUTOR's TOTAL LIABILITY FOR ANY DAMAGES … EXCEED THE [*] TO NETGEAR PURSUANT TO THE AGREEMENT",
+    "start": 34648,
+    "end": 34839,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.05143,
+        "y": 0.47803,
+        "width": 0.44773,
+        "height": 0.00653
+       },
+       {
+        "x": 0.47765,
+        "y": 0.48717,
+        "width": 0.12252,
+        "height": 0.00665
+       },
+       {
+        "x": 0.02252,
+        "y": 0.49644,
+        "width": 0.24555,
+        "height": 0.00653
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, either party needs the other's prior written permission, not unreasonably withheld or delayed",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "18. General / G",
+    "page": 8,
+    "quote": "This Agreement may not be assigned by either party without prior written permission from the other party, which permission shall not be unreasonably withheld or delayed",
+    "start": 37778,
+    "end": 37946,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.08756,
+        "y": 0.14715,
+        "width": 0.46218,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.15641,
+        "width": 0.50555,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.16556,
+        "width": 0.23815,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "audit",
+  "state": "found",
+  "value": "NETGEAR or its representative may review Distributor's compliance records, at NETGEAR's cost, during business hours",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "18. General / D",
+    "page": 7,
+    "quote": "NETGEAR or its representative, at NETGEAR's cost may review these records during normal business hours for the sole purpose of determining Distributor's compliance with this Agreement",
+    "start": 36995,
+    "end": 37178,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.13815,
+        "y": 0.89109,
+        "width": 0.42605,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.90036,
+        "width": 0.56319,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.9095,
+        "width": 0.32504,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "netgear-ingram-micro",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "NETGEAR; no fixed sum, at least what is reasonable or required by statute",
+  "citations": [
+   {
+    "document_id": "netgear-ingram-micro",
+    "document_title": "NETGEAR and Ingram Micro distributor agreement",
+    "clause": "16. Limitation of liability / B",
+    "page": 7,
+    "quote": "NETGEAR, at its expense, agrees to maintain insurance coverage to protect against its liabilities under the Agreement in an amount no less than is reasonable or required by applicable statute",
+    "start": 33361,
+    "end": 33552,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.08756,
+        "y": 0.31247,
+        "width": 0.46941,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.32173,
+        "width": 0.57765,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.33088,
+        "width": 0.32487,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "California, excluding conflict-of-laws rules",
+  "citations": [
+   {
+    "document_id": "intuit-stamps-com",
+    "document_title": "Intuit and Stamps.com sponsorship agreement",
+    "clause": "18. General / 18.2 Applicable Law and Jurisdiction",
+    "page": 8,
+    "quote": "governed by and construed in accordance with the laws of the State of California, U.S.A., except that body of law concerning conflicts of laws",
+    "start": 32460,
+    "end": 32602,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.36218,
+        "y": 0.1747,
+        "width": 0.20202,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.18397,
+        "width": 0.52,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.19311,
+        "width": 0.29597,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "term",
+  "state": "found",
+  "value": "Later of 12 months from the Launch Date or display of 176,717,916 Impressions",
+  "citations": [
+   {
+    "document_id": "intuit-stamps-com",
+    "document_title": "Intuit and Stamps.com sponsorship agreement",
+    "clause": "12. Term and termination",
+    "page": 5,
+    "quote": "will not end until the later of (a) twelve (12) months from the Launch Date; or (2) the date Intuit displays a total of 176,717,916 Impressions",
+    "start": 20538,
+    "end": 20681,
+    "highlights": [
+     {
+      "page": 5,
+      "rects": [
+       {
+        "x": 0.49933,
+        "y": 0.75333,
+        "width": 0.08639,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.76259,
+        "width": 0.53429,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.77173,
+        "width": 0.39714,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "renewal",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "convenience",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "Yes: amounts payable by Client to Intuit under the agreement, except under Sections 15 and 16",
+  "citations": [
+   {
+    "document_id": "intuit-stamps-com",
+    "document_title": "Intuit and Stamps.com sponsorship agreement",
+    "clause": "17. Limitation of liability",
+    "page": 7,
+    "quote": "HEREUNDER (EXCEPT UNDER SECTIONS 15 AND 16), WHETHER IN CONTRACT, TORT OR ANY OTHER LEGAL THEORY, IS LIMITED TO, AND WILL NOT EXCEED, THE AMOUNTS TO BE PAID BY CLIENT TO INTUIT HEREUNDER",
+    "start": 31241,
+    "end": 31427,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.05866,
+        "y": 0.85439,
+        "width": 0.52706,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.86378,
+        "width": 0.53429,
+        "height": 0.00653
+       },
+       {
+        "x": 0.05866,
+        "y": 0.87304,
+        "width": 0.27445,
+        "height": 0.00653
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, not unreasonably withheld; exceptions for sale of substantially all related assets, and wholly-owned subsidiaries or joint ventures",
+  "citations": [
+   {
+    "document_id": "intuit-stamps-com",
+    "document_title": "Intuit and Stamps.com sponsorship agreement",
+    "clause": "18. General",
+    "page": 7,
+    "quote": "Neither party may assign this Agreement, in whole or in part … without the other party's written consent (which will not be unreasonably withheld or delayed); provided however, that either party may assign its rights and obligations hereunder in the event of a sale of all, or substantially all of such party's assets related to this Agreement … to a wholly-owned subsidiary or joint venture",
+    "start": 31458,
+    "end": 32020,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.15261,
+        "y": 0.9095,
+        "width": 0.44034,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.92791,
+        "width": 0.52706,
+        "height": 0.00677
+       }
+      ]
+     },
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.05866,
+        "y": 0.05534,
+        "width": 0.52,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.06449,
+        "width": 0.47664,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.07375,
+        "width": 0.48387,
+        "height": 0.00677
+       },
+       {
+        "x": 0.13092,
+        "y": 0.10131,
+        "width": 0.32487,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Both, via independent CPA on 30 days' notice: Client (Impressions records), Intuit (Transaction Fee records)",
+  "citations": [
+   {
+    "document_id": "intuit-stamps-com",
+    "document_title": "Intuit and Stamps.com sponsorship agreement",
+    "clause": "8. Launch date, responsibility for intuit sites and reporting / 8.5 Records/Audit",
+    "page": 4,
+    "quote": "Client may, upon no less than thirty (30) days prior written notice to Intuit, cause an independent Certified Public Accountant to inspect all relevant records of Intuit upon which the calculation of Impressions",
+    "start": 15511,
+    "end": 15722,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.52824,
+        "y": 0.71485,
+        "width": 0.04319,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.72411,
+        "width": 0.51277,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.73325,
+        "width": 0.52,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.7424,
+        "width": 0.42605,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "intuit-stamps-com",
+    "document_title": "Intuit and Stamps.com sponsorship agreement",
+    "clause": "10. FEES / 10.3 Records/Audit",
+    "page": 5,
+    "quote": "calculation of all Transaction Fees due under this Agreement. Intuit may, upon no less than thirty (30) days prior written notice to Client, cause an independent Certified Public Accountant to inspect all relevant records of Client",
+    "start": 18724,
+    "end": 18955,
+    "highlights": [
+     {
+      "page": 5,
+      "rects": [
+       {
+        "x": 0.05866,
+        "y": 0.44109,
+        "width": 0.53429,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.45024,
+        "width": 0.54151,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.4595,
+        "width": 0.53429,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.46865,
+        "width": 0.04303,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "intuit-stamps-com",
+  "column_key": "insurance",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "New York",
+  "citations": [
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "2. Customer's modification of the Materials; / 13.3 Amendments",
+    "page": 7,
+    "quote": "This Agreement will be governed by the substantive laws of the State of New York",
+    "start": 28224,
+    "end": 28304,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.02252,
+        "y": 0.70748,
+        "width": 0.54168,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.71675,
+        "width": 0.03597,
+        "height": 0.00665
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "term",
+  "state": "found",
+  "value": "From day after last signature until all Service Option Attachments expire or terminate; each attachment's term is in its Order Form",
+  "citations": [
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "2.0 IBM Services Responsibilities",
+    "page": 2,
+    "quote": "ending on the expiration and/or termination of all Service Option Attachments",
+    "start": 5075,
+    "end": 5152,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.02252,
+        "y": 0.37506,
+        "width": 0.56319,
+        "height": 0.00713
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "2.0 IBM Services Responsibilities",
+    "page": 2,
+    "quote": "The term of each Service Option Attachment is as specified on the applicable Order Form",
+    "start": 5234,
+    "end": 5321,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.02252,
+        "y": 0.39382,
+        "width": 0.54891,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.40309,
+        "width": 0.0795,
+        "height": 0.00665
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Attachments auto-renew for a term equal to the previous one, unless 90 days' written notice",
+  "citations": [
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "2.0 IBM Services Responsibilities",
+    "page": 2,
+    "quote": "Each Service Option Attachment will renew automatically for an additional term equal in duration to the previous term … unless either party notifies the other party in writing at least ninety (90) days prior to the end of the then-current term",
+    "start": 5337,
+    "end": 5622,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.02252,
+        "y": 0.43967,
+        "width": 0.56319,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.44893,
+        "width": 0.27429,
+        "height": 0.00677
+       },
+       {
+        "x": 0.10202,
+        "y": 0.45808,
+        "width": 0.46218,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.46722,
+        "width": 0.41882,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Customer only, at any calendar month end, with one month's written notice plus any early termination charges",
+  "citations": [
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "3.3 Termination for Cause",
+    "page": 2,
+    "quote": "Customer may terminate this Agreement (including all Service Option Attachments … for convenience at the end of any calendar month",
+    "start": 6501,
+    "end": 6819,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.02252,
+        "y": 0.64181,
+        "width": 0.57765,
+        "height": 0.00677
+       },
+       {
+        "x": 0.32605,
+        "y": 0.66936,
+        "width": 0.23815,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.67862,
+        "width": 0.10101,
+        "height": 0.00665
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "3.4 Termination for Convenience / a",
+    "page": 2,
+    "quote": "providing at least one month's prior written notice to IBM; and b. paying the applicable early termination charges, if any",
+    "start": 6830,
+    "end": 6955,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.06588,
+        "y": 0.69691,
+        "width": 0.45496,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.7152,
+        "width": 0.44773,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "Each party's other direct damages: greater of $100,000 or prior 12 months' charges; indemnities, injury and property damage separate",
+  "citations": [
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "2. Customer's modification of the Materials; / 9.1 IBM's Limitation of Liability / a",
+    "page": 5,
+    "quote": "indemnification payments as provided in Section 8.1; b. damages for bodily injury (including death) and damage to real property and tangible personal property; and c. the amount of any other actual direct damages, up to the greater of $100,000 or the charges paid by Customer to IBM for the Services in the twelve (12) months immediately preceding",
+    "start": 19100,
+    "end": 19453,
+    "highlights": [
+     {
+      "page": 5,
+      "rects": [
+       {
+        "x": 0.06588,
+        "y": 0.47779,
+        "width": 0.37546,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.4962,
+        "width": 0.55613,
+        "height": 0.00677
+       },
+       {
+        "x": 0.06588,
+        "y": 0.50534,
+        "width": 0.25277,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.52375,
+        "width": 0.52723,
+        "height": 0.00677
+       },
+       {
+        "x": 0.06588,
+        "y": 0.53266,
+        "width": 0.51277,
+        "height": 0.00701
+       },
+       {
+        "x": 0.06588,
+        "y": 0.54216,
+        "width": 0.28874,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "2. Customer's modification of the Materials; / 9.2 Customer's Limitation of Liability / (c)",
+    "page": 5,
+    "quote": "the amount of any other actual direct damages, up to the greater of $100,000 or the charges paid by Customer to IBM for the Services in the twelve (12) months immediately preceding",
+    "start": 20582,
+    "end": 20762,
+    "highlights": [
+     {
+      "page": 5,
+      "rects": [
+       {
+        "x": 0.05143,
+        "y": 0.78064,
+        "width": 0.54874,
+        "height": 0.00701
+       },
+       {
+        "x": 0.02252,
+        "y": 0.79014,
+        "width": 0.53445,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.79929,
+        "width": 0.20202,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Customer needs IBM's written consent, not unreasonably withheld, except to a successor by merger, consolidation or acquisition",
+  "citations": [
+   {
+    "document_id": "bluefly-ibm",
+    "document_title": "Bluefly and IBM hosting agreement",
+    "clause": "2. Customer's modification of the Materials; / 14.8 Personnel",
+    "page": 8,
+    "quote": "Customer will not assign this Agreement or any of its rights hereunder without the prior written consent of IBM, such consent not to be unreasonably withheld. Notwithstanding the foregoing, Customer may assign this Agreement to a successor organization by merger, consolidation or acquisition",
+    "start": 29998,
+    "end": 30290,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.02252,
+        "y": 0.29418,
+        "width": 0.56319,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.30333,
+        "width": 0.57042,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.31247,
+        "width": 0.57765,
+        "height": 0.00677
+       },
+       {
+        "x": 0.02252,
+        "y": 0.32173,
+        "width": 0.38269,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "audit",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "bluefly-ibm",
+  "column_key": "insurance",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "State of Delaware",
+  "citations": [
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 10.3",
+    "page": 10,
+    "quote": "This Agreement will be governed by the laws of the State of Delaware",
+    "start": 31031,
+    "end": 31099,
+    "highlights": [
+     {
+      "page": 10,
+      "rects": [
+       {
+        "x": 0.18605,
+        "y": 0.07352,
+        "width": 0.39328,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "term",
+  "state": "found",
+  "value": "Five years from the Effective Date",
+  "citations": [
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 6.1",
+    "page": 6,
+    "quote": "This Agreement will commence on the Effective Date and continue for an Initial Term of five (5) years",
+    "start": 20952,
+    "end": 21053,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.18605,
+        "y": 0.49644,
+        "width": 0.59765,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatic five-year renewals unless notice of non-renewal at least 12 months before expiry",
+  "citations": [
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 6.1",
+    "page": 6,
+    "quote": "will automatically … renew for additional periods of five (5) years unless one Party notifies the other of its intention not to renew, no less than 12 … months prior to the expiration of the then-current term",
+    "start": 21059,
+    "end": 21263,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.81193,
+        "y": 0.49644,
+        "width": 0.10403,
+        "height": 0.00891
+       },
+       {
+        "x": 0.18605,
+        "y": 0.50986,
+        "width": 0.72992,
+        "height": 0.00903
+       },
+       {
+        "x": 0.18605,
+        "y": 0.5234,
+        "width": 0.30807,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "convenience",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "Yes, mutual cap; amount redacted. Excludes material confidentiality breach, Section 7.1 indemnities, intentional misconduct, gross negligence",
+  "citations": [
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 9.1",
+    "page": 8,
+    "quote": "The maximum liability of one Party to the other Party and its affiliates in relation to this Agreement will be [***] (“Liability Cap",
+    "start": 27751,
+    "end": 27883,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.1605,
+        "y": 0.48967,
+        "width": 0.75529,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 9.1",
+    "page": 9,
+    "quote": "The Liability Cap will not apply to any (1) material confidentiality breach under Section 5, and/or (2) indemnification … obligations under Section 7.1",
+    "start": 27916,
+    "end": 28065,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.23697,
+        "y": 0.07352,
+        "width": 0.67882,
+        "height": 0.00903
+       },
+       {
+        "x": 0.23697,
+        "y": 0.08705,
+        "width": 0.16756,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 9.1",
+    "page": 9,
+    "quote": "The Liability Cap will not apply to intentional misconduct and/or gross negligence",
+    "start": 28073,
+    "end": 28155,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.23697,
+        "y": 0.10059,
+        "width": 0.46672,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, prior written consent; for affiliates or business purchasers, consent not unreasonably withheld or delayed",
+  "citations": [
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 12.2",
+    "page": 10,
+    "quote": "Neither Party may transfer or assign any of its rights or obligations under this Agreement without the prior written consent … of the other Party",
+    "start": 31533,
+    "end": 31676,
+    "highlights": [
+     {
+      "page": 10,
+      "rects": [
+       {
+        "x": 0.21126,
+        "y": 0.15451,
+        "width": 0.70471,
+        "height": 0.00903
+       },
+       {
+        "x": 0.13513,
+        "y": 0.16805,
+        "width": 0.10303,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 12.2",
+    "page": 10,
+    "quote": "subject to the other Parties consent which will not be unreasonably … withheld or delayed",
+    "start": 31871,
+    "end": 31958,
+    "highlights": [
+     {
+      "page": 10,
+      "rects": [
+       {
+        "x": 0.5284,
+        "y": 0.18147,
+        "width": 0.38739,
+        "height": 0.00903
+       },
+       {
+        "x": 0.13513,
+        "y": 0.19501,
+        "width": 0.11445,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "audit",
+  "state": "found",
+  "value": "PNC or its contracted auditors may audit Supplier's facilities; environmental monitoring records available to PNC on request",
+  "citations": [
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 2.6",
+    "page": 3,
+    "quote": "PNC or its contracted third-party auditors may enter and audit/inspect Supplier’s facilities",
+    "start": 9825,
+    "end": 9917,
+    "highlights": [
+     {
+      "page": 3,
+      "rects": [
+       {
+        "x": 0.18605,
+        "y": 0.57292,
+        "width": 0.51916,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 2.6",
+    "page": 4,
+    "quote": "Records of environmental monitoring activities by the Supplier … will be made available upon request to PNC",
+    "start": 11020,
+    "end": 11226,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.18891,
+        "y": 0.1538,
+        "width": 0.37546,
+        "height": 0.00891
+       },
+       {
+        "x": 0.33966,
+        "y": 0.16734,
+        "width": 0.25899,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "premier-fonterra",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Supplier; auto $1,000,000, employers liability $500,000 per accident; CGL and umbrella limits redacted",
+  "citations": [
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 7.1.4 For purposes of this Section 7",
+    "page": 7,
+    "quote": "Supplier shall maintain insurance",
+    "start": 24321,
+    "end": 24354,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.18605,
+        "y": 0.50238,
+        "width": 0.1916,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 7.5.1",
+    "page": 8,
+    "quote": "Employers Liability $500,000 each accident",
+    "start": 25126,
+    "end": 25168,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.66756,
+        "y": 0.11378,
+        "width": 0.23983,
+        "height": 0.00926
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 7.5.1",
+    "page": 8,
+    "quote": "Auto Liability $1,000,000 combined single limit",
+    "start": 25175,
+    "end": 25222,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.23697,
+        "y": 0.12732,
+        "width": 0.26403,
+        "height": 0.00914
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 7.5.1",
+    "page": 7,
+    "quote": "Comprehensive General Liability (CGL) Insurance with limits of not less than [***] each occurrence",
+    "start": 24538,
+    "end": 24636,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.23697,
+        "y": 0.54287,
+        "width": 0.58319,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "premier-fonterra",
+    "document_title": "Premier Nutrition and Fonterra supply agreement",
+    "clause": "Master supply agreement / 7.5.1",
+    "page": 8,
+    "quote": "Umbrella/Excess Liability with limits of not less than",
+    "start": 24863,
+    "end": 24917,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.23697,
+        "y": 0.08705,
+        "width": 0.29328,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "State of California, excluding conflict of laws principles",
+  "citations": [
+   {
+    "document_id": "staar-distributor",
+    "document_title": "STAAR Surgical distributorship agreement",
+    "clause": "25. Governing Law and Dispute Resolution",
+    "page": 14,
+    "quote": "shall be governed by and construed in accordance with the laws of the State of California",
+    "start": 44916,
+    "end": 45005,
+    "highlights": [
+     {
+      "page": 14,
+      "rects": [
+       {
+        "x": 0.38639,
+        "y": 0.38539,
+        "width": 0.52941,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "term",
+  "state": "found",
+  "value": "Starts on the Effective Date; end date left blank",
+  "citations": [
+   {
+    "document_id": "staar-distributor",
+    "document_title": "STAAR Surgical distributorship agreement",
+    "clause": "3. Term",
+    "page": 3,
+    "quote": "shall commence on the Effective Date and terminate in _____________, on",
+    "start": 6696,
+    "end": 6767,
+    "highlights": [
+     {
+      "page": 3,
+      "rects": [
+       {
+        "x": 0.30807,
+        "y": 0.07352,
+        "width": 0.45983,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Successive one-year periods, only by express written agreement before the term ends",
+  "citations": [
+   {
+    "document_id": "staar-distributor",
+    "document_title": "STAAR Surgical distributorship agreement",
+    "clause": "3. Term",
+    "page": 3,
+    "quote": "may be renewed for successive one (1) year periods if STAAR and Distributor expressly agree in writing and in their sole discretion to renew this Agreement prior to the foregoing termination date",
+    "start": 6889,
+    "end": 7084,
+    "highlights": [
+     {
+      "page": 3,
+      "rects": [
+       {
+        "x": 0.6605,
+        "y": 0.08551,
+        "width": 0.25546,
+        "height": 0.00903
+       },
+       {
+        "x": 0.08403,
+        "y": 0.09751,
+        "width": 0.83193,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.1095,
+        "width": 0.02319,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, on at least 90 days' prior written notice",
+  "citations": [
+   {
+    "document_id": "staar-distributor",
+    "document_title": "STAAR Surgical distributorship agreement",
+    "clause": "14. Termination / 14.2",
+    "page": 10,
+    "quote": "either party shall have the right to terminate this Agreement, without cause, upon no less than ninety (90) days’ prior written notice",
+    "start": 32289,
+    "end": 32423,
+    "highlights": [
+     {
+      "page": 10,
+      "rects": [
+       {
+        "x": 0.45546,
+        "y": 0.30143,
+        "width": 0.4605,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.31342,
+        "width": 0.27731,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "STAAR's liability limited to repair or replacement of defective or non-conforming Products",
+  "citations": [
+   {
+    "document_id": "staar-distributor",
+    "document_title": "STAAR Surgical distributorship agreement",
+    "clause": "9. Warranty and Quality Control / 9.1",
+    "page": 6,
+    "quote": "STAAR’s liability shall be limited to the repair or replacement of any Product which is returned to and found to be defective or non-conforming",
+    "start": 17245,
+    "end": 17388,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.68521,
+        "y": 0.24145,
+        "width": 0.23059,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.25344,
+        "width": 0.57681,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, prior written consent; STAAR exempt for affiliates or sale of the business",
+  "citations": [
+   {
+    "document_id": "staar-distributor",
+    "document_title": "STAAR Surgical distributorship agreement",
+    "clause": "19. Assignment",
+    "page": 13,
+    "quote": "without the prior written consent of the other; provided that STAAR may assign any of its rights and delegate any of its obligations hereunder to its subsidiaries and affiliated companies or in connection with a sale or transfer of all or substantially all of its business",
+    "start": 41137,
+    "end": 41409,
+    "highlights": [
+     {
+      "page": 13,
+      "rects": [
+       {
+        "x": 0.34034,
+        "y": 0.27743,
+        "width": 0.57563,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.28943,
+        "width": 0.8316,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.30143,
+        "width": 0.08202,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "audit",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "staar-distributor",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Distributor; general and product liability, at least US$2 million per occurrence, US$5 million aggregate",
+  "citations": [
+   {
+    "document_id": "staar-distributor",
+    "document_title": "STAAR Surgical distributorship agreement",
+    "clause": "13. Indemnification; Infringement; Insurance; and Limitation of Liability / 13.2",
+    "page": 10,
+    "quote": "Distributor shall, at its own expense, maintain at a minimum general and product liability coverage in the Territory of at least US$2 million per occurrence, US$5 million in the aggregate",
+    "start": 29803,
+    "end": 29990,
+    "highlights": [
+     {
+      "page": 10,
+      "rects": [
+       {
+        "x": 0.16151,
+        "y": 0.06128,
+        "width": 0.75429,
+        "height": 0.00926
+       },
+       {
+        "x": 0.0842,
+        "y": 0.07328,
+        "width": 0.30941,
+        "height": 0.00926
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "State of Israel",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "21. General / 22.3 Relationship of the Parties",
+    "page": 12,
+    "quote": "shall be governed by the law of the State of Israel",
+    "start": 33340,
+    "end": 33391,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.77513,
+        "y": 0.21746,
+        "width": 0.14084,
+        "height": 0.00903
+       },
+       {
+        "x": 0.11916,
+        "y": 0.22945,
+        "width": 0.14639,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "term",
+  "state": "found",
+  "value": "Initial term \"of year\" from the Effective Date; the number of years is missing from the text",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "2. Term",
+    "page": 1,
+    "quote": "shall commence on the Effective Date and shall continue for an initial term of year as of the Effective Date",
+    "start": 1763,
+    "end": 1871,
+    "highlights": [
+     {
+      "page": 1,
+      "rects": [
+       {
+        "x": 0.21462,
+        "y": 0.33741,
+        "width": 0.60672,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatic successive one-year renewals unless either party gives written notice at least 90 days before the anniversary date",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "2. Term",
+    "page": 1,
+    "quote": "shall automatically be renewed for successive one (1) year increments unless either party request in writing, at least ninety (90) days prior to the anniversary date",
+    "start": 1888,
+    "end": 2053,
+    "highlights": [
+     {
+      "page": 1,
+      "rects": [
+       {
+        "x": 0.12017,
+        "y": 0.34941,
+        "width": 0.79563,
+        "height": 0.00903
+       },
+       {
+        "x": 0.12017,
+        "y": 0.3614,
+        "width": 0.11815,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, at any time, with at least four months' written notice",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "15. Termination",
+    "page": 9,
+    "quote": "either party may terminate this Agreement at any time without cause by giving to the other party, not less than four (4) months written notice",
+    "start": 23310,
+    "end": 23452,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.50622,
+        "y": 0.14549,
+        "width": 0.40958,
+        "height": 0.00903
+       },
+       {
+        "x": 0.12017,
+        "y": 0.15748,
+        "width": 0.39042,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "Contractor only: amount it actually received for the manufacturing that is the subject of the claim",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "18. Limitation of Liability / 18.3",
+    "page": 11,
+    "quote": "CONTRACTOR’S LIABILITY IS FURTHER LIMITED IN ANY EVENT, UNDER ANY LAW, RULE OR REGULATION, TO ANY AMOUNT IT ACTUALLY RECEIVED IN CONSIDERATION OF THE MANUFACTURING SUBJECT MATTER OF THE RESPECTIVE CLAIM",
+    "start": 29995,
+    "end": 30197,
+    "highlights": [
+     {
+      "page": 11,
+      "rects": [
+       {
+        "x": 0.49513,
+        "y": 0.1696,
+        "width": 0.42067,
+        "height": 0.00891
+       },
+       {
+        "x": 0.11916,
+        "y": 0.18159,
+        "width": 0.79681,
+        "height": 0.00891
+       },
+       {
+        "x": 0.11916,
+        "y": 0.19359,
+        "width": 0.4037,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, prior written consent, not unreasonably withheld; Contractor may assign payment rights to banks or first tier financial institutions",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "21. General / 22.11 Successors, Assignment",
+    "page": 13,
+    "quote": "Neither Party shall have the right to assign or otherwise transfer its rights or obligations under this Agreement except with the prior written consent of the other Party, not to be unreasonably withheld or delayed. Notwithstanding the foregoing, Contractor shall be entitled to assign its rights to be paid hereunder to banks or first tier financial institutions",
+    "start": 35560,
+    "end": 35923,
+    "highlights": [
+     {
+      "page": 13,
+      "rects": [
+       {
+        "x": 0.4563,
+        "y": 0.1215,
+        "width": 0.45966,
+        "height": 0.00903
+       },
+       {
+        "x": 0.11916,
+        "y": 0.13349,
+        "width": 0.79664,
+        "height": 0.00903
+       },
+       {
+        "x": 0.11899,
+        "y": 0.14549,
+        "width": 0.79697,
+        "height": 0.00903
+       },
+       {
+        "x": 0.11916,
+        "y": 0.15748,
+        "width": 0.0679,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Customer may audit Contractor's quality procedures on three business days' written notice; no general records audit stated",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "9. Quality",
+    "page": 6,
+    "quote": "Contractor shall permit Customer to audit its quality procedures, upon three (3) business day advance written notice to Contractor",
+    "start": 14056,
+    "end": 14186,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.11916,
+        "y": 0.07352,
+        "width": 0.74185,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "invasix-flextronics",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Customer, for its finished Products or materials stored at Contractor's premises; no amount stated",
+  "citations": [
+   {
+    "document_id": "invasix-flextronics",
+    "document_title": "Invasix and Flextronics manufacturing agreement",
+    "clause": "21. General / 22.8",
+    "page": 13,
+    "quote": "Customer specifically agrees to maintain insurance coverage for any finished Products or materials which passes to Customer pursuant to this Agreement and which is stored on the premises of Contractor",
+    "start": 35156,
+    "end": 35356,
+    "highlights": [
+     {
+      "page": 13,
+      "rects": [
+       {
+        "x": 0.18319,
+        "y": 0.08551,
+        "width": 0.73277,
+        "height": 0.00903
+       },
+       {
+        "x": 0.11916,
+        "y": 0.09751,
+        "width": 0.44235,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "Laws of India, excluding conflict-of-laws rules.",
+  "citations": [
+   {
+    "document_id": "pc-financial-mobimagic",
+    "document_title": "PC Financial and Mobimagic service agreement",
+    "clause": "10. Miscellaneous / 10.3",
+    "page": 6,
+    "quote": "is to be interpreted in accordance with the laws of India, save for that body of law which governs the conflict of laws",
+    "start": 18695,
+    "end": 18814,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.60622,
+        "y": 0.27672,
+        "width": 0.29311,
+        "height": 0.00903
+       },
+       {
+        "x": 0.14353,
+        "y": 0.28872,
+        "width": 0.37815,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "term",
+  "state": "found",
+  "value": "April 1, 2019 through March 30, 2020, unless terminated earlier.",
+  "citations": [
+   {
+    "document_id": "pc-financial-mobimagic",
+    "document_title": "PC Financial and Mobimagic service agreement",
+    "clause": "1. Definitions / 1.4",
+    "page": 1,
+    "quote": "Service Period” means April. 1st 2019 through to March 30, 2020",
+    "start": 2357,
+    "end": 2420,
+    "highlights": [
+     {
+      "page": 1,
+      "rects": [
+       {
+        "x": 0.14353,
+        "y": 0.33741,
+        "width": 0.37765,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "pc-financial-mobimagic",
+    "document_title": "PC Financial and Mobimagic service agreement",
+    "clause": "9. Term & termination",
+    "page": 5,
+    "quote": "The Agreement shall commence on the Effective Date and continue in effect for the Service Period, unless terminated earlier",
+    "start": 15938,
+    "end": 16061,
+    "highlights": [
+     {
+      "page": 5,
+      "rects": [
+       {
+        "x": 0.14353,
+        "y": 0.35998,
+        "width": 0.73832,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Only by signed writing of both Parties; no renewal length or notice period stated.",
+  "citations": [
+   {
+    "document_id": "pc-financial-mobimagic",
+    "document_title": "PC Financial and Mobimagic service agreement",
+    "clause": "9. Term & termination",
+    "page": 5,
+    "quote": "The Agreement may be extended or renewed by the Parties in a writing executed by authorized representatives of each of the Parties",
+    "start": 16216,
+    "end": 16346,
+    "highlights": [
+     {
+      "page": 5,
+      "rects": [
+       {
+        "x": 0.23277,
+        "y": 0.38397,
+        "width": 0.66504,
+        "height": 0.00891
+       },
+       {
+        "x": 0.14353,
+        "y": 0.39596,
+        "width": 0.07748,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "convenience",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "Yes, each Party: aggregate fees and expenses owed by PC Financial for services performed.",
+  "citations": [
+   {
+    "document_id": "pc-financial-mobimagic",
+    "document_title": "PC Financial and Mobimagic service agreement",
+    "clause": "10. Miscellaneous / 10.2",
+    "page": 6,
+    "quote": "WILL NOT EXCEED THE AGGREGATE AMOUNT OF FEES AND EXPENSES OWED BY PC FINANCIAL TO MOBIMAGIC FOR SERVICES PERFORMED UNDER THIS AGREEMENT",
+    "start": 18474,
+    "end": 18609,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.83227,
+        "y": 0.24086,
+        "width": 0.06555,
+        "height": 0.00891
+       },
+       {
+        "x": 0.14353,
+        "y": 0.25285,
+        "width": 0.75429,
+        "height": 0.00891
+       },
+       {
+        "x": 0.14353,
+        "y": 0.26485,
+        "width": 0.24504,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, the other Party's express prior written consent.",
+  "citations": [
+   {
+    "document_id": "pc-financial-mobimagic",
+    "document_title": "PC Financial and Mobimagic service agreement",
+    "clause": "10. Miscellaneous / 10.4",
+    "page": 6,
+    "quote": "This Agreement may not be assigned, delegated, or otherwise transferred, in whole or in part, by operation of law or otherwise, by a Party without the other Party’s express prior written consent",
+    "start": 19743,
+    "end": 19937,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.14353,
+        "y": 0.39667,
+        "width": 0.75429,
+        "height": 0.00903
+       },
+       {
+        "x": 0.14353,
+        "y": 0.40867,
+        "width": 0.35345,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Reserve Bank of India or its authorized persons: PC Financial's records held by Mobimagic.",
+  "citations": [
+   {
+    "document_id": "pc-financial-mobimagic",
+    "document_title": "PC Financial and Mobimagic service agreement",
+    "clause": "4. Rights and obligations / 4.8",
+    "page": 4,
+    "quote": "the Reserve Bank of India (hereafter “RBI”) or persons authorized by it has right to access and inspect the PC Financial’s documents, records of Service transactions and other necessary information related to the Services or Activity given to, stored or processed by Mobimagic",
+    "start": 10734,
+    "end": 11010,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.38975,
+        "y": 0.13278,
+        "width": 0.50807,
+        "height": 0.00903
+       },
+       {
+        "x": 0.14353,
+        "y": 0.14477,
+        "width": 0.75445,
+        "height": 0.00903
+       },
+       {
+        "x": 0.14353,
+        "y": 0.15677,
+        "width": 0.29714,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "pc-financial-mobimagic",
+  "column_key": "insurance",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "California",
+  "citations": [
+   {
+    "document_id": "wpt-zynga",
+    "document_title": "WPT and Zynga content license agreement",
+    "clause": "10. Miscellaneous / g. Governing Law and Forum",
+    "page": 8,
+    "quote": "governed by and interpreted in accordance with the laws of the State of California",
+    "start": 32101,
+    "end": 32183,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.57193,
+        "y": 0.5114,
+        "width": 0.33361,
+        "height": 0.00891
+       },
+       {
+        "x": 0.18605,
+        "y": 0.5234,
+        "width": 0.12336,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "term",
+  "state": "found",
+  "value": "Three years from the Effective Date, unless terminated earlier",
+  "citations": [
+   {
+    "document_id": "wpt-zynga",
+    "document_title": "WPT and Zynga content license agreement",
+    "clause": "3. Term",
+    "page": 2,
+    "quote": "This Agreement will be in effect for three (3) years from the Effective Date (“Initial Term",
+    "start": 3039,
+    "end": 3130,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.17261,
+        "y": 0.05558,
+        "width": 0.5079,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatic two-year extension if WPT receives over $12,000,000 within the Initial Term; no notice stated",
+  "citations": [
+   {
+    "document_id": "wpt-zynga",
+    "document_title": "WPT and Zynga content license agreement",
+    "clause": "3. Term",
+    "page": 2,
+    "quote": "This Agreement shall automatically extend for an additional two (2) years on the same terms herein (“Renewal Term”) provided WPT receives payments greater than twelve million U.S. dollars ($12,000,000) within the Initial Term",
+    "start": 3194,
+    "end": 3419,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.25563,
+        "y": 0.06758,
+        "width": 0.61782,
+        "height": 0.00891
+       },
+       {
+        "x": 0.13513,
+        "y": 0.07933,
+        "width": 0.65899,
+        "height": 0.00914
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "convenience",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, prior written consent; only notice needed for internal reorganization, merger or sale of the party",
+  "citations": [
+   {
+    "document_id": "wpt-zynga",
+    "document_title": "WPT and Zynga content license agreement",
+    "clause": "10. Miscellaneous / h. Assignment",
+    "page": 8,
+    "quote": "Without the prior written consent of the other party, neither party shall assign or transfer any of its rights or obligations hereunder",
+    "start": 32789,
+    "end": 32924,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.78689,
+        "y": 0.57138,
+        "width": 0.09832,
+        "height": 0.00891
+       },
+       {
+        "x": 0.18605,
+        "y": 0.58337,
+        "width": 0.63277,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "wpt-zynga",
+    "document_title": "WPT and Zynga content license agreement",
+    "clause": "10. Miscellaneous / h. Assignment",
+    "page": 8,
+    "quote": "notice, but no consent shall be required for such assignment or transfer in connection with an internal reorganization or sale of the transferring party, including by merger or other business combination",
+    "start": 33094,
+    "end": 33297,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.31496,
+        "y": 0.60736,
+        "width": 0.57328,
+        "height": 0.00891
+       },
+       {
+        "x": 0.18605,
+        "y": 0.61936,
+        "width": 0.55412,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "audit",
+  "state": "found",
+  "value": "WPT's authorized representatives, including independent auditors, may examine Zynga's records with advance notice",
+  "citations": [
+   {
+    "document_id": "wpt-zynga",
+    "document_title": "WPT and Zynga content license agreement",
+    "clause": "3. Payment / e. Audit Rights",
+    "page": 6,
+    "quote": "Zynga shall permit such records to be examined by authorized representatives of WPT, including such independent auditors as WPT may designate, during usual business hours, with advance notice",
+    "start": 19056,
+    "end": 19247,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.32689,
+        "y": 0.29549,
+        "width": 0.57412,
+        "height": 0.00891
+       },
+       {
+        "x": 0.18605,
+        "y": 0.30748,
+        "width": 0.54387,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "wpt-zynga",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Each party; liability insurance sufficient to cover the risks, no fixed amount",
+  "citations": [
+   {
+    "document_id": "wpt-zynga",
+    "document_title": "WPT and Zynga content license agreement",
+    "clause": "10. Miscellaneous",
+    "page": 8,
+    "quote": "Each party agrees to carry liability insurance sufficient to cover the risks posed under this Agreement",
+    "start": 29389,
+    "end": 29492,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.25143,
+        "y": 0.23551,
+        "width": 0.57429,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "Texas",
+  "citations": [
+   {
+    "document_id": "apollo-establishment-labs",
+    "document_title": "Apollo Endosurgery and Establishment Labs supply agreement",
+    "clause": "10. General provisions",
+    "page": 13,
+    "quote": "governed by and construed in accordance with the laws of the State of Texas",
+    "start": 37205,
+    "end": 37280,
+    "highlights": [
+     {
+      "page": 13,
+      "rects": [
+       {
+        "x": 0.08723,
+        "y": 0.45439,
+        "width": 0.4916,
+        "height": 0.01093
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "term",
+  "state": "found",
+  "value": "Five years from the Effective Date",
+  "citations": [
+   {
+    "document_id": "apollo-establishment-labs",
+    "document_title": "Apollo Endosurgery and Establishment Labs supply agreement",
+    "clause": "2. Term and termination",
+    "page": 2,
+    "quote": "This Agreement shall commence on the Effective Date and shall be valid for a period of five (5) years",
+    "start": 4730,
+    "end": 4831,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.25378,
+        "y": 0.48729,
+        "width": 0.64202,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatic one-year renewals unless terminated on one year's written notice before the current period expires",
+  "citations": [
+   {
+    "document_id": "apollo-establishment-labs",
+    "document_title": "Apollo Endosurgery and Establishment Labs supply agreement",
+    "clause": "2. Term and termination",
+    "page": 2,
+    "quote": "with automatic renewal of one year thereafter until terminated by either party with one (1) year written notice prior to the expiration of the initial period or any extension period thereof",
+    "start": 4832,
+    "end": 5021,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.08723,
+        "y": 0.49857,
+        "width": 0.3884,
+        "height": 0.01105
+       }
+      ]
+     },
+     {
+      "page": 3,
+      "rects": [
+       {
+        "x": 0.08723,
+        "y": 0.07197,
+        "width": 0.76706,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "convenience",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, the other party's prior written consent; Apollo exempt for parent/subsidiary, asset purchaser or acquirer",
+  "citations": [
+   {
+    "document_id": "apollo-establishment-labs",
+    "document_title": "Apollo Endosurgery and Establishment Labs supply agreement",
+    "clause": "10. General provisions",
+    "page": 13,
+    "quote": "Neither Party shall have the right to assign this Agreement or any of its rights or obligations hereunder without the prior written consent of the other Party",
+    "start": 37723,
+    "end": 37881,
+    "highlights": [
+     {
+      "page": 13,
+      "rects": [
+       {
+        "x": 0.24101,
+        "y": 0.51128,
+        "width": 0.64202,
+        "height": 0.01105
+       },
+       {
+        "x": 0.08723,
+        "y": 0.52257,
+        "width": 0.32571,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "apollo-establishment-labs",
+    "document_title": "Apollo Endosurgery and Establishment Labs supply agreement",
+    "clause": "10. General provisions",
+    "page": 13,
+    "quote": "without the prior consent of ESTABLISHMENT, assign all of its rights under this Agreement to (i) a parent or subsidiary of Apollo, (ii) a purchaser of all or substantially all the Apollo assets related to this Agreement, or (iii) a third party acquiring control of Apollo",
+    "start": 37946,
+    "end": 38217,
+    "highlights": [
+     {
+      "page": 13,
+      "rects": [
+       {
+        "x": 0.86252,
+        "y": 0.52257,
+        "width": 0.04908,
+        "height": 0.01105
+       },
+       {
+        "x": 0.08723,
+        "y": 0.53385,
+        "width": 0.01916,
+        "height": 0.01093
+       }
+      ]
+     },
+     {
+      "page": 14,
+      "rects": [
+       {
+        "x": 0.08723,
+        "y": 0.07197,
+        "width": 0.79261,
+        "height": 0.01105
+       },
+       {
+        "x": 0.08723,
+        "y": 0.08325,
+        "width": 0.7958,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Apollo and its agents: Establishment's facilities, processes and Product test records, on notice during business hours",
+  "citations": [
+   {
+    "document_id": "apollo-establishment-labs",
+    "document_title": "Apollo Endosurgery and Establishment Labs supply agreement",
+    "clause": "7. Regulatory and quality",
+    "page": 9,
+    "quote": "ESTABLISHMENT shall permit APOLLO and its agents, during business hours and upon notice to ESTABLISHMENT, to inspect the Facilities … as well as all test records regarding the Product",
+    "start": 24017,
+    "end": 24360,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.25916,
+        "y": 0.19869,
+        "width": 0.65563,
+        "height": 0.01105
+       },
+       {
+        "x": 0.08723,
+        "y": 0.20998,
+        "width": 0.2879,
+        "height": 0.01093
+       },
+       {
+        "x": 0.61059,
+        "y": 0.22114,
+        "width": 0.3042,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "apollo-establishment-labs",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Establishment: commercial general liability, at least $1,000,000 per occurrence and $2,000,000 annual aggregate",
+  "citations": [
+   {
+    "document_id": "apollo-establishment-labs",
+    "document_title": "Apollo Endosurgery and Establishment Labs supply agreement",
+    "clause": "8. Indemnification, limitation of liability and insurance / (c)",
+    "page": 11,
+    "quote": "ESTABLISHMENT, at its sole cost and expense, will maintain appropriate insurance including, but not limited to, Commercial General Liability Insurance … with limits of not less than $1,000,000 per occurrence. As of January 1, 2015, such insurance shall also have annual aggregate limits not less than $2,000,000",
+    "start": 30102,
+    "end": 30496,
+    "highlights": [
+     {
+      "page": 11,
+      "rects": [
+       {
+        "x": 0.28252,
+        "y": 0.24216,
+        "width": 0.62908,
+        "height": 0.01105
+       },
+       {
+        "x": 0.08723,
+        "y": 0.25344,
+        "width": 0.34655,
+        "height": 0.01105
+       },
+       {
+        "x": 0.21109,
+        "y": 0.26437,
+        "width": 0.6921,
+        "height": 0.01128
+       },
+       {
+        "x": 0.08723,
+        "y": 0.27565,
+        "width": 0.31025,
+        "height": 0.01128
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "New York",
+  "citations": [
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "16. Miscellaneous Provisions / 16.02",
+    "page": 16,
+    "quote": "This Agreement shall be governed by, and construed in accordance with the law of the State of New York",
+    "start": 47258,
+    "end": 47360,
+    "highlights": [
+     {
+      "page": 16,
+      "rects": [
+       {
+        "x": 0.17563,
+        "y": 0.13349,
+        "width": 0.62605,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "term",
+  "state": "found",
+  "value": "From the Effective Date until July 31, 2019",
+  "citations": [
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "1. Term",
+    "page": 1,
+    "quote": "shall commence on the Effective Date and shall continue until July 31, 2019 (the “Initial Term",
+    "start": 1619,
+    "end": 1713,
+    "highlights": [
+     {
+      "page": 1,
+      "rects": [
+       {
+        "x": 0.82639,
+        "y": 0.2677,
+        "width": 0.08958,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.28052,
+        "width": 0.44689,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatic successive six-month terms, unless either party gives at least 30 days' written notice before expiration",
+  "citations": [
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "1. Term",
+    "page": 1,
+    "quote": "this Agreement shall automatically renew for successive terms of six (6) months … unless written notice is given by either Party no later than thirty (30) days in advance of the expiration",
+    "start": 1745,
+    "end": 2003,
+    "highlights": [
+     {
+      "page": 1,
+      "rects": [
+       {
+        "x": 0.68723,
+        "y": 0.28052,
+        "width": 0.22874,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.29252,
+        "width": 0.21798,
+        "height": 0.00891
+       },
+       {
+        "x": 0.72739,
+        "y": 0.29252,
+        "width": 0.18857,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.30451,
+        "width": 0.38185,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "convenience",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "$2,000,000 per party, excluding Section 8 payments and indemnification obligations",
+  "citations": [
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "10. Agency, Indemnification and Insurance / 10.06",
+    "page": 12,
+    "quote": "EXCEPT WITH RESPECT TO EACH PARTY’S INDEMNIFICATION OBLIGATIONS UNDER THIS AGREEMENT",
+    "start": 37161,
+    "end": 37245,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.17076,
+        "y": 0.21758,
+        "width": 0.65227,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "10. Agency, Indemnification and Insurance / 10.06",
+    "page": 12,
+    "quote": "SHALL NOT EXCEED $2,000,000.00 (EXCLUDING ANY AMOUNTS DUE AND PAYABLE PURSUANT TO SECTION 8 HEREUNDER",
+    "start": 37636,
+    "end": 37737,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.46891,
+        "y": 0.2652,
+        "width": 0.44689,
+        "height": 0.00926
+       },
+       {
+        "x": 0.0842,
+        "y": 0.27969,
+        "width": 0.30756,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, written consent; Calm exempt for affiliates or acquirer of substantially all assets, unless primarily an airport spa provider",
+  "citations": [
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "16. Miscellaneous Provisions / 16.05",
+    "page": 16,
+    "quote": "Neither Party shall assign or transfer this Agreement or its rights hereunder without first obtaining the consent of the other, in writing",
+    "start": 48423,
+    "end": 48561,
+    "highlights": [
+     {
+      "page": 16,
+      "rects": [
+       {
+        "x": 0.17546,
+        "y": 0.25344,
+        "width": 0.7405,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.26544,
+        "width": 0.04437,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "16. Miscellaneous Provisions / 16.05",
+    "page": 16,
+    "quote": "Calm may, without the prior written consent of XSPA, assign or otherwise transfer its rights and obligations to an affiliate of Calm or the acquirer of all or substantially all of the assets of Calm",
+    "start": 48808,
+    "end": 49006,
+    "highlights": [
+     {
+      "page": 16,
+      "rects": [
+       {
+        "x": 0.70571,
+        "y": 0.27743,
+        "width": 0.21025,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.28943,
+        "width": 0.83176,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.30143,
+        "width": 0.05059,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "16. Miscellaneous Provisions / 16.05",
+    "page": 16,
+    "quote": "consent of XSPA shall be required … if such acquirer’s primary business is an airport-based provider of spa services",
+    "start": 49050,
+    "end": 49263,
+    "highlights": [
+     {
+      "page": 16,
+      "rects": [
+       {
+        "x": 0.37916,
+        "y": 0.30143,
+        "width": 0.20067,
+        "height": 0.00903
+       },
+       {
+        "x": 0.29849,
+        "y": 0.31342,
+        "width": 0.44655,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Both parties, on reasonable advance notice, during the Term and six months after",
+  "citations": [
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "8. Payments / 8.02",
+    "page": 5,
+    "quote": "XSPA’s representatives may, from time to time during regular business hours on reasonable advance notice, during the Term of this Agreement and for a period of six (6) months thereafter, inspect and audit such books and records",
+    "start": 14998,
+    "end": 15225,
+    "highlights": [
+     {
+      "page": 5,
+      "rects": [
+       {
+        "x": 0.86941,
+        "y": 0.32553,
+        "width": 0.04639,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.33741,
+        "width": 0.8316,
+        "height": 0.00903
+       },
+       {
+        "x": 0.08403,
+        "y": 0.34941,
+        "width": 0.45782,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "Santa clara, ca 95054 / 8.07",
+    "page": 8,
+    "quote": "Calm’s representatives may, from time to time during regular business hours on reasonable advance notice, during the Term of this Agreement and for a period of six (6) months thereafter, inspect and audit such books and records",
+    "start": 21761,
+    "end": 21988,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.0842,
+        "y": 0.12458,
+        "width": 0.83176,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.13658,
+        "width": 0.47126,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "xpresspa-calm",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "XSPA: $3,000,000 general liability, $10,000,000 umbrella, $1,000,000 employer's liability; also property and statutory workers' compensation",
+  "citations": [
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "10. Agency, Indemnification and Insurance / 10.05",
+    "page": 12,
+    "quote": "XSPA shall obtain, and thereafter maintain during the Term, the following insurance: (a) Special form property policy",
+    "start": 35483,
+    "end": 35600,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.17277,
+        "y": 0.06152,
+        "width": 0.46941,
+        "height": 0.00903
+       },
+       {
+        "x": 0.18605,
+        "y": 0.07352,
+        "width": 0.17882,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "10. Agency, Indemnification and Insurance / 10.05",
+    "page": 12,
+    "quote": "Workers’ Compensation Insurance in the statutorily required amount … together with Employer’s Liability Insurance with a limit of $1,000,000 for each accident",
+    "start": 35700,
+    "end": 35961,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.20571,
+        "y": 0.08551,
+        "width": 0.38471,
+        "height": 0.00903
+       },
+       {
+        "x": 0.37731,
+        "y": 0.09727,
+        "width": 0.49815,
+        "height": 0.00926
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "xpresspa-calm",
+    "document_title": "XpresSpa and Calm marketing agreement",
+    "clause": "10. Agency, Indemnification and Insurance / 10.05 / (c)",
+    "page": 12,
+    "quote": "in the amount of not less than $3,000,000 combined single limit with umbrella liability coverage with a limit of not less than $10,000,000",
+    "start": 36131,
+    "end": 36269,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.31429,
+        "y": 0.12126,
+        "width": 0.59849,
+        "height": 0.00926
+       },
+       {
+        "x": 0.13513,
+        "y": 0.13325,
+        "width": 0.15899,
+        "height": 0.00926
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "Arizona, without regard to conflict of laws provisions.",
+  "citations": [
+   {
+    "document_id": "clear-capital-radialspark",
+    "document_title": "Clear Capital and RadialSpark services agreement",
+    "clause": "11. Severability; governing law",
+    "page": 8,
+    "quote": "This Agreement shall be governed by and construed in accordance with the laws of the Arizona",
+    "start": 17533,
+    "end": 17625,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.35866,
+        "y": 0.20689,
+        "width": 0.52454,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "term",
+  "state": "found",
+  "value": "No fixed term; from the agreement date until terminated by either party under Paragraph 6.",
+  "citations": [
+   {
+    "document_id": "clear-capital-radialspark",
+    "document_title": "Clear Capital and RadialSpark services agreement",
+    "clause": "2. TERM",
+    "page": 4,
+    "quote": "shall begin on the date hereof and shall continue until terminated by either party pursuant to Paragraph 6 hereof",
+    "start": 5844,
+    "end": 5957,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.29647,
+        "y": 0.07886,
+        "width": 0.61042,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "renewal",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, 15 days' advance notice, only when no uncompleted Statement of Work is outstanding.",
+  "citations": [
+   {
+    "document_id": "clear-capital-radialspark",
+    "document_title": "Clear Capital and RadialSpark services agreement",
+    "clause": "6. Termination",
+    "page": 7,
+    "quote": "At any time that there is no uncompleted Statement of Work outstanding, either party may terminate this Agreement for any or no reason upon fifteen (15) days advance notice",
+    "start": 13363,
+    "end": 13535,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.10252,
+        "y": 0.06722,
+        "width": 0.81765,
+        "height": 0.00867
+       },
+       {
+        "x": 0.08387,
+        "y": 0.07886,
+        "width": 0.13647,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "liability_cap",
+  "state": "found",
+  "value": "Contractor: fees paid for the services concerned, except Paragraph 9 obligations. Company: fees paid to Contractor.",
+  "citations": [
+   {
+    "document_id": "clear-capital-radialspark",
+    "document_title": "Clear Capital and RadialSpark services agreement",
+    "clause": "7. Limitations of liability; indemnification of contractor",
+    "page": 7,
+    "quote": "EXCEPT WITH RESPECT TO CONTRACTOR’S OBLIGATIONS PURSUANT TO PARAGRAPH 9 HEREOF, CONTRACTOR'S MAXIMUM LIABILITY … SHALL BE LIMITED TO THE AMOUNT OF FEES PAID TO CONTRACTOR FOR THE PERFORMANCE OF SUCH SERVICES",
+    "start": 14273,
+    "end": 14587,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.10067,
+        "y": 0.16045,
+        "width": 0.76185,
+        "height": 0.00855
+       },
+       {
+        "x": 0.08387,
+        "y": 0.17209,
+        "width": 0.06235,
+        "height": 0.00855
+       },
+       {
+        "x": 0.12622,
+        "y": 0.18373,
+        "width": 0.69395,
+        "height": 0.00855
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "clear-capital-radialspark",
+    "document_title": "Clear Capital and RadialSpark services agreement",
+    "clause": "7. Limitations of liability; indemnification of contractor",
+    "page": 7,
+    "quote": "MAXIMUM LIABILITY TO CONTRACTOR FOR ANY REASON ARISING OUT OF THIS AGREEMENT SHALL BE LIMITED TO THE AMOUNT OF FEES PAID TO CONTRACTOR",
+    "start": 14599,
+    "end": 14733,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.08387,
+        "y": 0.19537,
+        "width": 0.82202,
+        "height": 0.00855
+       },
+       {
+        "x": 0.08387,
+        "y": 0.20701,
+        "width": 0.17613,
+        "height": 0.00855
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, either party needs the other's prior written consent, not to be unreasonably withheld.",
+  "citations": [
+   {
+    "document_id": "clear-capital-radialspark",
+    "document_title": "Clear Capital and RadialSpark services agreement",
+    "clause": "10. Nonassignability",
+    "page": 8,
+    "quote": "Neither party shall assign, transfer, or subcontract this Agreement or any of its obligations hereunder without the other party's express, prior written consent, which will not be unreasonably withheld",
+    "start": 16980,
+    "end": 17181,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.24269,
+        "y": 0.16033,
+        "width": 0.68067,
+        "height": 0.00867
+       },
+       {
+        "x": 0.08387,
+        "y": 0.17197,
+        "width": 0.39244,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "audit",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "clear-capital-radialspark",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Contractor: general liability and professional E&O, at least $1,000,000 each; workers compensation as required by statute.",
+  "citations": [
+   {
+    "document_id": "clear-capital-radialspark",
+    "document_title": "Clear Capital and RadialSpark services agreement",
+    "clause": "14. Insurance",
+    "page": 9,
+    "quote": "Contractor shall maintain workers compensation insurance in the amount required by statute, comprehensive general liability insurance with coverage of at least one million dollars ($1,000,000) and professional errors and omissions insurance … with coverage of at least one million dollars ($1,000,000",
+    "start": 19033,
+    "end": 19382,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.40857,
+        "y": 0.10214,
+        "width": 0.50454,
+        "height": 0.00867
+       },
+       {
+        "x": 0.08387,
+        "y": 0.11354,
+        "width": 0.80185,
+        "height": 0.00891
+       },
+       {
+        "x": 0.33647,
+        "y": 0.12518,
+        "width": 0.31378,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "New Jersey",
+  "citations": [
+   {
+    "document_id": "cca-emerson",
+    "document_title": "CCA Industries and Emerson outsourcing agreement",
+    "clause": "ARTICLE IX Miscellaneous / 9.07 Governing Law",
+    "page": 12,
+    "quote": "construed and interpreted in accordance with the laws of that State applicable to agreements made and to be performed in the State of New Jersey",
+    "start": 26889,
+    "end": 27033,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.0842,
+        "y": 0.17245,
+        "width": 0.83277,
+        "height": 0.01105
+       },
+       {
+        "x": 0.0842,
+        "y": 0.18895,
+        "width": 0.13798,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "term",
+  "state": "found",
+  "value": "Six months from January 20, 2014",
+  "citations": [
+   {
+    "document_id": "cca-emerson",
+    "document_title": "CCA Industries and Emerson outsourcing agreement",
+    "clause": "ARTICLE I1",
+    "page": 4,
+    "quote": "This agreement shall commence on January 20, 2014 (the “Effective Date”) and shall continue in effect for six (6) months (the “Initial Term",
+    "start": 5527,
+    "end": 5666,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.1642,
+        "y": 0.2272,
+        "width": 0.71782,
+        "height": 0.01105
+       },
+       {
+        "x": 0.0842,
+        "y": 0.24371,
+        "width": 0.17345,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatic successive six-month renewals, unless either party gives notice at least six months before term end",
+  "citations": [
+   {
+    "document_id": "cca-emerson",
+    "document_title": "CCA Industries and Emerson outsourcing agreement",
+    "clause": "ARTICLE I1",
+    "page": 4,
+    "quote": "shall automatically renew for successive six (6) month periods unless written notice is provided of either party’s intent not to renew at least six (6) months before the end of the then-current term",
+    "start": 5685,
+    "end": 5883,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.36202,
+        "y": 0.24371,
+        "width": 0.53798,
+        "height": 0.01105
+       },
+       {
+        "x": 0.08403,
+        "y": 0.26021,
+        "width": 0.68437,
+        "height": 0.01093
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party after Initial Period, six months' written notice; Company may give less by paying Termination Fee",
+  "citations": [
+   {
+    "document_id": "cca-emerson",
+    "document_title": "CCA Industries and Emerson outsourcing agreement",
+    "clause": "ARTICLE VIII Termination / 8.01 Termination / (c) In accordance with the provisions of Section 8",
+    "page": 9,
+    "quote": "Either party hereto may terminate this Agreement after the Initial Period upon at least six (6) months’ prior written notice to the other party thereof. The Company may terminate this Agreement in accordance with the immediately preceding sentence but with less than six (6) months’ prior written notice to Contractor; provided, that in such event, the Company shall pay Contractor an amount equal to the Termination Fee",
+    "start": 20946,
+    "end": 21366,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.15849,
+        "y": 0.29537,
+        "width": 0.7563,
+        "height": 0.01105
+       },
+       {
+        "x": 0.13513,
+        "y": 0.31188,
+        "width": 0.78286,
+        "height": 0.01105
+       },
+       {
+        "x": 0.13496,
+        "y": 0.32838,
+        "width": 0.78101,
+        "height": 0.01105
+       },
+       {
+        "x": 0.13513,
+        "y": 0.34489,
+        "width": 0.45714,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, except Company's collateral assignment to lenders or assignment to purchaser of substantially all Products-related business assets",
+  "citations": [
+   {
+    "document_id": "cca-emerson",
+    "document_title": "CCA Industries and Emerson outsourcing agreement",
+    "clause": "ARTICLE IX Miscellaneous / 9.03 Failure to Exercise",
+    "page": 11,
+    "quote": "This Agreement may not be assigned by either party without the prior written consent of the other party, except that, without such consent, (i) Company may make an assignment of this Agreement as collateral security in favor of its lenders, and (ii) the Company may assign this Agreement to a purchaser of all or substantially all of the assets of the Company’s business related to the Products",
+    "start": 25434,
+    "end": 25828,
+    "highlights": [
+     {
+      "page": 11,
+      "rects": [
+       {
+        "x": 0.20891,
+        "y": 0.35166,
+        "width": 0.70706,
+        "height": 0.01105
+       },
+       {
+        "x": 0.0842,
+        "y": 0.36817,
+        "width": 0.83277,
+        "height": 0.01093
+       },
+       {
+        "x": 0.0842,
+        "y": 0.38456,
+        "width": 0.83277,
+        "height": 0.01105
+       },
+       {
+        "x": 0.0842,
+        "y": 0.40107,
+        "width": 0.14975,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Company and its agents, representatives, auditors and designees may inspect Contractor's records, upon reasonable advance notice",
+  "citations": [
+   {
+    "document_id": "cca-emerson",
+    "document_title": "CCA Industries and Emerson outsourcing agreement",
+    "clause": "ARTICLE III Obligations of contractor / 3.03 Access",
+    "page": 4,
+    "quote": "upon reasonable advance notice, Contractor shall permit the Company and its agents, representatives, auditors and designees to visit, inspect and have full access, during normal business hours, to properties, assets, books, records",
+    "start": 7066,
+    "end": 7297,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.53025,
+        "y": 0.52031,
+        "width": 0.38672,
+        "height": 0.01105
+       },
+       {
+        "x": 0.0842,
+        "y": 0.53682,
+        "width": 0.83277,
+        "height": 0.01105
+       },
+       {
+        "x": 0.0842,
+        "y": 0.55333,
+        "width": 0.27748,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cca-emerson",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Company; products liability insurance in an amount satisfactory to Contractor (no figure stated)",
+  "citations": [
+   {
+    "document_id": "cca-emerson",
+    "document_title": "CCA Industries and Emerson outsourcing agreement",
+    "clause": "ARTICLE VII Indemnification and insurance / 7.02 Indemnification by Contractor",
+    "page": 8,
+    "quote": "Company shall maintain Products Liability Insurance and in an amount satisfactory to Contractor",
+    "start": 19314,
+    "end": 19409,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.19731,
+        "y": 0.50451,
+        "width": 0.63328,
+        "height": 0.01105
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "Texas, without regard to conflicts of laws provisions.",
+  "citations": [
+   {
+    "document_id": "penntex-mrd",
+    "document_title": "PennTex and MRD gas transportation agreement",
+    "clause": "Article XV. Miscellaneous",
+    "page": 15,
+    "quote": "shall be governed, interpreted and construed in accordance with the laws of the State of Texas",
+    "start": 43708,
+    "end": 43802,
+    "highlights": [
+     {
+      "page": 15,
+      "rects": [
+       {
+        "x": 0.49748,
+        "y": 0.43563,
+        "width": 0.40992,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.44762,
+        "width": 0.11613,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "term",
+  "state": "found",
+  "value": "From the Effective Date until the end of the 15th Contract Year, then until terminated.",
+  "citations": [
+   {
+    "document_id": "penntex-mrd",
+    "document_title": "PennTex and MRD gas transportation agreement",
+    "clause": "Article XV. Miscellaneous",
+    "page": 17,
+    "quote": "This Agreement shall commence on the Effective Date and continue in full force and effect until the end of the fifteenth (15th) Contract Year",
+    "start": 48067,
+    "end": 48208,
+    "highlights": [
+     {
+      "page": 17,
+      "rects": [
+       {
+        "x": 0.21311,
+        "y": 0.13575,
+        "width": 0.66992,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.14774,
+        "width": 0.11866,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Continues indefinitely after the 15th Contract Year until either Party gives 30 calendar days' written notice.",
+  "citations": [
+   {
+    "document_id": "penntex-mrd",
+    "document_title": "PennTex and MRD gas transportation agreement",
+    "clause": "Article XV. Miscellaneous",
+    "page": 17,
+    "quote": "shall continue in full force and effect thereafter until terminated by either Party by providing thirty (30) calendar days’ prior written notice of termination",
+    "start": 48214,
+    "end": 48373,
+    "highlights": [
+     {
+      "page": 17,
+      "rects": [
+       {
+        "x": 0.22975,
+        "y": 0.14774,
+        "width": 0.68622,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.15974,
+        "width": 0.1595,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either Party, after the 15th Contract Year, on 30 calendar days' prior written notice.",
+  "citations": [
+   {
+    "document_id": "penntex-mrd",
+    "document_title": "PennTex and MRD gas transportation agreement",
+    "clause": "Article XV. Miscellaneous",
+    "page": 17,
+    "quote": "until the end of the fifteenth (15th) Contract Year, and shall continue in full force and effect thereafter until terminated by either Party by providing thirty (30) calendar days’ prior written notice of termination to the other Party",
+    "start": 48157,
+    "end": 48392,
+    "highlights": [
+     {
+      "page": 17,
+      "rects": [
+       {
+        "x": 0.72672,
+        "y": 0.13575,
+        "width": 0.1563,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.14774,
+        "width": 0.83176,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.15974,
+        "width": 0.25916,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, not unreasonably withheld; exceptions include Affiliates, financing pledges, and certain system or well sales.",
+  "citations": [
+   {
+    "document_id": "penntex-mrd",
+    "document_title": "PennTex and MRD gas transportation agreement",
+    "clause": "Article XV. Miscellaneous",
+    "page": 16,
+    "quote": "without the prior written consent of the other Party, which consent shall not be unreasonably withheld, conditioned or delayed, except as provided below",
+    "start": 44683,
+    "end": 44835,
+    "highlights": [
+     {
+      "page": 16,
+      "rects": [
+       {
+        "x": 0.11328,
+        "y": 0.13575,
+        "width": 0.77176,
+        "height": 0.00903
+       },
+       {
+        "x": 0.08403,
+        "y": 0.14774,
+        "width": 0.09025,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "penntex-mrd",
+    "document_title": "PennTex and MRD gas transportation agreement",
+    "clause": "Article XV. Miscellaneous",
+    "page": 16,
+    "quote": "either Party may assign this Agreement to an Affiliate of such Party without the consent of the other Party, (ii) either Party may pledge this Agreement to secure any credit facility or indebtedness of such Party or its Affiliates without the consent of the other Party, (iii) Transporter may assign this Agreement without Customer’s consent in connection with the sale or transfer of the Transportation System, and (iv) Customer may assign or partially assign this Agreement without Transporter’s consent in connection with the sale or transfer of all or part of Customer’s ownership interests in the wells",
+    "start": 44895,
+    "end": 45502,
+    "highlights": [
+     {
+      "page": 16,
+      "rects": [
+       {
+        "x": 0.41966,
+        "y": 0.17173,
+        "width": 0.4963,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.18373,
+        "width": 0.82857,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.19572,
+        "width": 0.81261,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.20772,
+        "width": 0.82639,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.21971,
+        "width": 0.39445,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Either Party, on reasonable notice, at its own expense, up to twice per 12 months.",
+  "citations": [
+   {
+    "document_id": "penntex-mrd",
+    "document_title": "PennTex and MRD gas transportation agreement",
+    "clause": "Article VIII. Fees, Billing & Payment / (b) Other Services Fees",
+    "page": 11,
+    "quote": "Each Party or its designated representatives shall, upon reasonable notice to the other Party, have the right, no more frequently than two (2) times per twelve (12) consecutive calendar Months, at its own expense, at reasonable times and during normal business hours, to examine the books and records of such other Party",
+    "start": 30038,
+    "end": 30358,
+    "highlights": [
+     {
+      "page": 11,
+      "rects": [
+       {
+        "x": 0.16454,
+        "y": 0.13575,
+        "width": 0.74387,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.14774,
+        "width": 0.81681,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.15974,
+        "width": 0.23496,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "penntex-mrd",
+  "column_key": "insurance",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "California",
+  "citations": [
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Article 8 / 8.5 Assignment",
+    "page": 11,
+    "quote": "shall be construed, enforced and performed in accordance with the laws of the State of California",
+    "start": 34297,
+    "end": 34394,
+    "highlights": [
+     {
+      "page": 11,
+      "rects": [
+       {
+        "x": 0.65361,
+        "y": 0.29109,
+        "width": 0.25966,
+        "height": 0.00891
+       },
+       {
+        "x": 0.08622,
+        "y": 0.30238,
+        "width": 0.29143,
+        "height": 0.00879
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "term",
+  "state": "found",
+  "value": "Five years from the Effective Date, unless terminated sooner",
+  "citations": [
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Article 7",
+    "page": 8,
+    "quote": "This Agreement shall be for a period of five (5) years commencing upon the Effective Date",
+    "start": 25965,
+    "end": 26054,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.14101,
+        "y": 0.39228,
+        "width": 0.50992,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatically renews for successive five-year terms unless either party gives at least 90 days' written notice",
+  "citations": [
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Article 7",
+    "page": 8,
+    "quote": "This Agreement shall be for a period of five (5) years",
+    "start": 25965,
+    "end": 26019,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.14101,
+        "y": 0.39228,
+        "width": 0.29832,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Article 7",
+    "page": 8,
+    "quote": "this Agreement shall automatically renew for successive terms of the same duration, unless either party gives written notice … not less than ninety (90) days prior to the date of the expiration",
+    "start": 26250,
+    "end": 26490,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.15714,
+        "y": 0.41473,
+        "width": 0.69261,
+        "height": 0.00891
+       },
+       {
+        "x": 0.31815,
+        "y": 0.42601,
+        "width": 0.35345,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, on 60 days' prior written notice",
+  "citations": [
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Article 7 / 7.3 Rights and Obligations upon Termination / (a) At the election of either party, in writing, if",
+    "page": 9,
+    "quote": "By either party hereto upon sixty (60) days prior written notice to the other party hereto",
+    "start": 27879,
+    "end": 27969,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.16269,
+        "y": 0.25736,
+        "width": 0.49613,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, the other party's prior written approval; otherwise void",
+  "citations": [
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Article 8 / 8.5 Assignment",
+    "page": 11,
+    "quote": "neither party may assign or otherwise transfer any of its rights or obligations under this Agreement without the other party’s prior written approval",
+    "start": 33858,
+    "end": 34007,
+    "highlights": [
+     {
+      "page": 11,
+      "rects": [
+       {
+        "x": 0.41597,
+        "y": 0.24608,
+        "width": 0.49731,
+        "height": 0.00891
+       },
+       {
+        "x": 0.08622,
+        "y": 0.25736,
+        "width": 0.34151,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Each party, on request, for at least two years after termination",
+  "citations": [
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Article 7 / 7.3 Rights and Obligations upon Termination / (c)",
+    "page": 9,
+    "quote": "For a period of not less than two (2) years after the date of termination, each party shall maintain, and make available to the other party upon its request, for inspection and copying all books and records",
+    "start": 28812,
+    "end": 29018,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.13714,
+        "y": 0.42601,
+        "width": 0.75513,
+        "height": 0.00891
+       },
+       {
+        "x": 0.13714,
+        "y": 0.43729,
+        "width": 0.3716,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "aura-zanotti",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Both parties; at least $1,000,000 per occurrence and $2,000,000 aggregate",
+  "citations": [
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Consequential or indirect damages, however caused / 8.18 Insurance",
+    "page": 13,
+    "quote": "Both Parties will each have and maintain in full force and effect",
+    "start": 42420,
+    "end": 42485,
+    "highlights": [
+     {
+      "page": 13,
+      "rects": [
+       {
+        "x": 0.17496,
+        "y": 0.40356,
+        "width": 0.35933,
+        "height": 0.00879
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "aura-zanotti",
+    "document_title": "Aura Systems and Zanotti strategic alliance",
+    "clause": "Consequential or indirect damages, however caused / 8.18 Insurance",
+    "page": 14,
+    "quote": "not less than $1,000,000 with respect to any incident or occurrence and of not less than $2,000,000 in the aggregate",
+    "start": 42951,
+    "end": 43067,
+    "highlights": [
+     {
+      "page": 14,
+      "rects": [
+       {
+        "x": 0.83899,
+        "y": 0.08872,
+        "width": 0.07412,
+        "height": 0.00879
+       },
+       {
+        "x": 0.08622,
+        "y": 0.09964,
+        "width": 0.58353,
+        "height": 0.00914
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "State of New York",
+  "citations": [
+   {
+    "document_id": "smaaash-i-am-capital",
+    "document_title": "Smaaash and I-AM Capital franchise agreement",
+    "clause": "10. Miscellaneous / 10.4 Representations and warranties",
+    "page": 6,
+    "quote": "governed by, and construed in accordance with, the laws of the State of New York",
+    "start": 23706,
+    "end": 23786,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.73899,
+        "y": 0.24751,
+        "width": 0.17681,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.2595,
+        "width": 0.29261,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "term",
+  "state": "found",
+  "value": "No fixed term; runs from the Effective Date until terminated",
+  "citations": [
+   {
+    "document_id": "smaaash-i-am-capital",
+    "document_title": "Smaaash and I-AM Capital franchise agreement",
+    "clause": "2",
+    "page": 2,
+    "quote": "shall commence as of the Effective Date and shall continue until terminated as hereinafter provided",
+    "start": 6152,
+    "end": 6251,
+    "highlights": [
+     {
+      "page": 2,
+      "rects": [
+       {
+        "x": 0.33731,
+        "y": 0.18753,
+        "width": 0.55529,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "renewal",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "convenience",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Franchisee needs Franchisor's prior written consent; Franchisor may assign without consent",
+  "citations": [
+   {
+    "document_id": "smaaash-i-am-capital",
+    "document_title": "Smaaash and I-AM Capital franchise agreement",
+    "clause": "10. Miscellaneous / 10.11 Assignment",
+    "page": 7,
+    "quote": "The Franchisor shall be entitled to assign, transfer, encumber or dispose of any of its rights and or obligations under this Agreement, including to an affiliate, without the prior written consent of the Franchisee. The Franchisee shall not be entitled to assign, transfer, encumber or dispose of any of its rights and or obligations under this Agreement, including to an affiliate, without the prior written consent of the Franchisor",
+    "start": 26612,
+    "end": 27046,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.29244,
+        "y": 0.09157,
+        "width": 0.62353,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.10356,
+        "width": 0.8316,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.11556,
+        "width": 0.83176,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.12755,
+        "width": 0.14739,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Franchisor may audit Franchisee and inspect the Centres on 5 days' written notice",
+  "citations": [
+   {
+    "document_id": "smaaash-i-am-capital",
+    "document_title": "Smaaash and I-AM Capital franchise agreement",
+    "clause": "10. Miscellaneous",
+    "page": 6,
+    "quote": "Franchisor shall have the right to conduct audits of Franchisee with respect to the Smaaash Centres, and inspect the Smaaash Centres, after providing a written notice of 5 (five) days",
+    "start": 22229,
+    "end": 22412,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.55546,
+        "y": 0.10356,
+        "width": 0.3605,
+        "height": 0.00891
+       },
+       {
+        "x": 0.0842,
+        "y": 0.11556,
+        "width": 0.68218,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "smaaash-i-am-capital",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Franchisee, as requested by Franchisor; no amount stated",
+  "citations": [
+   {
+    "document_id": "smaaash-i-am-capital",
+    "document_title": "Smaaash and I-AM Capital franchise agreement",
+    "clause": "10. Miscellaneous",
+    "page": 6,
+    "quote": "Franchisee shall maintain policies of insurance as may be requested by Franchisor",
+    "start": 22704,
+    "end": 22785,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.38,
+        "y": 0.15154,
+        "width": 0.47647,
+        "height": 0.00891
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "Law of the state of Franchisor's then-current headquarters (currently California); post-term non-compete governed by state of breach.",
+  "citations": [
+   {
+    "document_id": "el-pollo-loco-developer",
+    "document_title": "El Pollo Loco franchise development agreement",
+    "clause": "18. Applicable Law; Choice of Forum; Waiver of Jury Trial",
+    "page": 12,
+    "quote": "accepted in the state in which Franchisor’s then-current headquarters (currently the State of California) is located and shall be governed by and construed in accordance with the laws of such state, except that the provisions in Section 20.1 covering competition following the expiration, termination or assignment of this Agreement shall be governed by the laws of the state in which the breach occurs",
+    "start": 50287,
+    "end": 50689,
+    "highlights": [
+     {
+      "page": 12,
+      "rects": [
+       {
+        "x": 0.68924,
+        "y": 0.21841,
+        "width": 0.22672,
+        "height": 0.01116
+       },
+       {
+        "x": 0.0842,
+        "y": 0.23325,
+        "width": 0.83176,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.24751,
+        "width": 0.8316,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.26176,
+        "width": 0.83227,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.27613,
+        "width": 0.2795,
+        "height": 0.01116
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "term",
+  "state": "found",
+  "value": "Earlier of the Exhibit \"B\" date or opening of the last scheduled restaurant, unless terminated earlier.",
+  "citations": [
+   {
+    "document_id": "el-pollo-loco-developer",
+    "document_title": "El Pollo Loco franchise development agreement",
+    "clause": "4. Term of Development Agreement",
+    "page": 6,
+    "quote": "it shall expire upon the earlier of the date specified in Exhibit \"B\" or upon the opening of the last El Pollo Loco® Restaurant listed in the Development Schedule",
+    "start": 23748,
+    "end": 23910,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.26252,
+        "y": 0.56354,
+        "width": 0.65395,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.57684,
+        "width": 0.51126,
+        "height": 0.01235
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "renewal",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Developer, effective immediately on El Pollo Loco's receipt of notice; Development Fee forfeited.",
+  "citations": [
+   {
+    "document_id": "el-pollo-loco-developer",
+    "document_title": "El Pollo Loco franchise development agreement",
+    "clause": "9 / 9.1 / d",
+    "page": 9,
+    "quote": "This Agreement shall terminate immediately upon El Pollo Loco's receipt of Developer's notice to terminate. In such event, the Development Fee shall be forfeited to Franchisor",
+    "start": 37938,
+    "end": 38113,
+    "highlights": [
+     {
+      "page": 9,
+      "rects": [
+       {
+        "x": 0.17748,
+        "y": 0.33777,
+        "width": 0.73849,
+        "height": 0.01128
+       },
+       {
+        "x": 0.0842,
+        "y": 0.35273,
+        "width": 0.60655,
+        "height": 0.0114
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, Developer needs El Pollo Loco's prior written consent, given or withheld at its sole and absolute right.",
+  "citations": [
+   {
+    "document_id": "el-pollo-loco-developer",
+    "document_title": "El Pollo Loco franchise development agreement",
+    "clause": "8. Transfer of Rights / 8.2",
+    "page": 8,
+    "quote": "shall not be assigned, sold, transferred, leased, divided or encumbered, voluntarily or involuntarily, in whole or in part, by operation of law or otherwise without the prior written consent of El Pollo Loco, which consent may be given or withheld as El Pollo Loco’s sole and absolute right",
+    "start": 35142,
+    "end": 35432,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.56908,
+        "y": 0.6601,
+        "width": 0.34672,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.67435,
+        "width": 0.83176,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.6886,
+        "width": 0.83176,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.70297,
+        "width": 0.10655,
+        "height": 0.01128
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "audit",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "el-pollo-loco-developer",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Developer: public liability, including products, at least $1,000,000 combined single limit; workers' compensation as law requires.",
+  "citations": [
+   {
+    "document_id": "el-pollo-loco-developer",
+    "document_title": "El Pollo Loco franchise development agreement",
+    "clause": "7. Insurance and Indemnification",
+    "page": 7,
+    "quote": "Developer shall obtain and maintain insurance coverage for public liability, including products liability, in the amount of at least One Million Dollars ($1,000,000) combined single limit. Developer also shall carry such worker's compensation insurance as may be required by applicable law",
+    "start": 28749,
+    "end": 29038,
+    "highlights": [
+     {
+      "page": 7,
+      "rects": [
+       {
+        "x": 0.46807,
+        "y": 0.5266,
+        "width": 0.44807,
+        "height": 0.0114
+       },
+       {
+        "x": 0.0842,
+        "y": 0.54086,
+        "width": 0.83176,
+        "height": 0.01211
+       },
+       {
+        "x": 0.0842,
+        "y": 0.55594,
+        "width": 0.8316,
+        "height": 0.01128
+       },
+       {
+        "x": 0.0842,
+        "y": 0.57019,
+        "width": 0.02756,
+        "height": 0.01128
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "Commonwealth of Virginia",
+  "citations": [
+   {
+    "document_id": "medalist-gunston",
+    "document_title": "Medalist and Gunston consulting agreement",
+    "clause": "9. General Provisions / 9.6 Governing Law; Jurisdiction",
+    "page": 6,
+    "quote": "governed, and enforced according to the laws of the Commonwealth of Virginia",
+    "start": 18422,
+    "end": 18498,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.58824,
+        "y": 0.19347,
+        "width": 0.32756,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.20546,
+        "width": 0.15983,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "term",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "renewal",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, on 90 days' written notice",
+  "citations": [
+   {
+    "document_id": "medalist-gunston",
+    "document_title": "Medalist and Gunston consulting agreement",
+    "clause": "8. Termination",
+    "page": 4,
+    "quote": "ninety (90) days following the date the Company gives CONSULTANT written notice of termination for any or no reason; or (d) CONSULTANT may terminate this Agreement by giving ninety (90) days’ written notice to REIT",
+    "start": 12847,
+    "end": 13061,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.19462,
+        "y": 0.33741,
+        "width": 0.72134,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.34941,
+        "width": 0.54319,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Consultant may not assign; delegating services needs the CEO's written agreement. REIT's assigns are bound, no consent stated.",
+  "citations": [
+   {
+    "document_id": "medalist-gunston",
+    "document_title": "Medalist and Gunston consulting agreement",
+    "clause": "9. General Provisions / 9.4 Successors and Assigns",
+    "page": 6,
+    "quote": "CONSULTANT shall not be entitled to assign any of CONSULTANT’s rights or obligations under this Agreement",
+    "start": 17086,
+    "end": 17191,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.26689,
+        "y": 0.07352,
+        "width": 0.64689,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "medalist-gunston",
+    "document_title": "Medalist and Gunston consulting agreement",
+    "clause": "1. Consulting Services",
+    "page": 1,
+    "quote": "not assign the responsibilities set forth in the attached Statement of Work … without the express written agreement of the Company’s Chief Executive Officer",
+    "start": 879,
+    "end": 1091,
+    "highlights": [
+     {
+      "page": 1,
+      "rects": [
+       {
+        "x": 0.0842,
+        "y": 0.16948,
+        "width": 0.42202,
+        "height": 0.00903
+       },
+       {
+        "x": 0.87227,
+        "y": 0.16948,
+        "width": 0.0437,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.18147,
+        "width": 0.4042,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "medalist-gunston",
+    "document_title": "Medalist and Gunston consulting agreement",
+    "clause": "9. General Provisions / 9.4 Successors and Assigns",
+    "page": 6,
+    "quote": "shall inure to the benefit of and shall be binding upon the successors and assigns of REIT",
+    "start": 16994,
+    "end": 17084,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.58555,
+        "y": 0.06152,
+        "width": 0.33042,
+        "height": 0.00903
+       },
+       {
+        "x": 0.0842,
+        "y": 0.07352,
+        "width": 0.17916,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "audit",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "medalist-gunston",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Company, with Consultant as additional insured; no amount stated",
+  "citations": [
+   {
+    "document_id": "medalist-gunston",
+    "document_title": "Medalist and Gunston consulting agreement",
+    "clause": "9. General Provisions / 9.7 Indemnity / (a) Indemnity by the Company",
+    "page": 6,
+    "quote": "CONSULTANT shall be an additional insured under Company’s applicable insurance coverages. Company shall provide CONSULTANT evidence of all such coverage",
+    "start": 19662,
+    "end": 19814,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.69731,
+        "y": 0.31342,
+        "width": 0.21849,
+        "height": 0.00903
+       },
+       {
+        "x": 0.13513,
+        "y": 0.32542,
+        "width": 0.72672,
+        "height": 0.00903
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "Italian law",
+  "citations": [
+   {
+    "document_id": "kiromic-molipharma",
+    "document_title": "Kiromic and Molipharma joint venture",
+    "clause": "16. Governing law and dispute accordance",
+    "page": 17,
+    "quote": "be subject to the application of the Italian Law",
+    "start": 35656,
+    "end": 35704,
+    "highlights": [
+     {
+      "page": 17,
+      "rects": [
+       {
+        "x": 0.74857,
+        "y": 0.17993,
+        "width": 0.16891,
+        "height": 0.00879
+       },
+       {
+        "x": 0.11782,
+        "y": 0.19169,
+        "width": 0.08387,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "term",
+  "state": "found",
+  "value": "Runs from signing date; number of years redacted (\"*\")",
+  "citations": [
+   {
+    "document_id": "kiromic-molipharma",
+    "document_title": "Kiromic and Molipharma joint venture",
+    "clause": "8. Duration",
+    "page": 8,
+    "quote": "shall become effective on the signing date and shall have a duration of * years",
+    "start": 15884,
+    "end": 15963,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.19395,
+        "y": 0.15665,
+        "width": 0.43008,
+        "height": 0.00879
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Extendable for a further period (years redacted), unless non-renewal notice is sent one year before expiry",
+  "citations": [
+   {
+    "document_id": "kiromic-molipharma",
+    "document_title": "Kiromic and Molipharma joint venture",
+    "clause": "8. Duration",
+    "page": 8,
+    "quote": "extendable for a further * years, unless notice of non-renewal is sent one year before the natural expiry date",
+    "start": 15965,
+    "end": 16075,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.62756,
+        "y": 0.15665,
+        "width": 0.26487,
+        "height": 0.00879
+       },
+       {
+        "x": 0.08387,
+        "y": 0.15677,
+        "width": 0.29765,
+        "height": 0.02031
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Neither party; withdrawal only for serious, justified reasons or by mutual consent, with 30 days' minimum notice",
+  "citations": [
+   {
+    "document_id": "kiromic-molipharma",
+    "document_title": "Kiromic and Molipharma joint venture",
+    "clause": "9. Withdrawal and resolution",
+    "page": 8,
+    "quote": "The Parties may withdraw from this JV only for serious and justified reasons or by mutual consent … with minimum notice of 30 days",
+    "start": 16509,
+    "end": 16748,
+    "highlights": [
+     {
+      "page": 8,
+      "rects": [
+       {
+        "x": 0.08387,
+        "y": 0.26152,
+        "width": 0.53782,
+        "height": 0.00867
+       },
+       {
+        "x": 0.36218,
+        "y": 0.27316,
+        "width": 0.17798,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, the other party's prior written consent, including for mergers, de-mergers, spin-offs and business transfers",
+  "citations": [
+   {
+    "document_id": "kiromic-molipharma",
+    "document_title": "Kiromic and Molipharma joint venture",
+    "clause": "12. General provisions / (ii)",
+    "page": 11,
+    "quote": "This JV Agreement cannot be assigned by a Party, also as a result of the transfer of a business as a going concern, of a merger, of a de-merger or of a spin-off, without the prior written consent of the other Party",
+    "start": 23060,
+    "end": 23274,
+    "highlights": [
+     {
+      "page": 11,
+      "rects": [
+       {
+        "x": 0.11782,
+        "y": 0.26152,
+        "width": 0.80487,
+        "height": 0.00867
+       },
+       {
+        "x": 0.11782,
+        "y": 0.27316,
+        "width": 0.34067,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "audit",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "kiromic-molipharma",
+  "column_key": "insurance",
+  "state": "found",
+  "value": "Both parties: civil liability cover for their own personnel; no amount stated in the clause",
+  "citations": [
+   {
+    "document_id": "kiromic-molipharma",
+    "document_title": "Kiromic and Molipharma joint venture",
+    "clause": "5. Staff access",
+    "page": 6,
+    "quote": "The Parties shall provide civil liability insurance cover to their own personnel with respect to accidents and damages charged to them",
+    "start": 11154,
+    "end": 11288,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.08387,
+        "y": 0.12173,
+        "width": 0.73227,
+        "height": 0.00867
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "California and United States law, without regard to conflicts of laws provisions",
+  "citations": [
+   {
+    "document_id": "nettaxi-spinrecords",
+    "document_title": "Nettaxi and SpinRecords co-branding agreement",
+    "clause": "9. Miscellaneous / 9.10 Controlling Law and Jurisdiction",
+    "page": 6,
+    "quote": "under the laws of the State of California and the United States, without regard to the conflicts of laws provisions thereof",
+    "start": 21809,
+    "end": 21932,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.0837,
+        "y": 0.41817,
+        "width": 0.6405,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.42945,
+        "width": 0.36017,
+        "height": 0.0076
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "term",
+  "state": "found",
+  "value": "One year from the Effective Date",
+  "citations": [
+   {
+    "document_id": "nettaxi-spinrecords",
+    "document_title": "Nettaxi and SpinRecords co-branding agreement",
+    "clause": "8. Term and termination",
+    "page": 4,
+    "quote": "This Agreement shall be effective upon the … Effective Date and shall remain in force for a period of one (1) year",
+    "start": 14621,
+    "end": 14753,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.36403,
+        "y": 0.63314,
+        "width": 0.36017,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.65582,
+        "width": 0.56034,
+        "height": 0.0076
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "renewal",
+  "state": "found",
+  "value": "Automatic successive one-year renewals unless terminated; no separate non-renewal notice stated",
+  "citations": [
+   {
+    "document_id": "nettaxi-spinrecords",
+    "document_title": "Nettaxi and SpinRecords co-branding agreement",
+    "clause": "8. Term and termination",
+    "page": 4,
+    "quote": "be automatically renewed for successive periods of one (1) year unless otherwise terminated as provided herein",
+    "start": 14765,
+    "end": 14875,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.0837,
+        "y": 0.6671,
+        "width": 0.6405,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.67838,
+        "width": 0.25613,
+        "height": 0.00772
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, on 60 days' prior written notice",
+  "citations": [
+   {
+    "document_id": "nettaxi-spinrecords",
+    "document_title": "Nettaxi and SpinRecords co-branding agreement",
+    "clause": "8. Term and termination",
+    "page": 4,
+    "quote": "NETTAXI may terminate this Agreement at any time for … its convenience, for no reason or for any reason, upon sixty (60) days prior written notice",
+    "start": 14894,
+    "end": 15050,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.29983,
+        "y": 0.70107,
+        "width": 0.42437,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.72363,
+        "width": 0.6405,
+        "height": 0.00772
+       },
+       {
+        "x": 0.0837,
+        "y": 0.73504,
+        "width": 0.11983,
+        "height": 0.0076
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "document_id": "nettaxi-spinrecords",
+    "document_title": "Nettaxi and SpinRecords co-branding agreement",
+    "clause": "8. Term and termination",
+    "page": 4,
+    "quote": "SpinRecords.com may terminate this Agreement for no reason or for any reason upon sixty (60) days prior written notice to NETTAXI",
+    "start": 15235,
+    "end": 15364,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.57227,
+        "y": 0.7576,
+        "width": 0.15193,
+        "height": 0.00772
+       },
+       {
+        "x": 0.0837,
+        "y": 0.769,
+        "width": 0.6405,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.78029,
+        "width": 0.28824,
+        "height": 0.0076
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Yes, the other party's prior written consent; otherwise void",
+  "citations": [
+   {
+    "document_id": "nettaxi-spinrecords",
+    "document_title": "Nettaxi and SpinRecords co-branding agreement",
+    "clause": "9. Miscellaneous / 9.7 Assignment",
+    "page": 6,
+    "quote": "without the prior written consent of the other party. Any attempted assignment or delegation without the other party's written consent will be void",
+    "start": 20786,
+    "end": 20933,
+    "highlights": [
+     {
+      "page": 6,
+      "rects": [
+       {
+        "x": 0.5242,
+        "y": 0.18052,
+        "width": 0.2,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.19181,
+        "width": 0.6405,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.20309,
+        "width": 0.39227,
+        "height": 0.00772
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "audit",
+  "state": "found",
+  "value": "NETTAXI may audit SpinRecords.com's records, through an independent accountant or agent",
+  "citations": [
+   {
+    "document_id": "nettaxi-spinrecords",
+    "document_title": "Nettaxi and SpinRecords co-branding agreement",
+    "clause": "4. Audit Rights",
+    "page": 10,
+    "quote": "NETTAXI will have the right, exercisable not more than once every twelve (12) months, to appoint an independent accounting firm or other agent reasonably acceptable to SpinRecords.com, at NETTAXI'S expense, to examine such books, records and accounts",
+    "start": 36656,
+    "end": 36906,
+    "highlights": [
+     {
+      "page": 10,
+      "rects": [
+       {
+        "x": 0.46807,
+        "y": 0.74632,
+        "width": 0.25613,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.7576,
+        "width": 0.6405,
+        "height": 0.00772
+       },
+       {
+        "x": 0.0837,
+        "y": 0.769,
+        "width": 0.6405,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.78029,
+        "width": 0.6405,
+        "height": 0.0076
+       },
+       {
+        "x": 0.0837,
+        "y": 0.79181,
+        "width": 0.06387,
+        "height": 0.00736
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "nettaxi-spinrecords",
+  "column_key": "insurance",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "governing_law",
+  "state": "found",
+  "value": "California",
+  "citations": [
+   {
+    "document_id": "cyberian-outpost-cnet",
+    "document_title": "Cyberian Outpost and CNET promotion agreement",
+    "clause": "9. Miscellaneous / 9.6 Applicable Law",
+    "page": 4,
+    "quote": "governed by the laws of the State of California, without regard to principles of conflicts of law",
+    "start": 18948,
+    "end": 19045,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.1237,
+        "y": 0.75333,
+        "width": 0.47647,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.76259,
+        "width": 0.23109,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "term",
+  "state": "found",
+  "value": "February 1, 1998 to the first anniversary of the agreement's date",
+  "citations": [
+   {
+    "document_id": "cyberian-outpost-cnet",
+    "document_title": "Cyberian Outpost and CNET promotion agreement",
+    "clause": "4. Term and Termination",
+    "page": 3,
+    "quote": "will begin on February 1, 1998 and end on the first anniversary of the date of this Agreement",
+    "start": 10029,
+    "end": 10122,
+    "highlights": [
+     {
+      "page": 3,
+      "rects": [
+       {
+        "x": 0.50655,
+        "y": 0.15641,
+        "width": 0.09361,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.16556,
+        "width": 0.49832,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.17494,
+        "width": 0.07193,
+        "height": 0.00653
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "renewal",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "convenience",
+  "state": "found",
+  "value": "Either party, after the first three months of the Term, on 30 days' written notice",
+  "citations": [
+   {
+    "document_id": "cyberian-outpost-cnet",
+    "document_title": "Cyberian Outpost and CNET promotion agreement",
+    "clause": "4. Term and Termination",
+    "page": 3,
+    "quote": "either party may terminate this Agreement, effective at any time after the first three months of the Term, by giving 30 days' written notice of termination",
+    "start": 10142,
+    "end": 10297,
+    "highlights": [
+     {
+      "page": 3,
+      "rects": [
+       {
+        "x": 0.26824,
+        "y": 0.1747,
+        "width": 0.30319,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.18397,
+        "width": 0.31059,
+        "height": 0.00677
+       },
+       {
+        "x": 0.05866,
+        "y": 0.21152,
+        "width": 0.49109,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "liability_cap",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "assignment",
+  "state": "found",
+  "value": "Assignment prohibited, except to transferee of substantially all business operations or to affiliates; no consent mechanism stated",
+  "citations": [
+   {
+    "document_id": "cyberian-outpost-cnet",
+    "document_title": "Cyberian Outpost and CNET promotion agreement",
+    "clause": "9. Miscellaneous",
+    "page": 4,
+    "quote": "This Agreement may not be assigned by either party, except (a) to the transferee of substantially all of the business operations of such party (whether by asset sale, stock sale, merger or otherwise) or (b) to any entity that controls, is controlled by or is under common control with such party",
+    "start": 17229,
+    "end": 17524,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.18151,
+        "y": 0.4595,
+        "width": 0.41866,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.46865,
+        "width": 0.49815,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.47779,
+        "width": 0.50538,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.48705,
+        "width": 0.46218,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.4962,
+        "width": 0.22387,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "audit",
+  "state": "found",
+  "value": "Either party, through an independent third party, on reasonable notice during business hours",
+  "citations": [
+   {
+    "document_id": "cyberian-outpost-cnet",
+    "document_title": "Cyberian Outpost and CNET promotion agreement",
+    "clause": "9. Miscellaneous / 9.4 Entire Agreement",
+    "page": 4,
+    "quote": "Each party will have the right to engage an independent third party to audit the books and records of the other party relevant to the calculation of Retail Impressions or CNET Sales, upon reasonable notice and during normal business hours",
+    "start": 18311,
+    "end": 18549,
+    "highlights": [
+     {
+      "page": 4,
+      "rects": [
+       {
+        "x": 0.19597,
+        "y": 0.64311,
+        "width": 0.39697,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.65238,
+        "width": 0.50538,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.66152,
+        "width": 0.43328,
+        "height": 0.00677
+       },
+       {
+        "x": 0.09479,
+        "y": 0.67067,
+        "width": 0.36824,
+        "height": 0.00677
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "model": "claude-opus-5-6"
+ },
+ {
+  "document_id": "cyberian-outpost-cnet",
+  "column_key": "insurance",
+  "state": "not_found",
+  "value": null,
+  "citations": [],
+  "model": "claude-opus-5-6"
+ }
+]

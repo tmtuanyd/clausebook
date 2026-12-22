@@ -1,0 +1,46 @@
+{
+  "name": "clausebook-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 4105",
+    "build": "next build",
+    "start": "next start --port 4105",
+    "lint": "eslint .",
+    "sync": "node scripts/sync-data.mjs",
+    "api-types": "openapi-typescript ../api/openapi.json -o src/api/schema.d.ts",
+    "predev": "npm run sync",
+    "prebuild": "npm run sync",
+    "typecheck": "next typegen && tsc --noEmit",
+    "pretypecheck": "npm run sync",
+    "test": "vitest run",
+    "pretest": "npm run sync",
+    "e2e": "playwright test",
+    "size": "size-limit",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.9",
+    "next": "16.5.3",
+    "openapi-fetch": "^0.17.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@size-limit/file": "^14.3.0",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "openapi-typescript": "^7.13.0",
+    "prettier": "^3.10.3",
+    "size-limit": "^14.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9",
+    "vitest": "^5.1.2"
+  }
+}

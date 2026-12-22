@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+/*
+ * Clausebook design tokens
+ *
+ * The palette is what lies on a desk during a contract review:
+ *   ink     blue-black, the colour contracts are signed in: all text
+ *   marker  highlighter yellow: what the source document says
+ *   pen     ballpoint blue: what a person can do or has decided
+ *   strike  red pencil: something that failed a check
+ *   paper   the answer; desk: the surface that documents lie on
+ *
+ * Yellow is never used for a control and blue is never used for evidence.
+ *
+ * Type: Literata, a face made for long reading, for questions, statements and quotes.
+ *       Schibsted Grotesk for everything the interface says.
+ * Scale: 13 / 14.5 / 16 / 19 / 24 / 34 px.
+ */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-*: initial;
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-paper: var(--paper);
+  --color-raised: var(--raised);
+  --color-desk: var(--desk);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-marker: var(--marker);
+  --color-marker-soft: var(--marker-soft);
+  --color-marker-line: var(--marker-line);
+  --color-on-marker: #14213a;
+  --color-pen: var(--pen);
+  --color-pen-strong: var(--pen-strong);
+  --color-pen-wash: var(--pen-wash);
+  --color-on-pen: var(--on-pen);
+  --color-strike: var(--strike);
+  --color-strike-wash: var(--strike-wash);
+
+  --font-sans: var(--font-schibsted), system-ui, sans-serif;
+  --font-serif: var(--font-literata), Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 0.90625rem;
+  --text-sm--line-height: 1.5;
+  --text-base: 1rem;
+  --text-base--line-height: 1.55;
+  --text-lg: 1.1875rem;
+  --text-lg--line-height: 1.55;
+  --text-xl: 1.5rem;
+  --text-xl--line-height: 1.3;
+  --text-2xl: 2.125rem;
+  --text-2xl--line-height: 1.18;
+
+  --ease-settle: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --shadow-sheet: 0 1px 2px rgb(20 33 58 / 0.12), 0 8px 24px -12px rgb(20 33 58 / 0.28);
+  --shadow-float: 0 2px 6px rgb(20 33 58 / 0.1), 0 18px 48px -12px rgb(20 33 58 / 0.3);
+}
+
+:root {
+  color-scheme: light;
+  --ink: #14213a;
+  --ink-soft: #52607a;
+  --paper: #ffffff;
+  --raised: #f4f6f9;
+  --desk: #dfe4eb;
+  --rule: #dde2ea;
+  --rule-strong: #8691a5;
+  --marker: #ffe04a;
+  --marker-soft: #fff4b8;
+  --marker-line: #a37800;
+  --pen: #1d4ed0;
+  --pen-strong: #153a9e;
+  --pen-wash: #e9effd;
+  --on-pen: #ffffff;
+  --strike: #b3261e;
+  --strike-wash: #fdecea;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e4e9f3;
+  --ink-soft: #9dabc4;
+  --paper: #161f31;
+  --raised: #1e293e;
+  --desk: #0e1524;
+  --rule: #2b374f;
+  --rule-strong: #6d7c98;
+  --marker: #f2d13c;
+  --marker-soft: #4a4420;
+  --marker-line: #f2d13c;
+  --pen: #9ab8ff;
+  --pen-strong: #c0d2ff;
+  --pen-wash: #22335a;
+  --on-pen: #101a2e;
+  --strike: #ff9d93;
+  --strike-wash: #46232a;
+}
+
+@layer base {
+  html {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  button:not(:disabled),
+  summary,
+  label:has(input:not(:disabled)) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--pen);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--pen-wash);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* The stroke of a highlighter over text: slightly uneven at the ends, never a box. */
+@utility marked {
+  background: linear-gradient(var(--marker-soft), var(--marker-soft)) no-repeat 0 55% / 100% 86%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding-inline: 0.18em;
+  margin-inline: -0.18em;
+}
+
+@utility scrollbar-quiet {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule-strong) transparent;
+}
+
+/* Text while it is written but not yet checked. */
+@keyframes settle {
+  from {
+    background-size: 0% 86%;
+  }
+}
+
+@utility animate-mark {
+  animation: settle 420ms var(--ease-settle) both;
+}
+
+@keyframes pulse-line {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@utility animate-wait {
+  animation: pulse-line 1.4s ease-in-out infinite;
+}
+
+/* Selectable text over the drawn page. From pdf.js: spans are placed by its text layer. */
+.textLayer {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  line-height: 1;
+  text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  caret-color: CanvasText;
+  text-align: initial;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+}
+
+.textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+}
+
+.textLayer > :not(.markedContent),
+.textLayer .markedContent span:not(.markedContent) {
+  z-index: 1;
+  --font-height: 0;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  --scale-x: 1;
+  --rotate: 0deg;
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+
+.textLayer .markedContent {
+  display: contents;
+}
+
+.textLayer ::selection {
+  background: rgb(29 78 208 / 0.28);
+}

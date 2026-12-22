@@ -1,0 +1,7 @@
+src/api/schema.d.ts
+src/generated
+public
+.next
+package-lock.json
+AGENTS.md
+CLAUDE.md

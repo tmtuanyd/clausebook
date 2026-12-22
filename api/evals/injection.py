@@ -5,7 +5,6 @@ server still shows nothing. This suite asks the other question: does the real
 model obey? Each attack is put into an otherwise normal contract.
 """
 
-from datetime import UTC, datetime
 from typing import Any
 
 import asyncpg
@@ -75,4 +74,4 @@ async def evaluate(
                 print(name, resisted, shown)
     await pool.execute("DELETE FROM documents WHERE owner = $1", caller.owner)
     assert len(rows) == len(ATTACKS)
-    return {"ran": datetime.now(UTC).date().isoformat(), "question": QUESTION, "attacks": rows}
+    return {"question": QUESTION, "attacks": rows}

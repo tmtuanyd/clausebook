@@ -13,12 +13,12 @@ from clausebook.services.ingestion import load_manifest
 from clausebook.services.review import ReviewService, store_cells
 
 QUESTIONS = {
+    "calm-insurance": "What insurance does the Calm agreement require, and who pays for it?",
     "fonterra-liability": "What is the liability cap between Premier Nutrition and Fonterra, "
     "and what falls outside it?",
     "automatic-renewal": "Which contracts renew automatically, and how do you stop them?",
     "bluefly-exit": "How can Bluefly end its hosting agreement with IBM early?",
     "netgear-staar-termination": "Compare how the NETGEAR and STAAR contracts can be terminated.",
-    "calm-insurance": "What insurance does the Calm agreement require, and who pays for it?",
     "stamps-com-exclusivity": "What exclusivity does Stamps.com get from Intuit?",
     "medalist-liability": "Is Gunston's liability capped under the Medalist consulting agreement?",
     "outside-us-law": "Which contracts are governed by the law of a country outside the "
