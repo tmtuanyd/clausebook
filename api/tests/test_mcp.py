@@ -4,6 +4,7 @@ import os
 import sys
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from types import SimpleNamespace
 from typing import Any
 
 import httpx
@@ -63,7 +64,11 @@ async def test_an_agent_can_search_read_and_check_a_quote(
         assert unknown.is_error
 
 
-async def test_searches_over_http_are_throttled(service_url: str, database_url: str) -> None:
+async def test_searches_over_http_are_throttled(
+    service_url: str, database_url: str, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    # 41 real searches can take longer than the one-minute window on a slow machine.
+    monkeypatch.setattr("clausebook.services.limits.time", SimpleNamespace(monotonic=lambda: 0.0))
     async with connect("http", service_url, database_url) as client:
         results = [
             await client.call_tool("search_contracts", {"query": "liability cap"})
