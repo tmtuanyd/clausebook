@@ -1,9 +1,12 @@
 "use client";
 
+import type { FocusEvent } from "react";
+
 import type { Contract, ReviewTable } from "@/api/types";
 import { Button } from "@/components/button";
 import { CheckIcon } from "@/components/icons";
 import { plural } from "@/lib/format";
+import { keepInView } from "@/lib/keep-in-view";
 
 import { type Finding, findingKey, valueOf } from "./table-model";
 
@@ -16,6 +19,14 @@ interface FindingsProps {
   onRead: (contractId: string) => void;
   reading: string | null;
 }
+
+/**
+ * Browsers do not scroll to a focused cell that is partly under the fixed row or column.
+ * Not for the mouse: moving the cell between press and release would lose the click.
+ */
+const showWhenTabbed = (event: FocusEvent<HTMLElement>) => {
+  if (event.currentTarget.matches(":focus-visible")) keepInView(event.currentTarget);
+};
 
 /** One row per contract and one column per question. For wide screens. */
 export function FindingsTable({ table, findings, activeKey, onSelect, ...read }: FindingsProps) {
@@ -61,9 +72,12 @@ export function FindingsTable({ table, findings, activeKey, onSelect, ...read }:
                     {finding && (
                       <button
                         type="button"
+                        ref={finding.key === activeKey ? keepInView : undefined}
                         aria-pressed={finding.key === activeKey}
                         onClick={() => onSelect(finding.key)}
-                        className={`flex size-full items-start gap-2 px-4 py-3 text-left transition-colors focus-visible:outline-offset-[-2px] ${
+                        onFocus={showWhenTabbed}
+                        // The margins keep the cell clear of the header row and the first column.
+                        className={`flex size-full scroll-mt-11 scroll-ml-52 items-start gap-2 px-4 py-3 text-left transition-colors focus-visible:outline-offset-[-2px] ${
                           finding.key === activeKey
                             ? "bg-marker-soft shadow-[inset_0_0_0_2px_var(--marker-line)]"
                             : "hover:bg-raised"

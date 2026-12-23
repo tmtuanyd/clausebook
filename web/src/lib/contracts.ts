@@ -11,13 +11,18 @@ export function contractFileUrl(id: string): string {
   return preparedIds.has(id) ? `/contracts/${id}.pdf` : `/api/contracts/${id}/file`;
 }
 
+/** Some clauses have a number or a letter and no name. */
+function withKind(clause: string): string {
+  if (/^\d+(\.\d+)*$/.test(clause)) return `Section ${clause}`;
+  return /^[a-z]$/i.test(clause) ? `Paragraph ${clause}` : clause;
+}
+
 /** "10. Insurance / 10.05 / (c)" becomes "10. Insurance, 10.05 (c)". */
 export function clauseLabel(clause: string): string {
   const [first = "", ...inner] = clause.split(" / ");
-  // Some clauses have a number and no name.
-  const start = /^\d+(\.\d+)*$/.test(first) ? `Section ${first}` : first;
   return inner.reduce((label, part) => {
+    if (/^[a-z]$/i.test(part)) return `${label} (${part})`;
     const isLetter = /^\(\w+\)$/.test(part);
     return `${label}${isLetter ? " " : ", "}${part}`;
-  }, start);
+  }, withKind(first));
 }

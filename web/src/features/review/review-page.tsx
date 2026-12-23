@@ -133,7 +133,7 @@ function Intro({ table }: { table: ReviewTable }) {
     <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4 px-5 pt-6 pb-5 lg:sticky lg:left-0">
       <div className="max-w-xl">
         <h1 className="font-serif text-xl font-semibold">Eight questions, every contract</h1>
-        <p className="mt-1 text-sm text-ink-soft">
+        <p className="mt-2 text-sm text-ink-soft">
           The model has read each contract for these terms. You decide: accept a finding, or correct
           it. Your decisions are private to this browser.
         </p>

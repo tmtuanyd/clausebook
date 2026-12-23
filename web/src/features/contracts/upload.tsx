@@ -9,6 +9,13 @@ import type { Capabilities, Contract } from "@/api/types";
 import { UploadIcon } from "@/components/icons";
 import { Notice } from "@/components/notice";
 
+/** The server's defaults, shown until it has answered. */
+const usualLimits = {
+  max_upload_bytes: 4_000_000,
+  max_upload_pages: 60,
+  upload_lifetime_hours: 24,
+};
+
 /** Also checked by the server. Here it saves sending a file that will be refused. */
 function checkFile(file: File, limits: Capabilities | undefined) {
   if (file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf")) {
@@ -25,7 +32,6 @@ function checkFile(file: File, limits: Capabilities | undefined) {
 export function Upload({ onAdded }: { onAdded: (contract: Contract) => void }) {
   const client = useQueryClient();
   const { data: limits, isError: isOffline } = useQuery(capabilitiesQuery);
-  const [isOver, setOver] = useState(false);
 
   const upload = useMutation({
     mutationFn: async (file: File) => {
@@ -49,13 +55,6 @@ export function Upload({ onAdded }: { onAdded: (contract: Contract) => void }) {
     },
   });
 
-  const drop = (event: DragEvent) => {
-    event.preventDefault();
-    setOver(false);
-    const [file] = event.dataTransfer.files;
-    if (file && !upload.isPending && !isOffline) upload.mutate(file);
-  };
-
   if (isOffline) {
     return (
       <Notice title="Uploads are off for now">
@@ -66,6 +65,40 @@ export function Upload({ onAdded }: { onAdded: (contract: Contract) => void }) {
   }
   return (
     <div>
+      <UploadField
+        limits={limits}
+        isReading={upload.isPending}
+        onFile={(file) => upload.mutate(file)}
+      />
+      <div aria-live="polite" className="mt-3 empty:mt-0">
+        {upload.error && <Notice tone="problem" title={upload.error.message} />}
+      </div>
+    </div>
+  );
+}
+
+export function UploadField({
+  limits = usualLimits,
+  isReading,
+  onFile,
+}: {
+  limits?: typeof usualLimits | undefined;
+  isReading: boolean;
+  /** Left out in the HTML that is built in advance, where nothing can be added yet. */
+  onFile?: (file: File) => void;
+}) {
+  const [isOver, setOver] = useState(false);
+  const isReady = onFile !== undefined && !isReading;
+
+  const drop = (event: DragEvent) => {
+    event.preventDefault();
+    setOver(false);
+    const [file] = event.dataTransfer.files;
+    if (file && isReady) onFile(file);
+  };
+
+  return (
+    <>
       <label
         onDragOver={(event) => {
           event.preventDefault();
@@ -77,38 +110,35 @@ export function Upload({ onAdded }: { onAdded: (contract: Contract) => void }) {
           isOver ? "border-pen bg-pen-wash" : "border-rule-strong hover:border-pen"
         }`}
       >
-        <UploadIcon className={`size-6 text-pen ${upload.isPending ? "animate-wait" : ""}`} />
+        <UploadIcon className={`size-6 text-pen ${isReading ? "animate-wait" : ""}`} />
         <span className="text-sm">
           <span className="block font-semibold text-pen">
-            {upload.isPending ? "Reading the contract" : "Add your own contract"}
+            {isReading ? "Reading the contract" : "Add your own contract"}
           </span>
           <span className="block text-ink-soft">
-            {upload.isPending
+            {isReading
               ? "Finding its clauses and their place on each page."
-              : `A PDF in English with selectable text${limits ? `, up to ${limits.max_upload_bytes / 1_000_000} MB and ${limits.max_upload_pages} pages` : ""}.`}
+              : `A PDF in English with selectable text, up to ${limits.max_upload_bytes / 1_000_000} MB and ${limits.max_upload_pages} pages.`}
           </span>
         </span>
         <input
           type="file"
           accept="application/pdf,.pdf"
-          disabled={upload.isPending}
+          disabled={!isReady}
           onChange={(event) => {
             const [file] = event.target.files ?? [];
             // Cleared so that the same file can be chosen again after a failure.
             event.target.value = "";
-            if (file) upload.mutate(file);
+            if (file) onFile?.(file);
           }}
           className="absolute inset-0 cursor-pointer opacity-0"
         />
       </label>
       <p className="mt-2 text-xs text-ink-soft">
-        Only this browser can see it, and it is deleted after {limits?.upload_lifetime_hours ?? 24}{" "}
-        hours. This is a demo, so do not add anything confidential. Passages of it are sent to the
-        model when you ask about it.
+        Only this browser can see it, and it is deleted after {limits.upload_lifetime_hours} hours.
+        This is a demo, so do not add anything confidential. Passages of it are sent to the model
+        when you ask about it.
       </p>
-      <div aria-live="polite" className="mt-3 empty:mt-0">
-        {upload.error && <Notice tone="problem" title={upload.error.message} />}
-      </div>
-    </div>
+    </>
   );
 }

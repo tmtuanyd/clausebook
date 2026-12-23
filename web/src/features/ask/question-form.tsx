@@ -60,7 +60,7 @@ export function QuestionForm({
         onKeyDown={submitOnEnter}
         className="field-sizing-content -mx-2 block w-[calc(100%+1rem)] resize-none rounded-md border-0 bg-transparent px-2 py-1 font-serif text-xl font-medium tracking-[-0.012em] transition-colors placeholder:text-ink-soft hover:bg-raised focus:bg-raised focus-visible:outline-offset-0 lg:text-2xl"
       />
-      <div className="mt-4 flex flex-wrap items-center gap-3">
+      <div className="mt-4 flex items-center gap-3">
         {onStop ? (
           // The keys keep these two apart. With one shared element, the click on Stop would
           // end on a submit button and ask the question again.
@@ -78,7 +78,7 @@ export function QuestionForm({
           <select
             value={chosen}
             onChange={(event) => setChosen(event.target.value)}
-            className="min-h-10 max-w-64 min-w-0 truncate rounded-md bg-transparent pr-1 font-medium text-ink hover:text-pen"
+            className="field-sizing-content min-h-10 max-w-64 min-w-0 truncate rounded-md bg-transparent pr-1 font-medium text-ink hover:text-pen"
           >
             <option value="">all {contracts.length} contracts</option>
             {contracts.map((contract) => (
@@ -89,7 +89,8 @@ export function QuestionForm({
           </select>
         </label>
       </div>
-      <p id={helpId} className="mt-2 text-xs text-ink-soft">
+      {/* Two lines are kept free on a phone, because the text gets longer once the API answers. */}
+      <p id={helpId} className="mt-2 min-h-[2lh] text-xs text-ink-soft lg:min-h-0">
         {help}
       </p>
     </form>

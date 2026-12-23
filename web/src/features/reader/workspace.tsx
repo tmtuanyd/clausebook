@@ -49,7 +49,7 @@ export function Workspace({
   const isWide = useIsWide();
   return (
     <div className={`relative grid min-h-0 flex-1 lg:grid-rows-[minmax(0,1fr)] ${splits[split]}`}>
-      <div data-scroller className="scrollbar-quiet bg-paper lg:min-h-0 lg:overflow-y-auto">
+      <div data-scroller className="scrollbar-quiet min-w-0 bg-paper lg:min-h-0 lg:overflow-y-auto">
         {children}
       </div>
       <div className="hidden min-h-0 border-l border-rule bg-desk lg:flex lg:flex-col">

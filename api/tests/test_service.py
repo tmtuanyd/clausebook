@@ -8,8 +8,10 @@ from typing import Any
 import asyncpg
 import httpx
 import pytest
+import structlog
 
-from clausebook.http.app import create_app
+from clausebook.config import Settings
+from clausebook.http.app import configure_logging, create_app
 from clausebook.llm.base import ModelError
 from clausebook.services.errors import ServiceError
 from clausebook.services.limits import Caller, DailyLimits
@@ -334,3 +336,17 @@ async def test_every_failure_has_the_same_shape(visitor: httpx.AsyncClient) -> N
     assert code(await visitor.get("/nowhere")) == "not_found"
     assert code(await visitor.post("/api/answers", json={"question": "?"})) == "invalid_request"
     assert code(await visitor.get(f"/api/answers/{uuid.uuid4()}")) == "not_found"
+
+
+def test_logs_of_a_crash_contain_no_contract_text(capsys: pytest.CaptureFixture[str]) -> None:
+    configure_logging(Settings(log_format="json"))
+    try:
+        contract_text = " ".join(["Northwind", "pays", "$4,500"])
+        contract_text.index("missing")
+    except ValueError:
+        structlog.get_logger().exception("crashed")
+    finally:
+        configure_logging(Settings())
+    logged = capsys.readouterr().out
+    assert "test_logs_of_a_crash_contain_no_contract_text" in logged
+    assert "4,500" not in logged

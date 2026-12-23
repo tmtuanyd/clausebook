@@ -51,7 +51,7 @@ _KEYWORD = f"""
     WHERE ranked.place <= $5 ORDER BY ranked.score DESC, ranked.id LIMIT $6
 """
 
-# An exact scan: see docs/adr for why there is no approximate index at this size.
+# An exact scan: see docs/adr/0003-exact-search.md.
 _VECTOR = f"""
     SELECT ranked.* FROM (
         SELECT {_COLUMNS},

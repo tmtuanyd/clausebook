@@ -248,7 +248,7 @@ function helpFor(capabilities: Capabilities | undefined, error: Error | null): s
   if (error) return `New questions are off. ${error.message}`;
   if (!capabilities) return "Change the question to ask your own.";
   if (!capabilities.answers) {
-    return "No model is connected to this copy, so a new question finds the matching passages and does not write an answer. The prepared answers were recorded from real runs.";
+    return "No model is connected here, so a new question finds passages and does not write an answer.";
   }
   return `Change the question to ask your own. ${plural(capabilities.questions_left, "question")} left today.`;
 }

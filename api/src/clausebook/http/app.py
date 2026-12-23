@@ -7,6 +7,8 @@ from contextlib import asynccontextmanager
 import structlog
 from fastapi import FastAPI
 from fastapi.routing import APIRoute
+from structlog.processors import ExceptionRenderer
+from structlog.tracebacks import ExceptionDictTransformer
 
 from clausebook.config import Settings, get_settings
 from clausebook.http.errors import ErrorBody, install_error_handlers
@@ -65,7 +67,8 @@ def configure_logging(settings: Settings) -> None:
             structlog.contextvars.merge_contextvars,
             structlog.processors.add_log_level,
             structlog.processors.TimeStamper(fmt="iso", utc=True),
-            structlog.processors.dict_tracebacks
+            # Without local variables, which hold questions and contract text.
+            ExceptionRenderer(ExceptionDictTransformer(show_locals=False))
             if settings.log_format == "json"
             else structlog.processors.StackInfoRenderer(),
             renderer,

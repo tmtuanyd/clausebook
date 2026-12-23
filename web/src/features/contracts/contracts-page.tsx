@@ -3,7 +3,7 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { type ReactNode, useState } from "react";
+import { type ComponentProps, type ReactNode, useState } from "react";
 
 import { api, unwrap } from "@/api/client";
 import { clausesQuery, contractsQuery, highlightsQuery } from "@/api/queries";
@@ -16,8 +16,9 @@ import { Workspace } from "@/features/reader/workspace";
 import { changeAddress } from "@/lib/address";
 import { clauseLabel, preparedContracts } from "@/lib/contracts";
 import { formatDateTime, plural } from "@/lib/format";
+import { keepInView } from "@/lib/keep-in-view";
 
-import { Upload } from "./upload";
+import { Upload, UploadField } from "./upload";
 
 const doNothing = () => undefined;
 
@@ -34,7 +35,8 @@ export function PreparedContracts() {
       onCloseSheet={doNothing}
     >
       <Column>
-        <ContractList contracts={preparedContracts} openId={null} onOpen={doNothing} />
+        <UploadField isReading={false} />
+        <Prepared contracts={preparedContracts} openId={null} onOpen={doNothing} />
       </Column>
     </Workspace>
   );
@@ -44,8 +46,10 @@ export function ContractsPage() {
   const params = useSearchParams();
   const client = useQueryClient();
   const contracts = useQuery(contractsQuery).data ?? preparedContracts;
-  const open = contracts.find(({ id }) => id === params.get("open")) ?? contracts[0];
-  const clauses = useQuery({ ...clausesQuery(open?.id ?? ""), enabled: open !== undefined });
+  const chosen = contracts.find(({ id }) => id === params.get("open"));
+  // The document pane is never empty, but the list opens only a contract that was chosen.
+  const open = chosen ?? contracts[0];
+  const clauses = useQuery({ ...clausesQuery(open?.id ?? ""), enabled: chosen !== undefined });
   const clause = clauses.data?.find(({ id }) => id === params.get("clause"));
   const boxes = useQuery({
     ...highlightsQuery(open?.id ?? "", clause?.start ?? 0, clause?.end ?? 0),
@@ -86,11 +90,11 @@ export function ContractsPage() {
   const uploads = contracts.filter((contract) => contract.expires_at);
   const prepared = contracts.filter((contract) => !contract.expires_at);
   const shared = {
-    openId: open?.id ?? null,
+    openId: chosen?.id ?? null,
     onOpen: openContract,
-    outline: open && (
+    outline: chosen && (
       <Outline
-        contract={open}
+        contract={chosen}
         clauses={clauses.data}
         error={clauses.error}
         activeId={clause?.id ?? null}
@@ -125,10 +129,7 @@ export function ContractsPage() {
             />
           </section>
         )}
-        <section className="mt-8">
-          <h2 className="mb-2 text-sm font-semibold">Prepared collection</h2>
-          <ContractList contracts={prepared} {...shared} />
-        </section>
+        <Prepared contracts={prepared} {...shared} />
       </Column>
     </Workspace>
   );
@@ -149,8 +150,14 @@ function Column({ children }: { children: ReactNode }) {
   );
 }
 
-/** Opening one contract closes another, which can move the opened one out of view. */
-const keepInView = (row: HTMLElement | null) => row?.scrollIntoView({ block: "nearest" });
+function Prepared(props: ComponentProps<typeof ContractList>) {
+  return (
+    <section className="mt-8">
+      <h2 className="mb-2 text-sm font-semibold">Prepared collection</h2>
+      <ContractList {...props} />
+    </section>
+  );
+}
 
 function ContractList({
   contracts,
@@ -173,6 +180,7 @@ function ContractList({
         const isOpen = contract.id === openId;
         return (
           <li key={contract.id} className="border-b border-rule">
+            {/* Opening one contract closes another, which can move this one out of view. */}
             <div ref={isOpen ? keepInView : undefined} className="flex items-start gap-2">
               <button
                 type="button"
@@ -226,7 +234,11 @@ function Outline({
 }) {
   return (
     <div className="pb-5">
-      <div className="mb-2 -ml-4 flex flex-wrap">
+      {/* Once the clauses are there, enough of them is scrolled into view. */}
+      <div
+        ref={clauses ? keepInView : undefined}
+        className="mb-2 -ml-4 flex scroll-mb-[45vh] flex-wrap"
+      >
         <Link href={{ pathname: "/", query: { in: contract.id } }} className={buttonClass("quiet")}>
           Ask about this contract
         </Link>
