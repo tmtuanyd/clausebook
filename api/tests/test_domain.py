@@ -1,6 +1,6 @@
 import itertools
 
-from clausebook.domain.clauses import MAX_CHARS, split_clauses, split_fixed
+from clausebook.domain.clauses import MAX_CHARS, clause_at, split_clauses, split_fixed
 from clausebook.domain.document import PageText, Word, highlight
 from clausebook.domain.fusion import fuse
 from clausebook.domain.models import Passage
@@ -111,3 +111,20 @@ def test_document_text_cannot_close_its_passage_or_open_a_statement() -> None:
     assert prompt.count("</passages>") == 1
     assert prompt.count("</question>") == 1
     assert "<statement>" not in prompt
+
+
+def test_a_quote_is_named_after_its_own_clause_in_a_joined_passage() -> None:
+    text = (
+        "3.3 Termination for Cause\nEither party may terminate for breach.\n"
+        "3.4 Termination for Convenience\nCustomer may terminate at any time.\n"
+        "(a) with notice; and\n4. Charges\nCustomer pays."
+    )
+    heading = "3. Term / 3.3 Termination for Cause"
+
+    def at(words: str) -> str:
+        return clause_at(heading, text, text.index(words))
+
+    assert at("Either party") == heading
+    assert at("Customer may") == "3. Term / 3.4 Termination for Convenience"
+    assert at("with notice") == "3. Term / 3.4 Termination for Convenience / (a)"
+    assert at("Customer pays") == "4. Charges"

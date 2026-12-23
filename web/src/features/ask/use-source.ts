@@ -6,10 +6,10 @@ import { useMemo, useState } from "react";
 import { highlightsQuery } from "@/api/queries";
 import type { Passage, Statement } from "@/api/types";
 import type { Mark, ReaderTarget } from "@/features/reader/marks";
+import { changeAddress } from "@/lib/address";
 import { preparedContracts } from "@/lib/contracts";
 
 import { evidenceOf, marksIn } from "./evidence";
-import { changeAddress } from "./view";
 
 /** Which place in which contract the reader shows, given what is selected in the answer. */
 export function useSource(

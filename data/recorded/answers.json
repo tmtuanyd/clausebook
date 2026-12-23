@@ -64,7 +64,7 @@
      {
       "document_id": "xpresspa-calm",
       "document_title": "XpresSpa and Calm marketing agreement",
-      "clause": "10. Agency, Indemnification and Insurance / 10.05",
+      "clause": "10. Agency, Indemnification and Insurance / 10.05 / (a)",
       "page": 12,
       "quote": "Special form property policy covering all stock on premises of the Store, including with respect to all Product Collateral",
       "start": 35572,
@@ -93,7 +93,7 @@
      {
       "document_id": "xpresspa-calm",
       "document_title": "XpresSpa and Calm marketing agreement",
-      "clause": "10. Agency, Indemnification and Insurance / 10.05",
+      "clause": "10. Agency, Indemnification and Insurance / 10.05 / (b)",
       "page": 12,
       "quote": "Insurance in the statutorily required amount (or XSPA shall participate in the appropriate state fund if … Employer’s Liability Insurance with a limit of $1,000,000 for each accident",
       "start": 35722,
@@ -350,7 +350,7 @@
      {
       "document_id": "premier-fonterra",
       "document_title": "Premier Nutrition and Fonterra supply agreement",
-      "clause": "Master supply agreement / 9.1",
+      "clause": "Master supply agreement / 9.1.1",
       "page": 9,
       "quote": "The Liability Cap will not apply to any (1) material confidentiality breach under Section 5",
       "start": 27916,
@@ -379,7 +379,7 @@
      {
       "document_id": "premier-fonterra",
       "document_title": "Premier Nutrition and Fonterra supply agreement",
-      "clause": "Master supply agreement / 9.1",
+      "clause": "Master supply agreement / 9.1.1",
       "page": 9,
       "quote": "The Liability Cap will not apply to any … indemnification obligations under Section 7.1",
       "start": 27916,
@@ -461,7 +461,7 @@
      {
       "document_id": "premier-fonterra",
       "document_title": "Premier Nutrition and Fonterra supply agreement",
-      "clause": "Master supply agreement / 9.1",
+      "clause": "Master supply agreement / 9.1.2",
       "page": 9,
       "quote": "The Liability Cap will not apply to intentional misconduct and/or gross negligence",
       "start": 28073,
@@ -632,7 +632,7 @@
      {
       "document_id": "netgear-ingram-micro",
       "document_title": "NETGEAR and Ingram Micro distributor agreement",
-      "clause": "15. Term of agreement and termination",
+      "clause": "15. Term of agreement and termination / A. TERM",
       "page": 6,
       "quote": "will automatically renew for successive one (1) year periods unless terminated as provided below",
       "start": 30291,
@@ -660,7 +660,7 @@
      {
       "document_id": "netgear-ingram-micro",
       "document_title": "NETGEAR and Ingram Micro distributor agreement",
-      "clause": "15. Term of agreement and termination",
+      "clause": "15. Term of agreement and termination / B. Termination",
       "page": 6,
       "quote": "This Agreement may be canceled at any time without cause, by either party upon ninety (90) days written notice to the other party",
       "start": 30411,
@@ -818,7 +818,7 @@
      {
       "document_id": "cca-emerson",
       "document_title": "CCA Industries and Emerson outsourcing agreement",
-      "clause": "ARTICLE I1",
+      "clause": "TERM / 2.01 Term",
       "page": 4,
       "quote": "shall automatically renew for successive six (6) month periods unless written notice is provided of either party’s intent not to renew at least six (6) months before the end of the then-current term",
       "start": 5685,
@@ -893,7 +893,7 @@
      {
       "document_id": "aura-zanotti",
       "document_title": "Aura Systems and Zanotti strategic alliance",
-      "clause": "Article 7",
+      "clause": "Article 7 / 7.1 Term",
       "page": 8,
       "quote": "This Agreement shall be for a period of five (5) years",
       "start": 25965,
@@ -915,7 +915,7 @@
      {
       "document_id": "aura-zanotti",
       "document_title": "Aura Systems and Zanotti strategic alliance",
-      "clause": "Article 7",
+      "clause": "Article 7 / 7.1 Term",
       "page": 8,
       "quote": "shall automatically renew for successive terms of the same duration, unless either party gives written notice to the other of such party’s desire not to renew not less than ninety (90) days prior",
       "start": 26265,
@@ -950,7 +950,7 @@
      {
       "document_id": "nettaxi-spinrecords",
       "document_title": "Nettaxi and SpinRecords co-branding agreement",
-      "clause": "8. Term and termination",
+      "clause": "8. Term and termination / 8.1 Term of Agreement",
       "page": 4,
       "quote": "be automatically renewed for successive periods of one (1) year unless otherwise terminated as provided herein",
       "start": 14765,
@@ -978,7 +978,7 @@
      {
       "document_id": "nettaxi-spinrecords",
       "document_title": "Nettaxi and SpinRecords co-branding agreement",
-      "clause": "8. Term and termination",
+      "clause": "8. Term and termination / 8.2 Convenience",
       "page": 4,
       "quote": "NETTAXI may terminate this Agreement at any time for",
       "start": 14894,
@@ -1000,7 +1000,7 @@
      {
       "document_id": "nettaxi-spinrecords",
       "document_title": "Nettaxi and SpinRecords co-branding agreement",
-      "clause": "8. Term and termination",
+      "clause": "8. Term and termination / 8.2 Convenience",
       "page": 4,
       "quote": "SpinRecords.com may terminate this Agreement for no reason or for any reason upon sixty (60) days prior written notice to NETTAXI",
       "start": 15235,
@@ -1041,7 +1041,7 @@
      {
       "document_id": "bluefly-ibm",
       "document_title": "Bluefly and IBM hosting agreement",
-      "clause": "2.0 IBM Services Responsibilities",
+      "clause": "3.2 Renewal",
       "page": 2,
       "quote": "Each Service Option Attachment will renew automatically for an additional term equal in duration to the previous term of the applicable Service Option Attachment unless either party notifies the other party in writing at least ninety (90) days prior to the end of the then-current term",
       "start": 5337,
@@ -1763,7 +1763,7 @@
      {
       "document_id": "bluefly-ibm",
       "document_title": "Bluefly and IBM hosting agreement",
-      "clause": "3.3 Termination for Cause",
+      "clause": "3.4 Termination for Convenience",
       "page": 2,
       "quote": "Customer may terminate this Agreement … for convenience at the end of any calendar month",
       "start": 6501,
@@ -1826,7 +1826,7 @@
      {
       "document_id": "bluefly-ibm",
       "document_title": "Bluefly and IBM hosting agreement",
-      "clause": "3.4 Termination for Convenience / a",
+      "clause": "3.4 Termination for Convenience / b",
       "page": 2,
       "quote": "paying the applicable early termination charges, if any, specified in Attachment A and applicable Service Option Attachments",
       "start": 6900,
@@ -2120,7 +2120,7 @@
      {
       "document_id": "netgear-ingram-micro",
       "document_title": "NETGEAR and Ingram Micro distributor agreement",
-      "clause": "15. Term of agreement and termination",
+      "clause": "15. Term of agreement and termination / B. Termination",
       "page": 6,
       "quote": "This Agreement may be canceled at any time without cause, by either party upon ninety (90) days written notice to the other party",
       "start": 30411,
@@ -2155,7 +2155,7 @@
      {
       "document_id": "staar-distributor",
       "document_title": "STAAR Surgical distributorship agreement",
-      "clause": "14. Termination / 14.2",
+      "clause": "14. Termination / 14.3",
       "page": 10,
       "quote": "either party shall have the right to terminate this Agreement, without cause, upon no less than ninety (90) days’ prior written notice to the other party",
       "start": 32289,
@@ -2190,7 +2190,7 @@
      {
       "document_id": "netgear-ingram-micro",
       "document_title": "NETGEAR and Ingram Micro distributor agreement",
-      "clause": "15. Term of agreement and termination",
+      "clause": "15. Term of agreement and termination / B. Termination",
       "page": 6,
       "quote": "the other party fails to cure a material breach of the Agreement within thirty (30) days after receipt of written notice",
       "start": 30728,
@@ -2225,7 +2225,7 @@
      {
       "document_id": "staar-distributor",
       "document_title": "STAAR Surgical distributorship agreement",
-      "clause": "14. Termination",
+      "clause": "14. Termination / 14.1 / (b)",
       "page": 10,
       "quote": "the other party fails to observe or perform any obligation, warranty, duty or responsibility under this Agreement and such failure continues unremedied for a period of thirty (30) days following written notice",
       "start": 31570,
@@ -2260,7 +2260,7 @@
      {
       "document_id": "netgear-ingram-micro",
       "document_title": "NETGEAR and Ingram Micro distributor agreement",
-      "clause": "15. Term of agreement and termination",
+      "clause": "15. Term of agreement and termination / B. Termination",
       "page": 6,
       "quote": "the other party becomes insolvent, files or has filed against it a petition in bankruptcy, or ceases doing business",
       "start": 30603,
@@ -2301,7 +2301,7 @@
      {
       "document_id": "staar-distributor",
       "document_title": "STAAR Surgical distributorship agreement",
-      "clause": "14. Termination",
+      "clause": "14. Termination / 14.1 / (a)",
       "page": 10,
       "quote": "the other party becomes or is deemed insolvent; proceedings are instituted by or against it in bankruptcy, insolvency, reorganization or dissolution; or it makes a general assignment for the benefit of creditors",
       "start": 31335,
@@ -2663,7 +2663,7 @@
      {
       "document_id": "intuit-stamps-com",
       "document_title": "Intuit and Stamps.com sponsorship agreement",
-      "clause": "10. FEES",
+      "clause": "10. FEES / 10.1 Sponsorship, Advertising and Exclusivity Fees",
       "page": 5,
       "quote": "an exclusivity fee of $661,003",
       "start": 17357,
@@ -2962,7 +2962,7 @@
      {
       "document_id": "invasix-flextronics",
       "document_title": "Invasix and Flextronics manufacturing agreement",
-      "clause": "21. General / 22.3 Relationship of the Parties",
+      "clause": "21. General / 22.4 Governing Law",
       "page": 12,
       "quote": "The construction, interpretation and performance of this Agreement and all transactions under it shall be governed by the law of the State of Israel",
       "start": 33243,

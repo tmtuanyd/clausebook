@@ -10,6 +10,7 @@ import type { Answer, Capabilities } from "@/api/types";
 import { Button } from "@/components/button";
 import { Notice } from "@/components/notice";
 import { Workspace } from "@/features/reader/workspace";
+import { changeAddress } from "@/lib/address";
 import { preparedContracts } from "@/lib/contracts";
 import { plural } from "@/lib/format";
 
@@ -21,7 +22,7 @@ import { Provenance } from "./provenance";
 import { type AskMode, QuestionForm } from "./question-form";
 import { useLiveAnswer } from "./use-live-answer";
 import { useSource } from "./use-source";
-import { type AskView, changeAddress, suggestsSearch, viewFrom } from "./view";
+import { type AskView, suggestsSearch, viewFrom } from "./view";
 
 interface AskPageProps {
   firstAnswer: Answer;

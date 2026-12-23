@@ -17,6 +17,11 @@ interface SourcePaneProps {
   onSelect: (markId: string) => void;
 }
 
+const splits = {
+  reading: "lg:grid-cols-[minmax(0,46fr)_minmax(0,54fr)]",
+  table: "lg:grid-cols-[minmax(0,1fr)_minmax(0,38rem)]",
+};
+
 /**
  * The work on the left and the source document on the right.
  *
@@ -26,6 +31,8 @@ interface SourcePaneProps {
 export function Workspace({
   children,
   pinned,
+  above,
+  split = "reading",
   isSheetOpen,
   onCloseSheet,
   ...source
@@ -33,18 +40,24 @@ export function Workspace({
   children: ReactNode;
   /** The statement that the open passage belongs to. Shown above the document on phones. */
   pinned: ReactNode;
+  /** Shown above the document on wide screens. */
+  above?: ReactNode;
+  split?: keyof typeof splits;
   isSheetOpen: boolean;
   onCloseSheet: () => void;
 }) {
   const isWide = useIsWide();
   return (
-    <div className="relative grid min-h-0 flex-1 lg:grid-cols-[minmax(0,46fr)_minmax(0,54fr)] lg:grid-rows-[minmax(0,1fr)]">
+    <div className={`relative grid min-h-0 flex-1 lg:grid-rows-[minmax(0,1fr)] ${splits[split]}`}>
       <div data-scroller className="scrollbar-quiet bg-paper lg:min-h-0 lg:overflow-y-auto">
         {children}
       </div>
       <div className="hidden min-h-0 border-l border-rule bg-desk lg:flex lg:flex-col">
+        {above}
         {isWide && source.target ? (
-          <Reader {...source} target={source.target} />
+          <div className="min-h-0 flex-1">
+            <Reader {...source} target={source.target} />
+          </div>
         ) : isWide ? (
           <p className="m-auto max-w-xs p-8 text-center text-sm text-ink-soft">
             Choose a passage to see it here in its document.
@@ -84,7 +97,7 @@ function Sheet({
       className="m-0 h-dvh max-h-none w-full max-w-none bg-paper text-ink open:flex open:flex-col"
     >
       <div className="flex items-start gap-1 border-b border-rule py-2 pr-1 pl-5">
-        <div className="max-h-[26dvh] min-w-0 flex-1 overflow-y-auto py-1.5">{pinned}</div>
+        <div className="max-h-[44dvh] min-w-0 flex-1 overflow-y-auto py-1.5">{pinned}</div>
         <IconButton label="Close the document" onClick={() => dialog.current?.close()}>
           <CloseIcon className="size-5" />
         </IconButton>

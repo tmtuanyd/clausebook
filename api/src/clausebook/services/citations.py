@@ -6,6 +6,7 @@ import asyncpg
 
 from clausebook.db import documents
 from clausebook.domain.answer_parser import ParsedStatement, QuotedText
+from clausebook.domain.clauses import clause_at
 from clausebook.domain.document import highlight
 from clausebook.domain.models import (
     Citation,
@@ -70,7 +71,7 @@ async def _cite(
     return Citation(
         document_id=passage.document_id,
         document_title=passage.document_title,
-        clause=passage.clause,
+        clause=clause_at(passage.clause, passage.text, start - passage.start),
         page=min(highlights),
         quote=words,
         start=start,

@@ -70,6 +70,24 @@ def split_clauses(text: str) -> list[Clause]:
     return clauses
 
 
+def clause_at(heading: str, text: str, offset: int) -> str:
+    """The heading over one position in a passage.
+
+    A passage can join "3.3 Termination for Cause" and "3.4 Termination for
+    Convenience" and is named after the first. A quote from the second must not
+    be shown under the name of the first.
+    """
+    path = {_part_level(part): part for part in heading.split(" / ")} if heading else {}
+    blocks = [block for block in _blocks(text, path) if block.start <= offset]
+    return blocks[-1].heading if blocks else heading
+
+
+def _part_level(part: str) -> int:
+    if re.match(r"(?:Section )?\d{1,2}\.\s?\d", part):
+        return 2
+    return 3 if re.match(r"\(|[A-Za-z](?:\.|$)", part) else 1
+
+
 def split_fixed(text: str, size: int = 1000, overlap: int = 200) -> list[Clause]:
     """The usual fixed-length windows. Kept only as the baseline for the evals."""
     windows = []
@@ -96,10 +114,10 @@ def _belongs_together(current: _Block, following: _Block) -> bool:
     return following.level > 1 and joined <= TARGET_CHARS
 
 
-def _blocks(text: str) -> Iterator[_Block]:
+def _blocks(text: str, above: dict[int, str] | None = None) -> Iterator[_Block]:
     """Yield one block per heading or numbered clause, with the headings above it."""
-    path: dict[int, str] = {}
-    level, heading, start = 1, "", 0
+    path = dict(above or {})
+    level, heading, start = 1, " / ".join(path.values()), 0
     offset = 0
     previous = ""
     for line in text.split("\n"):
@@ -108,7 +126,10 @@ def _blocks(text: str) -> Iterator[_Block]:
         if found is not None:
             title = _title(stripped)
             names_the_article = (
-                found == 1 and _ARTICLE.match(previous) and not _ARTICLE.match(stripped)
+                found == 1
+                and 1 in path
+                and _ARTICLE.match(previous)
+                and not _ARTICLE.match(stripped)
             )
             if names_the_article:  # "ARTICLE III" and its name on the next line.
                 path[1] = f"{path[1]} {title}"

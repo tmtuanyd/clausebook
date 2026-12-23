@@ -5,7 +5,10 @@ import { usePathname } from "next/navigation";
 
 import { ThemeToggle } from "./theme-toggle";
 
-const pages = [{ href: "/", label: "Ask" }] as const;
+const pages = [
+  { href: "/", label: "Ask" },
+  { href: "/review", label: "Review" },
+] as const;
 
 export function SiteHeader() {
   const pathname = usePathname();
