@@ -42,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <Providers>
           <SiteHeader />
-          <main id="content" className="flex min-h-0 flex-1 flex-col lg:overflow-y-auto">
+          <main id="content" className="relative flex min-h-0 flex-1 flex-col lg:overflow-y-auto">
             {children}
           </main>
         </Providers>
