@@ -41,9 +41,8 @@ The work as technical tasks. Status is `Done`, `Partly done` or `Not done`.
 - Search, read and check quotes over stdio and HTTP.
 - *Verified:* tests with the official MCP client.
 
-**B9. Containers and CI.** Partly done
-- *Verified:* the commands of the workflow were run locally.
-- *Open:* the workflow has not run on GitHub, and the images have not been built.
+**B9. Containers and CI.** Done
+- *Verified:* the workflow passes on GitHub. It starts the Compose setup from nothing and searches through the web app.
 
 **B10. Limits shared by several instances.** Not done
 - The search throttle counts per process. One instance is enough for a demo.

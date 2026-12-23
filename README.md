@@ -39,8 +39,8 @@ only, `USE_CLAUDE_LOGIN=true` uses your own Claude Code login; the recordings he
 The default model, Claude Opus 5.6, requires that Anthropic may keep requests for 30 days, so do not
 add confidential contracts.
 
-`docker compose up --build` is meant to start the same app in containers. **The Docker files have not
-been tested yet.**
+`docker compose up --build` starts the same app in containers. CI does this on every push and runs a
+search through it.
 
 ## How it works
 

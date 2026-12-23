@@ -101,8 +101,8 @@ ids, sizes and costs, not questions or contract text. A deployment refuses to st
 
 ## Known limits
 
-- Never deployed. The Docker files, the CI workflow and the live Claude API have not been run: the daemon was off, the repository was
-  not published, and there was no API key. The client for the API is tested against a local imitation.
+- Never deployed. The containers have only run in CI. The live Claude API has not been called, because there was no API key: the
+  client for it is tested against a local imitation.
 - Only English PDFs with selectable text, up to 60 pages.
 - An ellipsis in a quote can skip a word that matters, such as "not". Both parts are marked in the PDF.
 - The sentence about what is missing is the model's own and cannot be checked. The page says so.
