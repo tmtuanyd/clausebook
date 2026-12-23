@@ -1,0 +1,13 @@
+import { expect, it } from "vitest";
+
+import { clauseLabel, contractFileUrl } from "./contracts";
+
+it("reads a clause path as a reference", () => {
+  expect(clauseLabel("10. Insurance / 10.05 / (c)")).toBe("10. Insurance, 10.05 (c)");
+  expect(clauseLabel("Statement of work")).toBe("Statement of work");
+});
+
+it("serves prepared contracts as static files and uploads through the API", () => {
+  expect(contractFileUrl("bluefly-ibm")).toBe("/contracts/bluefly-ibm.pdf");
+  expect(contractFileUrl("u-1234")).toBe("/api/contracts/u-1234/file");
+});

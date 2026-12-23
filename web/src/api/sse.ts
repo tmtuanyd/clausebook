@@ -24,12 +24,13 @@ function dataOf(block: string): string {
 
 export async function* readEvents(body: ReadableStream<Uint8Array>): AsyncGenerator<string> {
   const decoder = new EventDecoder();
-  const reader = body.pipeThrough(new TextDecoderStream()).getReader();
+  const reader = body.getReader();
+  const text = new TextDecoder();
   try {
     for (;;) {
       const { done, value } = await reader.read();
       if (done) return;
-      yield* decoder.push(value);
+      yield* decoder.push(text.decode(value, { stream: true }));
     }
   } finally {
     // Reached when the consumer stops early as well, so the request does not stay open.

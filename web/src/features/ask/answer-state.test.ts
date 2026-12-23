@@ -59,6 +59,9 @@ describe("liveReducer", () => {
 
   it("does not change after it has been stopped", () => {
     const stopped: LiveAction = { type: "stopped", run: 1 };
-    expect(play(started, stopped, draft(1, "late"))).toMatchObject({ status: "stopped", draft: "" });
+    expect(play(started, stopped, draft(1, "late"))).toMatchObject({
+      status: "stopped",
+      draft: "",
+    });
   });
 });

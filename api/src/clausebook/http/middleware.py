@@ -52,6 +52,9 @@ class RequestMiddleware:
                 headers["X-Request-Id"] = request_id
                 for name, value in _SECURITY_HEADERS.items():
                     headers.setdefault(name, value)
+                if headers.get("content-type", "").startswith("text/event-stream"):
+                    # A proxy that compresses the stream would hold it back until the end.
+                    headers["Cache-Control"] = "no-cache, no-transform"
             await send(message)
 
         async def receive_limited() -> Message:

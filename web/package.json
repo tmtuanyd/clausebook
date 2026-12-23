@@ -28,7 +28,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.1",
+    "@playwright/test": "^1.65.1",
     "@size-limit/file": "^14.3.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^24.19.5",

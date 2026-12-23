@@ -1,0 +1,206 @@
+{
+ "columns": [
+  {
+   "key": "governing_law",
+   "label": "Governing law",
+   "question": "Which law governs the contract?"
+  },
+  {
+   "key": "term",
+   "label": "Initial term",
+   "question": "What is the initial term, or when does the contract end?"
+  },
+  {
+   "key": "renewal",
+   "label": "Renewal",
+   "question": "Does the contract renew, for how long, and with what notice?"
+  },
+  {
+   "key": "convenience",
+   "label": "Exit without cause",
+   "question": "Who can terminate for convenience, without a reason, and with what notice?"
+  },
+  {
+   "key": "liability_cap",
+   "label": "Liability cap",
+   "question": "Is there a maximum amount of liability, and how is it calculated?"
+  },
+  {
+   "key": "assignment",
+   "label": "Assignment",
+   "question": "Is consent needed to assign the contract?"
+  },
+  {
+   "key": "audit",
+   "label": "Audit rights",
+   "question": "Who can inspect or audit the other's records?"
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance",
+   "question": "Who must carry insurance, and of what amount?"
+  }
+ ],
+ "contracts": [
+  {
+   "id": "apollo-establishment-labs",
+   "title": "Apollo Endosurgery and Establishment Labs supply agreement",
+   "kind": "Manufacturing",
+   "page_count": 21,
+   "clause_count": 47,
+   "expires_at": null
+  },
+  {
+   "id": "aura-zanotti",
+   "title": "Aura Systems and Zanotti strategic alliance",
+   "kind": "Strategic alliance",
+   "page_count": 19,
+   "clause_count": 51,
+   "expires_at": null
+  },
+  {
+   "id": "bluefly-ibm",
+   "title": "Bluefly and IBM hosting agreement",
+   "kind": "Hosting",
+   "page_count": 9,
+   "clause_count": 37,
+   "expires_at": null
+  },
+  {
+   "id": "cca-emerson",
+   "title": "CCA Industries and Emerson outsourcing agreement",
+   "kind": "Outsourcing",
+   "page_count": 16,
+   "clause_count": 36,
+   "expires_at": null
+  },
+  {
+   "id": "clear-capital-radialspark",
+   "title": "Clear Capital and RadialSpark services agreement",
+   "kind": "Services",
+   "page_count": 10,
+   "clause_count": 28,
+   "expires_at": null
+  },
+  {
+   "id": "cyberian-outpost-cnet",
+   "title": "Cyberian Outpost and CNET promotion agreement",
+   "kind": "Promotion",
+   "page_count": 5,
+   "clause_count": 28,
+   "expires_at": null
+  },
+  {
+   "id": "el-pollo-loco-developer",
+   "title": "El Pollo Loco franchise development agreement",
+   "kind": "Franchise",
+   "page_count": 14,
+   "clause_count": 75,
+   "expires_at": null
+  },
+  {
+   "id": "intuit-stamps-com",
+   "title": "Intuit and Stamps.com sponsorship agreement",
+   "kind": "Sponsorship",
+   "page_count": 9,
+   "clause_count": 46,
+   "expires_at": null
+  },
+  {
+   "id": "invasix-flextronics",
+   "title": "Invasix and Flextronics manufacturing agreement",
+   "kind": "Manufacturing",
+   "page_count": 16,
+   "clause_count": 48,
+   "expires_at": null
+  },
+  {
+   "id": "kiromic-molipharma",
+   "title": "Kiromic and Molipharma joint venture",
+   "kind": "Joint venture",
+   "page_count": 17,
+   "clause_count": 42,
+   "expires_at": null
+  },
+  {
+   "id": "medalist-gunston",
+   "title": "Medalist and Gunston consulting agreement",
+   "kind": "Consulting",
+   "page_count": 8,
+   "clause_count": 29,
+   "expires_at": null
+  },
+  {
+   "id": "netgear-ingram-micro",
+   "title": "NETGEAR and Ingram Micro distributor agreement",
+   "kind": "Distribution",
+   "page_count": 8,
+   "clause_count": 53,
+   "expires_at": null
+  },
+  {
+   "id": "nettaxi-spinrecords",
+   "title": "Nettaxi and SpinRecords co-branding agreement",
+   "kind": "Co-branding",
+   "page_count": 11,
+   "clause_count": 64,
+   "expires_at": null
+  },
+  {
+   "id": "pc-financial-mobimagic",
+   "title": "PC Financial and Mobimagic service agreement",
+   "kind": "Services",
+   "page_count": 7,
+   "clause_count": 28,
+   "expires_at": null
+  },
+  {
+   "id": "penntex-mrd",
+   "title": "PennTex and MRD gas transportation agreement",
+   "kind": "Transportation",
+   "page_count": 20,
+   "clause_count": 45,
+   "expires_at": null
+  },
+  {
+   "id": "premier-fonterra",
+   "title": "Premier Nutrition and Fonterra supply agreement",
+   "kind": "Supply",
+   "page_count": 13,
+   "clause_count": 39,
+   "expires_at": null
+  },
+  {
+   "id": "staar-distributor",
+   "title": "STAAR Surgical distributorship agreement",
+   "kind": "Distribution",
+   "page_count": 18,
+   "clause_count": 66,
+   "expires_at": null
+  },
+  {
+   "id": "smaaash-i-am-capital",
+   "title": "Smaaash and I-AM Capital franchise agreement",
+   "kind": "Franchise",
+   "page_count": 9,
+   "clause_count": 37,
+   "expires_at": null
+  },
+  {
+   "id": "wpt-zynga",
+   "title": "WPT and Zynga content license agreement",
+   "kind": "Licensing",
+   "page_count": 10,
+   "clause_count": 46,
+   "expires_at": null
+  },
+  {
+   "id": "xpresspa-calm",
+   "title": "XpresSpa and Calm marketing agreement",
+   "kind": "Marketing",
+   "page_count": 23,
+   "clause_count": 57,
+   "expires_at": null
+  }
+ ]
+}

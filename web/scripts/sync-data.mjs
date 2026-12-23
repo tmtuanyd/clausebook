@@ -5,7 +5,7 @@
  * results. The copies are git-ignored. Bundling them means that the prepared
  * answers work even while the API is asleep or down.
  */
-import { cp, mkdir, readdir } from "node:fs/promises";
+import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -14,15 +14,38 @@ const data = path.resolve(web, "../data");
 const contracts = path.join(web, "public/contracts");
 const generated = path.join(web, "src/generated/data");
 const pdfjs = path.join(web, "public/pdfjs");
+const recorded = path.join(web, "public/recorded");
 
-await Promise.all([contracts, generated, pdfjs].map((folder) => mkdir(folder, { recursive: true })));
+const readJson = async (file) => JSON.parse(await readFile(path.join(data, file), "utf8"));
+const writeJson = (file, value) => writeFile(file, JSON.stringify(value));
 
+await Promise.all(
+  [contracts, generated, pdfjs, recorded].map(async (folder) => {
+    await rm(folder, { recursive: true, force: true });
+    await mkdir(folder, { recursive: true });
+  }),
+);
+
+const answers = Object.values(await readJson("recorded/answers.json"));
+const table = await readJson("recorded/table.json");
 const files = await readdir(path.join(data, "contracts"));
 await Promise.all([
   ...files
     .filter((file) => file.endsWith(".pdf"))
     .map((file) => cp(path.join(data, "contracts", file), path.join(contracts, file))),
-  cp(path.join(data, "recorded"), generated, { recursive: true }),
+  // The first page needs one answer and the list of questions, so the others are loaded on demand.
+  ...answers.map((answer) => writeJson(path.join(recorded, `${answer.id}.json`), answer)),
+  writeJson(path.join(generated, "first-answer.json"), answers[0]),
+  writeJson(
+    path.join(generated, "questions.json"),
+    answers.map(({ id, question }) => ({ id, question })),
+  ),
+  writeJson(path.join(generated, "contracts.json"), table.contracts),
+  writeJson(path.join(generated, "review.json"), {
+    ...table,
+    cells: await readJson("recorded/review.json"),
+    decisions: [],
+  }),
   ...["retrieval", "answers", "injection"].map((name) =>
     cp(path.join(data, "evals", `${name}.json`), path.join(generated, `eval-${name}.json`)),
   ),

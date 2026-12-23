@@ -7,7 +7,10 @@ live answer. Nothing is edited by hand.
 import json
 from pathlib import Path
 
+from clausebook.db import documents
 from clausebook.domain.models import AnswerCompleted, AnswerFailed
+from clausebook.http.routes.contracts import contract_of
+from clausebook.http.routes.review import column_infos
 from clausebook.services.answering import AnsweringService
 from clausebook.services.ingestion import load_manifest
 from clausebook.services.review import ReviewService, store_cells
@@ -61,3 +64,15 @@ async def record_review(review: ReviewService, data_dir: Path) -> None:
         states = [cell.state for cell in row]
         print(f"{document.id}: {states.count('found')} found, "
               f"{states.count('unverified')} unverified, ${usage.cost_usd}")  # fmt: skip
+    await record_table_frame(review, data_dir)
+
+
+async def record_table_frame(review: ReviewService, data_dir: Path) -> None:
+    """The columns and rows of the table, so that the web app can show it without the API."""
+    contracts = [contract_of(row) for row in await documents.list_visible(review.pool, None)]
+    frame = {
+        "columns": [column.model_dump() for column in column_infos()],
+        "contracts": [contract.model_dump(mode="json") for contract in contracts],
+    }
+    path = data_dir / "recorded" / "table.json"
+    path.write_text(json.dumps(frame, indent=1, ensure_ascii=False) + "\n")

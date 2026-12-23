@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useReducer, useRef } from "react";
+import { startTransition, useCallback, useLayoutEffect, useReducer, useRef } from "react";
 
 import { ApiError, toApiError } from "@/api/client";
 import { readEvents } from "@/api/sse";
@@ -12,14 +12,22 @@ import { initialLiveState, liveReducer } from "./answer-state";
  * Ask a question and follow the answer while it is written.
  *
  * Only one question runs at a time. A new one aborts the request of the one
- * before, which also stops the model on the server.
+ * before, which also stops the model on the server. So does leaving the page or
+ * going to another `address`, because the answer would have no place to appear.
  */
-export function useLiveAnswer(onCompleted: (answer: Answer) => void) {
+export function useLiveAnswer(address: string, onCompleted: (answer: Answer) => void) {
   const [state, dispatch] = useReducer(liveReducer, initialLiveState);
   const run = useRef(0);
   const request = useRef<AbortController | null>(null);
 
-  useEffect(() => () => request.current?.abort(), []);
+  // A layout effect, so that the next address is never painted with the old answer.
+  useLayoutEffect(
+    () => () => {
+      request.current?.abort();
+      dispatch({ type: "cleared" });
+    },
+    [address],
+  );
 
   const ask = useCallback(
     async (question: string, scope: string[]) => {
@@ -34,7 +42,9 @@ export function useLiveAnswer(onCompleted: (answer: Answer) => void) {
         );
         if (current !== run.current) return;
         onCompleted(answer);
-        dispatch({ type: "cleared" });
+        // Next.js applies the new address in a transition. This joins it, so that the
+        // finished answer replaces the live one in a single step.
+        startTransition(() => dispatch({ type: "cleared" }));
       } catch (error) {
         if (controller.signal.aborted) return;
         dispatch({
@@ -52,12 +62,7 @@ export function useLiveAnswer(onCompleted: (answer: Answer) => void) {
     dispatch({ type: "stopped", run: run.current });
   }, []);
 
-  const clear = useCallback(() => {
-    request.current?.abort();
-    dispatch({ type: "cleared" });
-  }, []);
-
-  return { live: state.live, ask, stop, clear };
+  return { live: state.live, ask, stop };
 }
 
 async function followAnswer(

@@ -220,3 +220,29 @@
 .textLayer ::selection {
   background: rgb(29 78 208 / 0.28);
 }
+
+/* The highlighter moving across a line of the document. */
+@keyframes stroke {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+@utility animate-stroke {
+  animation: stroke 260ms var(--ease-settle) both;
+}
+
+/* Without anchor positioning the browser shows the popover in the middle, which also works. */
+@supports (position-area: bottom) {
+  .question-list {
+    inset: auto;
+    margin: 0.5rem 0 0;
+    position-area: bottom span-right;
+    position-try-fallbacks: --questions-left;
+  }
+
+  @position-try --questions-left {
+    position-area: bottom;
+    justify-self: anchor-center;
+  }
+}

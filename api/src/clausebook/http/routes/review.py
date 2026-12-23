@@ -12,10 +12,14 @@ from clausebook.services.review import COLUMNS, Decision, ReviewCell
 router = APIRouter(prefix="/api/review", tags=["review"])
 
 
+def column_infos() -> list[ReviewColumnInfo]:
+    return [ReviewColumnInfo(key=c.key, label=c.label, question=c.question) for c in COLUMNS]
+
+
 @router.get("")
 async def get_table(caller: CallerDep, services: ServicesDep) -> ReviewTable:
     return ReviewTable(
-        columns=[ReviewColumnInfo(key=c.key, label=c.label, question=c.question) for c in COLUMNS],
+        columns=column_infos(),
         contracts=[
             contract_of(row) for row in await documents.list_visible(services.pool, caller.owner)
         ],
