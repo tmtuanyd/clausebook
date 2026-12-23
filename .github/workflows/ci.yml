@@ -69,3 +69,18 @@ jobs:
       - run: npm run size
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e
+
+  # Starts everything with Docker Compose from nothing, including the first indexing of the contracts.
+  containers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - run: docker compose up --build --detach --wait --wait-timeout 900
+      - name: Search through the web app
+        run: |
+          curl -sSf -o /dev/null http://127.0.0.1:4105/
+          curl -sSf http://127.0.0.1:4105/api/search -H 'Content-Type: application/json' \
+            -d '{"question": "Which law governs the Bluefly hosting agreement?"}' | grep -q bluefly-ibm
+      - if: failure()
+        run: docker compose logs
