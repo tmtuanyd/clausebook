@@ -13,7 +13,12 @@ const statement: Statement = {
 };
 
 const play = (...actions: LiveAction[]) => actions.reduce(liveReducer, initialLiveState).live;
-const started: LiveAction = { type: "started", run: 1, question: "How long is the notice?" };
+const started: LiveAction = {
+  type: "started",
+  run: 1,
+  question: "How long is the notice?",
+  scope: [],
+};
 const draft = (run: number, text: string): LiveAction => ({
   type: "received",
   run,
@@ -30,7 +35,7 @@ describe("liveReducer", () => {
   });
 
   it("ignores events of a question that was replaced", () => {
-    const next: LiveAction = { type: "started", run: 2, question: "Who can assign it?" };
+    const next: LiveAction = { type: "started", run: 2, question: "Who can assign it?", scope: [] };
     expect(play(started, next, draft(1, "late"))).toMatchObject({
       question: "Who can assign it?",
       draft: "",

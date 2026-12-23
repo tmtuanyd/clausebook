@@ -56,7 +56,7 @@ export function Workspace({
         {above}
         {isWide && source.target ? (
           <div className="min-h-0 flex-1">
-            <Reader {...source} target={source.target} />
+            <Reader key={source.target.contractId} {...source} target={source.target} />
           </div>
         ) : isWide ? (
           <p className="m-auto max-w-xs p-8 text-center text-sm text-ink-soft">
@@ -103,7 +103,13 @@ function Sheet({
         </IconButton>
       </div>
       <div className="min-h-0 flex-1">
-        <Reader target={target} marks={marks} activeId={activeId} onSelect={onSelect} />
+        <Reader
+          key={target.contractId}
+          target={target}
+          marks={marks}
+          activeId={activeId}
+          onSelect={onSelect}
+        />
       </div>
       {marks.length > 1 && index >= 0 && (
         <div className="flex items-center justify-between border-t border-rule px-2 text-sm">

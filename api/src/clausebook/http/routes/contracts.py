@@ -52,7 +52,12 @@ async def get_file(contract_id: str, caller: CallerDep, services: ServicesDep) -
     return Response(
         data,
         media_type="application/pdf",
-        headers={"Cache-Control": "private, max-age=3600", "Content-Disposition": "inline"},
+        headers={
+            "Cache-Control": "private, max-age=3600",
+            "Content-Disposition": "inline",
+            # The default policy forbids everything, and a browser's PDF viewer needs styles.
+            "Content-Security-Policy": "frame-ancestors 'none'",
+        },
     )
 
 

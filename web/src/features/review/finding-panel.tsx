@@ -132,7 +132,9 @@ export function FindingPanel({
             </Button>
             {onNext && (
               <Button look="quiet" onClick={onNext}>
-                Next<span className="max-lg:sr-only"> to check</span>
+                <span>
+                  Next<span className="max-lg:sr-only"> to check</span>
+                </span>
               </Button>
             )}
           </div>

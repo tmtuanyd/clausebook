@@ -42,9 +42,7 @@ export function PassageList({
               >
                 {passage.text}
               </span>
-              <span className="mt-1 block text-xs text-ink-soft tabular-nums">
-                {ranks(passage)}
-              </span>
+              <span className="mt-1 block text-xs text-ink-soft">{ranks(passage)}</span>
             </button>
           </li>
         );

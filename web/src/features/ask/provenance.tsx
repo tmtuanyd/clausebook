@@ -16,7 +16,7 @@ export function Provenance({ answer }: { answer: Answer }) {
       {origins[answer.origin]} on {formatDate(answer.created_at)} with {answer.model}.{" "}
       {quotes > 0 &&
         `${quotes === 1 ? "The quote was" : `All ${quotes} quotes were`} found word for word in the source by the server. `}
-      {plural(answer.searched.length, "contract")} searched in {formatSeconds(timing.retrieval_ms)},{" "}
+      {plural(answer.searched.length, "contract")} searched in {timing.retrieval_ms} ms,{" "}
       {timing.first_statement_ms !== null &&
         `first statement after ${formatSeconds(timing.first_statement_ms)}, `}
       complete after {formatSeconds(timing.total_ms)}. The model cost was{" "}

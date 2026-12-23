@@ -4,10 +4,9 @@ import { useQuery } from "@tanstack/react-query";
 import { useMemo, useState } from "react";
 
 import { highlightsQuery } from "@/api/queries";
-import type { Passage, Statement } from "@/api/types";
+import type { Contract, Passage, Statement } from "@/api/types";
 import type { Mark, ReaderTarget } from "@/features/reader/marks";
 import { changeAddress } from "@/lib/address";
-import { preparedContracts } from "@/lib/contracts";
 
 import { evidenceOf, marksIn } from "./evidence";
 
@@ -15,6 +14,7 @@ import { evidenceOf, marksIn } from "./evidence";
 export function useSource(
   shown: { statements: Statement[]; passages: Passage[]; searched: string[] },
   selected: string | null,
+  contracts: Contract[],
 ) {
   // Counts up, so that choosing the same quote again scrolls back to it.
   const [visit, setVisit] = useState(0);
@@ -48,7 +48,10 @@ export function useSource(
   const target: ReaderTarget | null = contractId
     ? {
         contractId,
-        title: place?.document_title ?? titleOf(contractId),
+        title:
+          place?.document_title ??
+          contracts.find(({ id }) => id === contractId)?.title ??
+          "Contract",
         clause: place?.clause ?? null,
         page: place?.page ?? 1,
         key: `${contractId} ${activeId} ${visit}`,
@@ -71,6 +74,3 @@ export function useSource(
     },
   };
 }
-
-const titleOf = (id: string) =>
-  preparedContracts.find((contract) => contract.id === id)?.title ?? "Contract";

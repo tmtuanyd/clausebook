@@ -4,6 +4,8 @@ import type { Answer, AnswerEvent, Passage, Statement, WithheldStatement } from 
 /** What has arrived of an answer so far. */
 export interface PartialAnswer {
   question: string;
+  /** Contracts the visitor chose. Empty means all. */
+  scope: string[];
   searched: string[];
   passages: Passage[];
   statements: Statement[];
@@ -19,7 +21,7 @@ export type LiveAnswer =
   | ({ status: "failed"; error: ApiError } & PartialAnswer);
 
 export type LiveAction =
-  | { type: "started"; run: number; question: string }
+  | { type: "started"; run: number; question: string; scope: string[] }
   | { type: "received"; run: number; event: AnswerEvent }
   | { type: "stopped"; run: number }
   | { type: "failed"; run: number; error: ApiError }
@@ -40,6 +42,7 @@ export function liveReducer(state: LiveState, action: LiveAction): LiveState {
       live: {
         status: "searching",
         question: action.question,
+        scope: action.scope,
         searched: [],
         passages: [],
         statements: [],
@@ -92,6 +95,7 @@ function receive(
 export function asPartial(answer: Answer): PartialAnswer {
   return {
     question: answer.question,
+    scope: answer.scope,
     searched: answer.searched,
     passages: answer.passages,
     statements: answer.statements,

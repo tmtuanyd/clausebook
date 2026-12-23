@@ -224,10 +224,8 @@ function AnswerTable() {
             <th scope="row" className="py-2.5 font-normal">
               {label}
             </th>
-            <td className="py-2.5 pl-4 text-right font-semibold whitespace-nowrap tabular-nums">
-              {value(app)}
-            </td>
-            <td className="py-2.5 pl-4 text-right whitespace-nowrap text-ink-soft tabular-nums">
+            <td className="py-2.5 pl-4 text-right font-semibold whitespace-nowrap">{value(app)}</td>
+            <td className="py-2.5 pl-4 text-right whitespace-nowrap text-ink-soft">
               {value(baseline)}
             </td>
           </tr>

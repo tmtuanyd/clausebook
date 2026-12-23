@@ -35,7 +35,7 @@ export function useLiveAnswer(address: string, onCompleted: (answer: Answer) => 
       const controller = new AbortController();
       request.current = controller;
       const current = ++run.current;
-      dispatch({ type: "started", run: current, question });
+      dispatch({ type: "started", run: current, question, scope });
       try {
         const answer = await followAnswer(question, scope, controller.signal, (event) =>
           dispatch({ type: "received", run: current, event }),

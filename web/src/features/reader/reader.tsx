@@ -54,7 +54,7 @@ export function Reader(props: ReaderProps) {
         </a>
       </header>
       {state.status === "open" ? (
-        <Pages key={target.contractId} {...props} pdf={state.pdf} onPage={setShownPage} />
+        <Pages {...props} pdf={state.pdf} onPage={setShownPage} />
       ) : state.status === "failed" ? (
         <div className="grid flex-1 place-content-center justify-items-center gap-3 p-8 text-center">
           <p className="max-w-xs text-sm">
