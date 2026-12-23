@@ -1,5 +1,9 @@
 import itertools
 
+import pytest
+from pydantic import SecretStr, ValidationError
+
+from clausebook.config import Settings
 from clausebook.domain.clauses import MAX_CHARS, clause_at, split_clauses, split_fixed
 from clausebook.domain.document import PageText, Word, highlight
 from clausebook.domain.fusion import fuse
@@ -111,6 +115,12 @@ def test_document_text_cannot_close_its_passage_or_open_a_statement() -> None:
     assert prompt.count("</passages>") == 1
     assert prompt.count("</question>") == 1
     assert "<statement>" not in prompt
+
+
+def test_a_real_deployment_needs_its_own_secret() -> None:
+    with pytest.raises(ValidationError, match="HASH_SECRET"):
+        Settings(secure_cookies=True)
+    assert Settings(secure_cookies=True, hash_secret=SecretStr("x" * 32)).secure_cookies
 
 
 def test_a_quote_is_named_after_its_own_clause_in_a_joined_passage() -> None:

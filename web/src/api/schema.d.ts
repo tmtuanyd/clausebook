@@ -246,7 +246,7 @@ export interface paths {
         put?: never;
         /**
          * Fill Row
-         * @description Read a contract into the table. Uses one of the day's questions.
+         * @description Read one of your uploads into the table. Uses one of the day's questions.
          */
         post: operations["fill_row"];
         delete?: never;

@@ -30,7 +30,7 @@ async def get_table(caller: CallerDep, services: ServicesDep) -> ReviewTable:
 
 @router.post("/{contract_id}")
 async def fill_row(contract_id: str, caller: CallerDep, services: ServicesDep) -> list[ReviewCell]:
-    """Read a contract into the table. Uses one of the day's questions."""
+    """Read one of your uploads into the table. Uses one of the day's questions."""
     return await services.review.fill_row(caller, contract_id)
 
 

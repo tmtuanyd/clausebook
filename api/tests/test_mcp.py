@@ -63,6 +63,15 @@ async def test_an_agent_can_search_read_and_check_a_quote(
         assert unknown.is_error
 
 
+async def test_searches_over_http_are_throttled(service_url: str, database_url: str) -> None:
+    async with connect("http", service_url, database_url) as client:
+        results = [
+            await client.call_tool("search_contracts", {"query": "liability cap"})
+            for _ in range(41)
+        ]
+    assert [result.is_error for result in results] == [False] * 40 + [True]
+
+
 async def test_uploads_cannot_be_reached(
     visitor: httpx.AsyncClient, service_url: str, database_url: str
 ) -> None:

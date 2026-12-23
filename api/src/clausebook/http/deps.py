@@ -41,13 +41,13 @@ def get_caller(request: Request, response: Response, services: ServicesDep) -> C
             secure=services.settings.secure_cookies,
         )
     owner = hashlib.sha256(token.encode()).hexdigest()
-    return Caller(owner=owner, address=_address(request, services.settings))
+    return Caller(owner=owner, address=address_of(request, services.settings))
 
 
 CallerDep = Annotated[Caller, Depends(get_caller)]
 
 
-def _address(request: Request, settings: Settings) -> str:
+def address_of(request: Request, settings: Settings) -> str:
     """A keyed hash of the network address.
 
     X-Forwarded-For is only trusted for as many proxies as the deployment has.

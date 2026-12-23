@@ -67,6 +67,9 @@ export function AnswerSheet({
                 {text}
               </p>
             ))}
+            <p className="mt-1.5 text-xs text-ink-soft">
+              The model’s own words. A gap has no passage that could prove it.
+            </p>
           </div>
         </section>
       )}

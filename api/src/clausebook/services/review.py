@@ -95,15 +95,20 @@ class ReviewService:
         return [ReviewCell.model_validate(row["payload"]) for row in rows]
 
     async def fill_row(self, caller: Caller, document_id: str) -> list[ReviewCell]:
-        """Read one contract with the model. Counts as one question."""
+        """Read the visitor's own upload with the model. Counts as one question.
+
+        The cells of the prepared contracts are shared by all visitors, so nobody may
+        have them read again.
+        """
         if self._model is None:
             raise ServiceError(
                 "answers_unavailable",
                 "This deployment has no model connected, so it cannot read new contracts.",
                 503,
             )
-        if await documents.get_visible(self.pool, caller.owner, document_id) is None:
-            raise not_found("The contract")
+        document = await documents.get_visible(self.pool, caller.owner, document_id)
+        if document is None or document.expires_at is None:
+            raise not_found("This upload")
         expected = usage_of(self._model.name, 9_000, 1_200).cost_usd
         reservation = await self._limits.reserve_question(caller, expected)
         try:

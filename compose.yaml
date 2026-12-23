@@ -1,0 +1,36 @@
+# The whole app in containers: docker compose up --build
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_USER: clausebook
+      POSTGRES_DB: clausebook
+      # Only reachable from the other containers: the port is not published.
+      POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - db:/var/lib/postgresql
+    healthcheck:
+      test: pg_isready -U clausebook
+      interval: 2s
+      retries: 30
+
+  api:
+    build: { context: ., dockerfile: api/Dockerfile }
+    environment:
+      DATABASE_URL: postgresql://clausebook@db:5432/clausebook
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: python -c "import urllib.request as r; r.urlopen('http://127.0.0.1:4115/readyz')"
+      interval: 5s
+      # The first start indexes twenty contracts.
+      start_period: 180s
+
+  web:
+    build: { context: ., dockerfile: web/Dockerfile }
+    ports: ["4105:4105"]
+    depends_on: [api]
+
+volumes:
+  db:

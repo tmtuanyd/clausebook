@@ -13,8 +13,11 @@ export function contractFileUrl(id: string): string {
 
 /** "10. Insurance / 10.05 / (c)" becomes "10. Insurance, 10.05 (c)". */
 export function clauseLabel(clause: string): string {
-  return clause.split(" / ").reduce((label, part) => {
+  const [first = "", ...inner] = clause.split(" / ");
+  // Some clauses have a number and no name.
+  const start = /^\d+(\.\d+)*$/.test(first) ? `Section ${first}` : first;
+  return inner.reduce((label, part) => {
     const isLetter = /^\(\w+\)$/.test(part);
     return `${label}${isLetter ? " " : ", "}${part}`;
-  });
+  }, start);
 }

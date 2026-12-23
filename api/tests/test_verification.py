@@ -47,6 +47,8 @@ def test_ignores_spacing_case_and_punctuation(quote: str) -> None:
         "The total liability of either party shall exceed $1,000,000",  # "not" left out
         "shall not exceed $2,000,000",
         "shall not exceed $1,000",  # the beginning of a larger number
+        "otal liability of either party",  # the end of a word
+        "The total liability of either part",  # the beginning of a word
         "total liability of each party shall not exceed",
         "The liability cap is one million dollars",
     ],

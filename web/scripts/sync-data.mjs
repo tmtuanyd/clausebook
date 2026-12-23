@@ -49,9 +49,11 @@ await Promise.all([
   ...["retrieval", "answers", "injection"].map((name) =>
     cp(path.join(data, "evals", `${name}.json`), path.join(generated, `eval-${name}.json`)),
   ),
-  // Old filings use fonts such as Courier without embedding them.
+  // For PDFs that do not embed their fonts. The Liberation files are left out because of their
+  // licence (GPL with exceptions): text in Arial or Helvetica uses the visitor's own font.
   cp(path.join(web, "node_modules/pdfjs-dist/standard_fonts"), path.join(pdfjs, "fonts"), {
     recursive: true,
+    filter: (file) => !/liberation/i.test(path.basename(file)),
   }),
   cp(
     path.join(web, "node_modules/pdfjs-dist/build/pdf.worker.min.mjs"),

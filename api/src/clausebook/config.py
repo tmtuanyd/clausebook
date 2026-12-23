@@ -2,13 +2,14 @@
 
 from functools import lru_cache
 from pathlib import Path
-from typing import Literal
+from typing import Literal, Self
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-from pydantic import Field, SecretStr, field_validator
+from pydantic import Field, SecretStr, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 LOCAL_DATABASE_URL = "postgresql://clausebook@127.0.0.1:54342/clausebook"
+_LOCAL_SECRET = "local-development"
 
 
 class Settings(BaseSettings):
@@ -40,7 +41,7 @@ class Settings(BaseSettings):
 
     secure_cookies: bool = False
     hash_secret: SecretStr = Field(
-        default=SecretStr("local-development"),
+        default=SecretStr(_LOCAL_SECRET),
         description="Keyed hash for network addresses, so stored hashes cannot be reversed.",
     )
     trusted_proxy_hops: int = Field(
@@ -49,6 +50,13 @@ class Settings(BaseSettings):
     )
     mcp_allowed_hosts: list[str] = ["127.0.0.1:*", "localhost:*"]
     log_format: Literal["console", "json"] = "console"
+
+    @model_validator(mode="after")
+    def require_a_secret_in_production(self) -> Self:
+        """Secure cookies mean a real deployment, where the public default protects nothing."""
+        if self.secure_cookies and self.hash_secret.get_secret_value() == _LOCAL_SECRET:
+            raise ValueError("HASH_SECRET must be set when SECURE_COOKIES is on")
+        return self
 
     @field_validator("database_url")
     @classmethod

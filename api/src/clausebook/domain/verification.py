@@ -108,19 +108,26 @@ def _find_in_order(parts: Sequence[str], source: Source) -> list[Match]:
 
 
 def _find_at_word_edges(haystack: _Folded, part: str, text: str, position: int) -> int | None:
-    """Find `part` where it does not start or end in the middle of a longer number.
+    """Find `part` where it does not start or end in the middle of a word or number.
 
-    Without this, a made-up "liability is capped at $1" would match "$1,000,000".
+    Without this, "able to terminate" would match "unable to terminate", and a made-up
+    "liability is capped at $1" would match "$1,000,000".
     """
     while (found := haystack.text.find(part, position)) != -1:
         first = haystack.offsets[found]
         last = haystack.offsets[found + len(part) - 1]
-        before = text[:first].rstrip(",.")[-1:] if text[first].isdigit() else ""
-        after = text[last + 1 :].lstrip(",.")[:1] if text[last].isdigit() else ""
-        if not before.isdigit() and not after.isdigit():
+        # A number goes on after a comma or a point, a word does not.
+        before = text[:first].rstrip(",." if text[first].isdigit() else "")[-1:]
+        after = text[last + 1 :].lstrip(",." if text[last].isdigit() else "")[:1]
+        if not _joined(before, text[first]) and not _joined(text[last], after):
             return found
         position = found + 1
     return None
+
+
+def _joined(left: str, right: str) -> bool:
+    """Whether two neighbouring characters belong to one word or one number."""
+    return (left.isalpha() and right.isalpha()) or (left.isdigit() and right.isdigit())
 
 
 def unsupported_figures(statement: str, quotes: Sequence[str]) -> list[str]:

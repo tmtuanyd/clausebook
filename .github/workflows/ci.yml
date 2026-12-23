@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: pgvector/pgvector:pg18
+        env:
+          POSTGRES_USER: clausebook
+          POSTGRES_DB: clausebook_test
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ["54342:5432"]
+        options: >-
+          --health-cmd "pg_isready -U clausebook" --health-interval 2s --health-retries 30
+    defaults:
+      run: { working-directory: api }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+        with: { enable-cache: true }
+      - uses: actions/cache@v5
+        with:
+          path: api/.models
+          key: models-${{ hashFiles('api/src/clausebook/embeddings.py') }}
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run clausebook models
+      - run: uv run pytest
+      - name: The committed API schema matches the code
+        run: uv run clausebook openapi && git diff --exit-code openapi.json
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run: { working-directory: web }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - name: The client types match the API schema
+        run: npm run api-types && git diff --exit-code src/api/schema.d.ts
+      - run: npm run sync
+      - run: npm run lint
+      - run: npx prettier --check .
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - run: npm run size
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e

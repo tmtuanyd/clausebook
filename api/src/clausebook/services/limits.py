@@ -20,7 +20,8 @@ _TODAY = "(now() AT TIME ZONE 'utc')::date"
 _NO_LIMIT = 2**31 - 1
 
 _TAKE = f"""
-    INSERT INTO daily_usage (day, subject, uses, cost_micros) VALUES ({_TODAY}, $1, 1, $2)
+    INSERT INTO daily_usage (day, subject, uses, cost_micros)
+    SELECT {_TODAY}, $1::text, 1, $2::bigint WHERE 1 <= $3 AND $2 <= $4
     ON CONFLICT (day, subject) DO UPDATE
         SET uses = daily_usage.uses + 1,
             cost_micros = daily_usage.cost_micros + excluded.cost_micros

@@ -547,7 +547,7 @@
           "review"
         ],
         "summary": "Fill Row",
-        "description": "Read a contract into the table. Uses one of the day's questions.",
+        "description": "Read one of your uploads into the table. Uses one of the day's questions.",
         "operationId": "fill_row",
         "parameters": [
           {

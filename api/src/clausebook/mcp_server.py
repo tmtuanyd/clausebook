@@ -23,6 +23,7 @@ from clausebook.config import Settings, get_settings
 from clausebook.db import chunks, documents
 from clausebook.domain.models import Model
 from clausebook.domain.verification import Source, find_quote, is_too_short
+from clausebook.http.deps import address_of
 from clausebook.services.container import Services, open_services
 
 _INSTRUCTIONS = """\
@@ -101,9 +102,10 @@ def create_mcp_server(services: Services | None = None) -> MCPServer[None]:
         limit: Annotated[int, Field(ge=1, le=20)] = 6,
     ) -> list[FoundPassage]:
         """Find the clauses that best match a question. Naming a party limits the search to it."""
-        found = await services_for(context).retrieval.search(
-            None, query, contract_ids or [], limit=limit
-        )
+        services = services_for(context)
+        if request := context.request_context.request:  # None over stdio, which is one user.
+            services.throttle.check(address_of(request, services.settings))
+        found = await services.retrieval.search(None, query, contract_ids or [], limit=limit)
         return [
             FoundPassage(
                 passage_id=p.chunk_id,

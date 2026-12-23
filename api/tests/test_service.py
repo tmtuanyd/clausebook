@@ -13,6 +13,7 @@ from clausebook.http.app import create_app
 from clausebook.llm.base import ModelError
 from clausebook.services.errors import ServiceError
 from clausebook.services.limits import Caller, DailyLimits
+from clausebook.services.review import COLUMNS
 from tests.conftest import ScriptedModel, running, settings_for
 from tests.pdf_builder import SERVICES_AGREEMENT, build_pdf
 
@@ -29,6 +30,7 @@ async def ask(client: httpx.AsyncClient, body: dict[str, Any] = QUESTION) -> lis
     async with client.stream("POST", "/api/answers", json=body) as response:
         assert response.status_code == 200, await response.aread()
         assert response.headers["content-type"].startswith("text/event-stream")
+        assert "no-transform" in response.headers["cache-control"]
         return [
             json.loads(line[6:]) async for line in response.aiter_lines() if line[:6] == "data: "
         ]
@@ -65,6 +67,17 @@ async def test_only_statements_with_a_real_quote_are_part_of_the_answer(
     assert all(0 < r["x"] < 1 and 0 < r["y"] < 1 for r in citation["highlights"][0]["rects"])
     assert [w["reason"] for w in answer["withheld"]] == ["quote_not_found", "no_quote"]
     assert answer["missing"] == "The fee is not stated."
+
+
+async def test_a_quote_is_shown_under_the_clause_it_stands_in(
+    visitor: httpx.AsyncClient, model: ScriptedModel
+) -> None:
+    """The passage starts in clause 3.3 and the quoted words belong to 3.4."""
+    model.output = (
+        "<statement>Yes.<quote>for convenience at the end of any calendar month</quote></statement>"
+    )
+    [citation] = (await ask(visitor))[-1]["answer"]["statements"][0]["citations"]
+    assert citation["clause"] == "3.4 Termination for Convenience"
 
 
 async def test_an_answer_can_be_opened_again_and_is_reused_without_a_model_call(
@@ -137,6 +150,18 @@ async def test_the_daily_budget_stops_everyone(clean: asyncpg.Pool, database_url
         await limits.reserve_question(Caller("v3", "a3"), 0.02)
     # The refused question must not have been counted for the visitor either.
     assert await limits.questions_left(Caller("v3", "a3")) == 10
+
+
+async def test_the_first_question_of_the_day_is_limited_too(
+    clean: asyncpg.Pool, database_url: str
+) -> None:
+    caller = Caller("v", "a")
+    no_budget = DailyLimits(clean, settings_for(database_url, daily_budget_usd=0))
+    with pytest.raises(ServiceError, match="spent its model budget"):
+        await no_budget.reserve_question(caller, 0.02)
+    no_questions = DailyLimits(clean, settings_for(database_url, questions_per_visitor_per_day=0))
+    with pytest.raises(ServiceError, match="used today's questions"):
+        await no_questions.reserve_question(caller, 0.02)
 
 
 async def test_without_a_model_search_works_and_questions_are_refused(
@@ -279,6 +304,27 @@ async def test_decisions_are_private_and_checked(
     assert (
         await visitor.put("/api/review/bluefly-ibm/audit", json=without_value)
     ).status_code == 422
+
+
+async def test_a_visitor_can_have_only_an_upload_read_into_the_table(
+    visitor: httpx.AsyncClient, stranger: httpx.AsyncClient, model: ScriptedModel
+) -> None:
+    contract = (await upload(visitor, build_pdf(SERVICES_AGREEMENT))).json()["id"]
+    model.output = "".join(
+        f'<statement about="{column.key}">Oregon'
+        '<quote passage="P1">governed by the laws of the State of Oregon</quote></statement>'
+        for column in COLUMNS
+    )
+    for client, wanted in ((visitor, "bluefly-ibm"), (stranger, contract)):
+        assert (await client.post(f"/api/review/{wanted}")).status_code == 404
+    assert model.prompts == []
+    assert (await visitor.post(f"/api/review/{contract}")).status_code == 200
+
+    async def rows(client: httpx.AsyncClient) -> set[str]:
+        return {cell["document_id"] for cell in (await client.get("/api/review")).json()["cells"]}
+
+    assert contract in await rows(visitor)
+    assert contract not in await rows(stranger)
 
 
 # --- Errors ----------------------------------------------------------------------------------

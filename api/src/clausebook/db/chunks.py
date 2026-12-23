@@ -32,7 +32,7 @@ _COLUMNS = """
 
 # Questions are full of words the clause does not contain. websearch_to_tsquery
 # would require all of them, so the words are joined with OR and the ranking
-# decides. 32 divides the score by itself + 1, 1 dampens long passages.
+# decides. The 1 in ts_rank_cd dampens the score of long passages.
 _KEYWORD = f"""
     WITH question AS (
         SELECT replace(plainto_tsquery('english', $3)::text, '&', '|')::tsquery AS words

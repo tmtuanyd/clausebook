@@ -69,10 +69,10 @@ export default function Page() {
 
       <h2 className="mt-12 mb-3 font-serif text-xl font-semibold">Over HTTP</h2>
       <p className="mb-4">
-        A running API serves the same tools at <code>/mcp</code>. Its own host name has to be listed
-        in <code>MCP_ALLOWED_HOSTS</code>.
+        A running API serves the same tools at <code>/mcp/</code>. Its own host name has to be
+        listed in <code>MCP_ALLOWED_HOSTS</code>.
       </p>
-      <CopyBlock text="claude mcp add --transport http clausebook http://127.0.0.1:4115/mcp" />
+      <CopyBlock text="claude mcp add --transport http clausebook http://127.0.0.1:4115/mcp/" />
       <p className="mt-6 text-sm text-ink-soft">
         Only the prepared collection is available here. Uploads belong to one browser and are never
         shown to an MCP client.
