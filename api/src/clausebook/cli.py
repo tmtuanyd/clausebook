@@ -26,7 +26,7 @@ def main() -> None:
     commands.add_parser("db-start", help="start the bundled Postgres on port 54342")
     commands.add_parser("db-stop", help="stop the bundled Postgres")
     commands.add_parser("migrate", help="bring the database schema up to date")
-    commands.add_parser("models", help="download the embedding model")
+    commands.add_parser("models", help="download the search models")
     commands.add_parser("purge", help="delete expired uploads")
     commands.add_parser("openapi", help="write openapi.json, from which the web client is made")
     seed = commands.add_parser("seed", help="index the contract collection")
@@ -49,6 +49,7 @@ def main() -> None:
             migrate(settings.database_url)
         case "models":
             Embedder(settings.model_cache_dir)
+            Reranker(settings.model_cache_dir)
         case "purge":
             asyncio.run(_purge(settings))
         case "openapi":

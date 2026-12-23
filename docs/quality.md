@@ -91,7 +91,7 @@ What an attacker may want, and what stands in the way:
 | A document orders the model to say something false | Text cannot close its tag in the prompt. The model has no tools. Only the expected markup is read. A statement needs a quote that exists | A malicious PDF can contain false sentences, and those can be quoted. The quote shows where they come from |
 | A visitor reads somebody else's upload | One visibility rule in every query (`db/documents.py`). Random ids. The token in the cookie is stored only as a hash. MCP cannot reach uploads | Whoever has the browser has the uploads |
 | Someone spends the model budget | Limits per visitor, per address and per day in money, taken before the call | New cookies and addresses get past the first two. The daily budget is the real stop |
-| A PDF attacks the parser | Limits on size, pages and time. PDFium runs in a separate process | That process has the rights of the service. It is not a sandbox |
+| A PDF attacks the parser | Limits on size, pages and time. PDFium runs in a separate process | That process runs as the same user, without the secrets in the environment. It is not a sandbox |
 | Script injected through a document or an answer | React escapes all text. No HTML from documents or the model is rendered. The content policy allows only our origin | Inline scripts are allowed, because static pages have no nonce |
 | Requests from another site | The cookie is `SameSite=Lax`. Bodies are JSON, or a form for uploads | |
 | Too much CPU use through search | 40 searches a minute per address, also over MCP | Counted per process, so several instances allow more |
@@ -101,8 +101,8 @@ ids, sizes and costs, not questions or contract text. A deployment refuses to st
 
 ## Known limits
 
-- Never deployed. The containers have only run in CI. The live Claude API has not been called, because there was no API key: the
-  client for it is tested against a local imitation.
+- The public demo runs on Vercel without an API key, so it shows prepared answers and live search. The live Claude API has not been
+  called: the client for it is tested against a local imitation. The containers have only run in CI.
 - Only English PDFs with selectable text, up to 60 pages.
 - An ellipsis in a quote can skip a word that matters, such as "not". Both parts are marked in the PDF.
 - The sentence about what is missing is the model's own and cannot be checked. The page says so.

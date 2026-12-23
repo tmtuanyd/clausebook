@@ -4,6 +4,8 @@ Ask questions about contracts and check every answer. Each statement carries a q
 opens highlighted in the source PDF. The server compares every quote with the document. A statement
 without a real quote is withheld, and the page says so.
 
+**Live demo: <https://clausebook-beta.vercel.app>**
+
 ![A question about insurance, with each statement beside the highlighted clause in the PDF](docs/ask.png)
 
 - **Ask.** Statements appear while the model writes, each one after its quote has been found. Where
@@ -41,6 +43,11 @@ add confidential contracts.
 
 `docker compose up --build` starts the same app in containers. CI does this on every push and runs a
 search through it.
+
+The demo is two Vercel projects from this repository, with the root folders `api` and `web`, and a Neon
+database. The API needs `DATABASE_URL`, `HASH_SECRET`, `SECURE_COOKIES=true`, `TRUSTED_PROXY_HOPS=1`,
+`MCP_ALLOWED_HOSTS` and `VERCEL_SUPPORT_LARGE_FUNCTIONS=1`, because the search models are in the bundle.
+The web project needs `API_URL`. Run `clausebook migrate` and `clausebook seed` once against the database.
 
 ## How it works
 

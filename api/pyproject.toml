@@ -24,6 +24,10 @@ dependencies = [
 [project.scripts]
 clausebook = "clausebook.cli:main"
 
+[tool.vercel.scripts]
+# In the bundle, so that a cold start does not wait for a download.
+build = "MODEL_CACHE_DIR=.models clausebook models"
+
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
 build-backend = "uv_build"

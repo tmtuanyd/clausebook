@@ -14,7 +14,6 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import anyio
-import anyio.to_process
 import asyncpg
 import structlog
 from asyncpg.pool import PoolConnectionProxy
@@ -25,7 +24,8 @@ from clausebook.db.chunks import Strategy, Vector
 from clausebook.domain.clauses import Clause, split_clauses, split_fixed
 from clausebook.domain.document import DocumentText
 from clausebook.embeddings import Embedder
-from clausebook.pdf import UnreadablePdfError, read_pdf
+from clausebook.pdf import UnreadablePdfError
+from clausebook.pdf_process import read_pdf_in_process
 from clausebook.services.errors import ServiceError
 
 log = structlog.get_logger()
@@ -33,14 +33,8 @@ log = structlog.get_logger()
 PIPELINE_VERSION = 1
 """Raise this when reading or splitting changes, so that seeding rebuilds the documents."""
 
-_READ_TIMEOUT_SECONDS = 25
 _UPLOAD_LOCK = 7421
 """Any fixed number: it names the advisory lock that makes counting uploads safe."""
-
-# PDFium is not thread-safe, and an uploaded PDF is hostile input for a large C++
-# library. One separate process solves both: a crash or an endless loop costs that
-# process, not the service.
-_pdf_process = anyio.CapacityLimiter(1)
 
 
 @dataclass(frozen=True, slots=True)
@@ -72,7 +66,7 @@ class IngestionService:
         await self._check_upload_room(self._pool, owner)
 
         try:
-            content = await self._read(data)
+            content = await read_pdf_in_process(data, self._settings.max_upload_pages)
         except UnreadablePdfError as error:
             raise ServiceError("unreadable_pdf", str(error), 422) from error
 
@@ -107,23 +101,10 @@ class IngestionService:
             and (current["fixed"] or not with_baseline)
         ):
             return False
-        content = await self._read(data)
+        content = await read_pdf_in_process(data, self._settings.max_upload_pages)
         strategies: tuple[Strategy, ...] = ("clause", "fixed") if with_baseline else ("clause",)
         await self._store(document, data, content, strategies)
         return True
-
-    async def _read(self, data: bytes) -> DocumentText:
-        try:
-            with anyio.fail_after(_READ_TIMEOUT_SECONDS):
-                return await anyio.to_process.run_sync(
-                    read_pdf,
-                    data,
-                    self._settings.max_upload_pages,
-                    cancellable=True,
-                    limiter=_pdf_process,
-                )
-        except (TimeoutError, anyio.BrokenWorkerProcess) as error:
-            raise UnreadablePdfError("This PDF could not be read. It may be damaged.") from error
 
     async def _store(
         self,
