@@ -246,3 +246,8 @@
     justify-self: anchor-center;
   }
 }
+
+/* A half-filled mark: an answer that is right but leaves something out. */
+@utility bg-half {
+  background: linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+}

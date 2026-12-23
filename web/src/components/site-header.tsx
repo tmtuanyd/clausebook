@@ -8,6 +8,7 @@ import { ThemeToggle } from "./theme-toggle";
 const pages = [
   { href: "/", label: "Ask" },
   { href: "/review", label: "Review" },
+  { href: "/evaluation", label: "Evaluation" },
 ] as const;
 
 export function SiteHeader() {
